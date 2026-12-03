@@ -992,7 +992,7 @@ const vragenData = {
                 bijbelplaats: "Marcus 1:9"
             },
             {
-                vraag: "Met wie eet Jezus aan tafel, tot afkeer van de farizeeën?",
+                vraag: "Met wie eet Jezus aan tafel, tot ergernis van de farizeeën?",
                 antwoorden: ["Met de sadduceeën", "Met tollenaars en zondaars", "Met de leerlingen van Johannes de Doper", "Met soldaten"],
                 correct: "Met tollenaars en zondaars",
                 bijbelplaats: "Marcus 2:15-16"
@@ -1005,8 +1005,8 @@ const vragenData = {
             },
             {
                 vraag: "Wat deed Jezus met het dochtertje van Jaïrus, dat was overleden?",
-                antwoorden: ["Hij zei tegen de familie dat ze moesten blijven bidden", "Hij nam haar bij de hand en zei 'Talita koemi' (Meisje, sta op) en ze stond op", "Hij gaf haar medicijnen", "Hij pakte haar bij de hand en beloofde dat de dokters haar snel beter zouden maken"],
-                correct: "Hij nam haar bij de hand en zei 'Talita koemi' (Meisje, sta op) en ze stond op",
+                antwoorden: ["Hij zei tegen de familie dat ze moesten blijven bidden", "Hij nam haar bij de hand en zei: 'Talita koemi' (Meisje, sta op), en ze stond op", "Hij gaf haar medicijnen", "Hij pakte haar bij de hand en beloofde dat de dokters haar snel beter zouden maken"],
+                correct: "Hij nam haar bij de hand en zei: 'Talita koemi' (Meisje, sta op), en ze stond op",
                 bijbelplaats: "Marcus 5:41-42"
             },
             {
@@ -1019,31 +1019,31 @@ const vragenData = {
                 vraag: "Op welk dier reed Jezus toen Hij Jeruzalem binnenkwam?",
                 antwoorden: ["Een muildier", "Een kameel", "Een veulen van een ezel", "Een groot wit strijdpaard"],
                 correct: "Een veulen van een ezel",
-                bijbelplaats: "Marcus 11:7 · Johannes 12:14-15",
-                uitleg: "Marcus spreekt alleen van een veulen; dat het een jonge ezel was, lezen we bij Matteüs en Johannes. Een koning die ten oorlog trok kwam meestal op een paard. Jezus koos bewust een ezel, zoals de profeet Zacharia had aangekondigd: een nederige koning die vrede brengt. Zo liet Hij zien wat voor koning Hij wilde zijn."
+                bijbelplaats: "Marcus 11:7 · Matteüs 21:5-7 · Johannes 12:14-15 · Zacharia 9:9",
+                uitleg: "Marcus spreekt alleen van een veulen; dat het een jonge ezel was, lezen we bij Matteüs en Johannes. Een koning die ten oorlog trok, kwam meestal op een paard. Jezus koos bewust een ezel, zoals de profeet Zacharia had aangekondigd: een nederige koning die vrede brengt. Zo liet Hij zien wat voor koning Hij wilde zijn."
             },
             {
-                vraag: "Wat deed Jezus kort na Zijn intocht in de tempel van Jeruzalem, waardoor er veel ophef ontstond?",
+                vraag: "Kort na Zijn intocht in Jeruzalem deed Jezus iets in de tempel waardoor er veel ophef ontstond. Wat deed Hij?",
                 antwoorden: ["Hij ging stil bidden", "Hij joeg de geldwisselaars en duivenverkopers eruit", "Hij hield een wedstrijd wie het mooiste gebed kon zeggen", "Hij vroeg de priesters de tempel feestelijk te versieren"],
                 correct: "Hij joeg de geldwisselaars en duivenverkopers eruit",
                 bijbelplaats: "Marcus 11:15-17"
             },
             {
-                vraag: "Wat at en dronk Jezus met Zijn leerlingen tijdens het Laatste Avondmaal, met de woorden 'Dit is Mijn lichaam' en 'Dit is Mijn bloed'?",
+                vraag: "Wat at en dronk Jezus met Zijn leerlingen tijdens het Laatste Avondmaal, toen Hij zei: 'Dit is Mijn lichaam' en 'Dit is Mijn bloed'?",
                 antwoorden: ["Brood en wijn", "Vis en water", "Vijgen en honing", "Druiven en olie"],
                 correct: "Brood en wijn",
                 bijbelplaats: "Marcus 14:22-24"
             },
             {
-                vraag: "Waar werd Jezus gekruisigd, volgens Marcus?",
+                vraag: "Waar werd Jezus gekruisigd?",
                 antwoorden: ["Op de Olijfberg", "Op Golgota", "In de tuin van Getsemane bij de olijfbomen", "Bij de Jordaan"],
                 correct: "Op Golgota",
                 bijbelplaats: "Marcus 15:22"
             },
             {
                 vraag: 'Wat betekent het woord "Messias"?',
-                antwoorden: ['De beloofde redder ("de gezalfde")', "De koning van de Romeinen", "De leider van de tempel", "Een hemelse engel"],
-                correct: 'De beloofde redder ("de gezalfde")',
+                antwoorden: ['De gezalfde: de redder die God beloofd had', "De koning van de Romeinen", "De leider van de tempel", "Een hemelse engel"],
+                correct: 'De gezalfde: de redder die God beloofd had',
                 bijbelplaats: "Marcus 8:29 · Johannes 1:41"
             },
             {
@@ -1071,7 +1071,7 @@ const vragenData = {
                 bijbelplaats: "Marcus 4:39"
             },
             {
-                vraag: "Bij de doop van Jezus daalde de Heilige Geest op Hem neer. In de gedaante van welk dier?",
+                vraag: "Bij de doop van Jezus daalde de Heilige Geest op Hem neer. Met welk dier wordt de Geest daarbij vergeleken?",
                 antwoorden: ["Een arend", "Een duif", "Een gans", "Een mus"],
                 correct: "Een duif",
                 bijbelplaats: "Marcus 1:10 · Lucas 3:22"
