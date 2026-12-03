@@ -33,7 +33,7 @@
 
 /* eslint-disable no-unused-vars */
 
-// --- Woorden: het woordenboek (81 termen, alfabetisch) ----------------------
+// --- Woorden: het woordenboek (87 termen, alfabetisch) ----------------------
 const ONTDEK_WOORDENBOEK = [
     { term: "Aanliggen", uitleg: "Zo at men bij een feestmaal: half liggend op een bank of kussens rond een lage tafel, steunend op de linkerelleboog, met de voeten naar buiten, zoals overal in de Grieks-Romeinse wereld gebruikelijk was. Zo kon Johannes bij het Laatste Avondmaal tegen Jezus aan leunen (Johannes 13:23), en kon Maria in Betanië Jezus' voeten zalven (Johannes 12:3)." },
     { term: "Aanneming (adoptie)", uitleg: "Adoptie was in het Romeinse Rijk een echte, wettelijke handeling, en hij ging ver. De aangenomen zoon kreeg de naam van zijn nieuwe vader en werd erfgenaam naast de eigen zonen: in de wet was er geen verschil meer tussen hem en een zoon die in het gezin geboren was. Paulus trekt zelf die lijn: wie kind van God is, is ook erfgenaam. Het beeld zegt iets over hoe vast die verhouding ligt.", bijbelplaats: "Romeinen 8:15-17" },
