@@ -1097,7 +1097,7 @@ const vragenData = {
                 bijbelplaats: "Marcus 8:34"
             },
             {
-                vraag: "Wat deden de leerlingen toen Jezus over het water op hen toe kwam?",
+                vraag: "Wat deden de leerlingen toen Jezus over het water op hen toekwam?",
                 antwoorden: ["Ze sprongen overboord en zwommen naar Jezus toe", "Ze schreeuwden van angst, want ze dachten dat het een spook was", "Ze roeiden zo hard mogelijk de andere kant op", "Ze schreeuwden naar Hem en vroegen wie Hij was"],
                 correct: "Ze schreeuwden van angst, want ze dachten dat het een spook was",
                 bijbelplaats: "Marcus 6:49-50"
@@ -1110,12 +1110,12 @@ const vragenData = {
             },
             {
                 vraag: "Wat deed Jezus met een vijgenboom die geen vruchten droeg, vlak voor de tempelreiniging?",
-                antwoorden: ["Hij plukte er bladeren af", "Hij vervloekte hem waarna de boom verdorde", "Hij plantte er een nieuwe boom naast die wél vruchten droeg", "Hij liet hem met rust"],
-                correct: "Hij vervloekte hem waarna de boom verdorde",
+                antwoorden: ["Hij plukte er bladeren af", "Hij vervloekte hem, waarna de boom verdorde", "Hij plantte er een nieuwe boom naast die wél vruchten droeg", "Hij liet hem met rust"],
+                correct: "Hij vervloekte hem, waarna de boom verdorde",
                 bijbelplaats: "Marcus 11:12-14, 20-21"
             },
             {
-                vraag: "Wat zag Jezus een arme weduwe in de tempel doen, wat Hij prees als groter dan wat alle rijken gaven?",
+                vraag: "Jezus zag een arme weduwe in de tempel iets doen en zei dat zij meer gaf dan alle rijken. Wat deed ze?",
                 antwoorden: ["Ze bracht een duif als offer", "Ze gaf twee kleine muntjes, alles wat ze had", "Ze zong vaak mooie liederen in de tempel", "Ze maakte de tempel schoon"],
                 correct: "Ze gaf twee kleine muntjes, alles wat ze had",
                 bijbelplaats: "Marcus 12:41-44",
@@ -1128,7 +1128,7 @@ const vragenData = {
                 bijbelplaats: "Marcus 14:37"
             },
             {
-                vraag: "Op welk uur van de dag werd het donker terwijl Jezus aan het kruis hing, volgens Marcus?",
+                vraag: "Op welk uur van de dag werd het donker terwijl Jezus aan het kruis hing?",
                 antwoorden: ["Vanaf het derde uur (9 uur 's morgens)", "Vanaf het zesde uur (12 uur 's middags)", "Vanaf het negende uur (3 uur 's middags)", "Vanaf zonsondergang"],
                 correct: "Vanaf het zesde uur (12 uur 's middags)",
                 bijbelplaats: "Marcus 15:33",
@@ -1149,10 +1149,10 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 4:39"
             },
             {
-                vraag: "Jezus genas op de sabbat, de rustdag, en kreeg daar kritiek op. Hoe keek Jezus tegen de sabbat aan?",
+                vraag: "Op de sabbat, de rustdag, plukten Jezus' leerlingen aren, en daar kreeg Hij kritiek op. Hoe keek Jezus tegen de sabbat aan?",
                 antwoorden: ["Wie op de sabbat werkt of geneest, overtreedt de wet van Mozes zwaar", "De sabbat is er voor de mens, en niet de mens voor de sabbat", "De sabbat geldt alleen voor de priesters", "Op de sabbat moet je de hele dag in de synagoge blijven"],
                 correct: "De sabbat is er voor de mens, en niet de mens voor de sabbat",
-                bijbelplaats: "Marcus 2:27"
+                bijbelplaats: "Marcus 2:23-27"
             },
             {
                 vraag: 'Wat was een "schriftgeleerde"?',
@@ -1167,11 +1167,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 13:35"
             },
             {
-                vraag: "De vrouwen kochten welriekende kruiden om Jezus te zalven. Wat wilden zij daarmee laten zien?",
+                vraag: "De vrouwen kochten geurige olie om Jezus te zalven. Wat wilden zij daarmee laten zien?",
                 antwoorden: ["Eerbied en genegenheid voor iemand die hun dierbaar was", "Dat zij geloofden dat Jezus uit de dood zou opstaan", "Dat zij rijker waren dan de andere leerlingen van Jezus", "Dat zij niet bang waren voor de wachters bij het graf"],
                 correct: "Eerbied en genegenheid voor iemand die hun dierbaar was",
                 bijbelplaats: "Marcus 16:1",
-                uitleg: "Een lichaam werd bij de begrafenis in linnen doeken gewikkeld, vaak met geurige kruiden. Dat was een teken van eerbied en genegenheid, geen poging om het lichaam te bewaren zoals in Egypte gebeurde. Marcus vertelt dat Jozef van Arimatea Jezus op vrijdag haastig in linnen wikkelde, vlak voordat de sabbat begon; Johannes voegt eraan toe dat Nikodemus mirre en aloë meebracht.\n\nToen de sabbat voorbij was, op zaterdagavond, kochten de vrouwen nog geurige olie, en zondag bij het eerste licht gingen zij op weg: dit was het laatste wat zij nog voor Hem konden doen."
+                uitleg: "Een lichaam werd bij de begrafenis in linnen doeken gewikkeld, vaak met geurige kruiden. Dat was een teken van eerbied en genegenheid, geen poging om het lichaam te bewaren zoals in Egypte gebeurde. Marcus vertelt dat Jozef van Arimatea Jezus op vrijdag in linnen wikkelde, vlak voordat de sabbat begon; Johannes voegt eraan toe dat Nikodemus mirre en aloë meebracht.\n\nToen de sabbat voorbij was, op zaterdagavond, kochten de vrouwen nog geurige olie, en zondag bij het eerste licht gingen zij op weg: dit was het laatste wat zij nog voor Hem konden doen."
             },
             {
                 vraag: "De farizeeën verweten de leerlingen dat zij met ongewassen handen aten. Waar ging dat om?",
@@ -1183,11 +1183,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 vraag: "De mensen noemen Jezus \"de timmerman\". Wat maakte een timmerman in die tijd vooral?",
                 antwoorden: ["Deuren, balken, ploegen en jukken voor de ossen — alles van hout in dorp en huis", "Vooral houten speelgoed voor de kinderen in het dorp", "Vooral boten, want het meer was dichtbij", "Beelden en versieringen voor de tempel"],
                 correct: "Deuren, balken, ploegen en jukken voor de ossen — alles van hout in dorp en huis",
-                bijbelplaats: "Marcus 6:3",
-                uitleg: "Marcus gebruikt hier het Griekse woord <span class='grieks'>τέκτων</span> (tektōn). Dat is breder dan ons 'timmerman': het betekent vakman of bouwer — iemand die met zijn handen maakt wat een dorp nodig heeft. Meestal ging het om hout: deuren en dakbalken, ploegen en jukken voor de ossen.\n\nJustinus, een christen uit de tweede eeuw, vertelt dat Jezus ploegen en jukken maakte — zo werd het in de vroege kerk doorverteld. Matteüs noemt ook Jozef een timmerman, en een zoon leerde meestal het vak van zijn vader. Volgens Lucas was Jezus ongeveer dertig toen Hij begon te preken; tot dan was dit gewoon Zijn werk."
+                bijbelplaats: "Marcus 6:3 · Matteüs 13:55 · Lucas 3:23",
+                uitleg: "Marcus gebruikt hier het Griekse woord <span class='grieks'>τέκτων</span> (tektōn). Dat is breder dan ons 'timmerman': het betekent vakman of bouwer — iemand die met zijn handen maakt wat een dorp nodig heeft. Meestal ging het om hout: deuren en dakbalken, ploegen en jukken voor de ossen.\n\nJustinus, een christen uit de tweede eeuw, vertelt dat Jezus ploegen en jukken maakte — zo werd het in de vroege kerk doorverteld. Matteüs noemt ook Jozef een timmerman, en een zoon leerde meestal het vak van zijn vader. Lucas vertelt dat Jezus ongeveer dertig was toen Hij begon te preken; tot dan was dit gewoon Zijn werk."
             },
             {
-                vraag: "Jezus zegt dat een kameel makkelijker door het oog van een naald gaat dan een rijke het koninkrijk binnen. Waarom koos Hij juist die twee?",
+                vraag: "Jezus zegt dat een kameel makkelijker door het oog van een naald gaat dan dat een rijke het koninkrijk van God binnengaat. Waarom koos Hij juist die twee?",
                 antwoorden: ["Zo maakte Hij een onmogelijk beeld: iets heel groots door een piepklein gaatje", "Naalden waren in die tijd zo groot dat een jonge kameel er bijna doorheen paste", "Kamelen waren duur, dus alleen rijken hadden er een", "Beide waren dingen die iedereen dagelijks om zich heen zag"],
                 correct: "Zo maakte Hij een onmogelijk beeld: iets heel groots door een piepklein gaatje",
                 bijbelplaats: "Marcus 10:25"
@@ -1213,13 +1213,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "Het tempelgebouw had twee grote gordijnen: één bij de ingang van het heiligdom, en één voor het allerheiligste, waar alleen de hogepriester één keer per jaar naar binnen mocht. Marcus zegt niet welk van de twee scheurde. Veel uitleggers denken aan het binnenste, omdat de brief aan de Hebreeën dat gordijn verbindt met de weg naar God die door Jezus is geopend."
             },
             {
-                vraag: "In de gelijkenis plant een man een wijngaard, graaft een kuil voor de wijnpers en bouwt een wachttoren. Waarvoor diende die toren?",
+                vraag: "In de gelijkenis van de wijngaard en de pachters plant een man een wijngaard, graaft een kuil voor de wijnpers en bouwt een wachttoren. Waarvoor diende die toren?",
                 antwoorden: ["Om de wijngaard te bewaken tegen dieven en dieren", "Om de druiven in te drogen na de oogst", "Om van bovenaf te zien of de druiven al rijp waren", "Om de wijn koel te bewaren in de zomer"],
                 correct: "Om de wijngaard te bewaken tegen dieven en dieren",
                 bijbelplaats: "Marcus 12:1"
             },
             {
-                vraag: "De eigenaar verhuurde zijn wijngaard aan pachters en ging op reis. Wat is een pachter?",
+                vraag: "In een gelijkenis van Jezus verhuurt de eigenaar van een wijngaard zijn land aan pachters en gaat op reis. Wat is een pachter?",
                 antwoorden: ["Iemand die grond van een ander bewerkt en een deel van de oogst afstaat", "Iemand die de grond koopt en er zelf eigenaar van wordt", "Iemand die als dagloner per dag betaald wordt", "Iemand die het land bewaakt maar er niet op werkt"],
                 correct: "Iemand die grond van een ander bewerkt en een deel van de oogst afstaat",
                 bijbelplaats: "Marcus 12:1-2"
@@ -1231,7 +1231,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 9:42"
             },
             {
-                vraag: "Pilatus vroeg wat Jezus eigenlijk verkeerd had gedaan, en toch liet hij Hem kruisigen. Waarom deed hij dat volgens Marcus?",
+                vraag: "Pilatus vroeg wat Jezus eigenlijk verkeerd had gedaan, en toch liet hij Hem kruisigen. Welke reden noemt Marcus daarvoor?",
                 antwoorden: ["Hij wilde het volk zijn zin geven", "De keizer in Rome had het hem bevolen", "De Romeinse wet liet hem geen keus", "Jezus had hem in het openbaar beledigd"],
                 correct: "Hij wilde het volk zijn zin geven",
                 bijbelplaats: "Marcus 15:14-15"
