@@ -1533,7 +1533,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 2:25-32"
             },
             {
-                vraag: "Welke gelijkenis vertelde Jezus over een jongen die zijn erfdeel opeiste, alles uitgaf in een ver land, en bij de varkens terechtkwam?",
+                vraag: "Welke gelijkenis vertelde Jezus over een jongen die zijn erfdeel opeiste, alles uitgaf in een ver land en bij de varkens terechtkwam?",
                 antwoorden: ["De verloren zoon", "De barmhartige Samaritaan", "De rijke dwaas", "De talenten"],
                 correct: "De verloren zoon",
                 bijbelplaats: "Lucas 15:11-32"
@@ -1546,7 +1546,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Hoe reageerde de oudste broer toen hij hoorde dat zijn jongere broer was teruggekomen?",
-                antwoorden: ["Hij was blij", "Hij was boos en wilde niet naar binnen gaan", "Hij was verbaasd en kon het niet geloven dat hij terug was", "Hij pakte zijn spullen en vertrok, want als hij terugkwam zou hij vast net zo'n onthaal krijgen"],
+                antwoorden: ["Hij was blij", "Hij was boos en wilde niet naar binnen gaan", "Hij was verbaasd en kon niet geloven dat hij terug was", "Hij pakte zijn spullen en vertrok, want als hij terugkwam zou hij vast net zo'n onthaal krijgen"],
                 correct: "Hij was boos en wilde niet naar binnen gaan",
                 bijbelplaats: "Lucas 15:28"
             },
@@ -1569,13 +1569,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 23:43"
             },
             {
-                vraag: "Wat gebeurde er toen twee leerlingen op weg waren naar het dorp Emmaüs, na de opstanding?",
+                vraag: "Wat gebeurde er toen twee leerlingen na de opstanding op weg waren naar het dorp Emmaüs?",
                 antwoorden: ["Ze zagen in de verte twee engelen die hun de weg naar huis wezen", "Jezus zelf kwam met hen meelopen, maar ze herkenden Hem pas toen Hij het brood brak", "Ze raakten verdwaald in het donker en kwamen nooit in Emmaüs aan", "Ze kwamen onderweg Petrus tegen, die hun alles vertelde"],
                 correct: "Jezus zelf kwam met hen meelopen, maar ze herkenden Hem pas toen Hij het brood brak",
                 bijbelplaats: "Lucas 24:13-31"
             },
             {
-                vraag: "In de gelijkenis van de barmhartige Samaritaan: wie kwamen er als eerste langs de gewonde man maar hielpen hem niet?",
+                vraag: "In de gelijkenis van de barmhartige Samaritaan: wie kwamen er als eerste langs de gewonde man, maar hielpen hem niet?",
                 antwoorden: ["Een priester en een leviet", "Een koning en een soldaat", "Een tollenaar en een visser", "Twee herders"],
                 correct: "Een priester en een leviet",
                 bijbelplaats: "Lucas 10:31-32"
@@ -1613,10 +1613,10 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "In de synagoge van Nazaret kreeg Jezus de boekrol van Jesaja aangereikt. Hoe las men die?",
-                antwoorden: ["Je rolde hem met twee handen open tot je de goede plek had, en las staand voor", "Je sloeg hem open op de juiste bladzijde, zoals bij een boek", "De voorlezer kreeg de tekst voorgezegd en herhaalde die", "Men las nooit voor, de tekst werd uit het hoofd opgezegd"],
+                antwoorden: ["Je rolde hem met twee handen open tot je de goede plek had, en las staand voor", "Je sloeg hem open op de juiste bladzijde, zoals bij een boek", "De voorlezer kreeg de tekst voorgezegd en herhaalde die", "Men las nooit voor: de tekst werd uit het hoofd opgezegd"],
                 correct: "Je rolde hem met twee handen open tot je de goede plek had, en las staand voor",
-                bijbelplaats: "Lucas 4:17",
-                uitleg: "Een boekrol was een lange strook perkament of papyrus, opgerold tot een rol. Om iets terug te vinden rolde je met de ene hand op en met de andere af, tot je bij de goede plek was — bladzijden om te zoeken waren er niet. De grote Jesajarol die bij de Dode Zee werd gevonden, is ruim zeven meter lang. Voorlezen deed je staand, uit eerbied voor de tekst; daarna ging je zitten om uit te leggen.\n\nLucas vertelt precies dat: Jezus stond op om te lezen, rolde de boekrol op en ging zitten — en pas toen begon Hij te spreken."
+                bijbelplaats: "Lucas 4:16-20",
+                uitleg: "Een boekrol was een lange strook perkament of papyrus die werd opgerold. Om iets terug te vinden rolde je met de ene hand op en met de andere af, tot je bij de goede plek was — bladzijden om te zoeken waren er niet. De grote Jesajarol die bij de Dode Zee werd gevonden, is ruim zeven meter lang. Voorlezen deed je staand, uit eerbied voor de tekst; daarna ging je zitten om uit te leggen.\n\nLucas vertelt precies dat: Jezus stond op om te lezen, rolde de boekrol op en ging zitten — en pas toen begon Hij te spreken."
             },
             {
                 vraag: "Dat juist een Samaritaan de gewonde man hielp, was voor de toehoorders schokkend. Waarom vonden zij dat zo verrassend?",
@@ -1629,7 +1629,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 vraag: "De farizeeër in de gelijkenis zegt dat hij tienden geeft van alles wat hij binnenkrijgt. Wat zijn tienden?",
                 antwoorden: ["Een tiende deel van je oogst of inkomen, bestemd voor God en de tempel", "Tien munten die je jaarlijks moest betalen", "De tiende dag van elke maand, die je apart hield", "De tien geboden die je uit je hoofd leerde"],
                 correct: "Een tiende deel van je oogst of inkomen, bestemd voor God en de tempel",
-                bijbelplaats: "Lucas 18:12 · Lucas 11:42",
+                bijbelplaats: "Lucas 18:12; 11:42",
                 uitleg: "Een tiende deel van de oogst was bestemd voor de levieten. Zij verzorgden de dienst in de tempel en hadden als enige stam geen eigen land gekregen, dus dit was hun inkomen. De levieten gaven daar zelf weer een tiende deel van door aan de priesters. Daarnaast was er elke drie jaar een tiende voor de armen, de weduwen, de wezen en de vreemdelingen.\n\nDe farizeeër uit de gelijkenis gaf van al zijn inkomsten een tiende. Elders zegt Jezus dat de farizeeën zelfs van de kruiden in hun tuin een tiende gaven (Lucas 11:42)."
             }
         ],
