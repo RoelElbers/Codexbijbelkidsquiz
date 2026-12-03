@@ -506,7 +506,7 @@ const vragenData = {
                 antwoorden: ["Jezus", "Mozes", "Abraham", "Koning David"],
                 correct: "Jezus",
                 bijbelplaats: "Matteüs 2:1",
-                uitleg: "Onze kalender is bedóeld om vanaf de geboorte van Jezus te tellen. Hij is pas veel later bedacht, door een monnik die Dionysius heette, in het jaar 525. Het exacte geboortejaar klopt net niet: Jezus werd een paar jaar eerder geboren, toen koning Herodes nog leefde. Maar we tellen onze jaren nog altijd vanaf Zíjn geboorte."
+                uitleg: "Onze jaartelling is bedóéld om vanaf de geboorte van Jezus te tellen. Die is pas veel later bedacht, door een monnik die Dionysius heette, in het jaar 525. Het exacte geboortejaar klopt net niet: Jezus werd een paar jaar eerder geboren, toen koning Herodes nog leefde. Maar we tellen onze jaren nog altijd vanaf Zíjn geboorte."
             },
             {
                 vraag: "Wat waren Petrus en Andreas van beroep voordat ze Jezus volgden?",
@@ -554,7 +554,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 7:12"
             },
             {
-                vraag: "Jezus zei dat Zijn volgelingen als een bepaald ingrediënt moeten zijn — iets dat eten smaak geeft en bewaart. Met welk ingrediënt vergeleek Hij hen?",
+                vraag: "Jezus zei dat Zijn volgelingen als een bepaald ingrediënt zijn — iets wat eten smaak geeft en bewaart. Met welk ingrediënt vergeleek Hij hen?",
                 antwoorden: ["Zout", "Suiker", "Peper", "Meel"],
                 correct: "Zout",
                 bijbelplaats: "Matteüs 5:13"
