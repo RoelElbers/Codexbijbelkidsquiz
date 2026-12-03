@@ -1448,7 +1448,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             }
         ]
     },
-    // Lucas — vragenpool (62 vragen: beginner 12, advanced 17, expert 33)
+    // Lucas — vragenpool (61 vragen: beginner 12, advanced 17, expert 32)
     "Lucas": {
         beginner: [
             {
@@ -1635,7 +1635,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
         ],
         expert: [
             {
-                vraag: "Lucas begint zijn evangelie met een opdracht aan een man die Theofilus heet, en legt daarin uit waarom hij dit boek schreef. Wat noemt hij als reden?",
+                vraag: "Lucas begint zijn evangelie met een paar zinnen aan een man die Theofilus heet. Daarin legt hij uit waarom hij dit boek schreef. Wat noemt hij als reden?",
                 antwoorden: ["Dat Theofilus zeker zou weten dat wat hij geleerd had betrouwbaar is", "Dat Lucas zelf alles met eigen ogen had gezien", "Dat Theofilus het boek zou voorlezen in de tempel", "Dat Theofilus zelf ook een evangelie zou schrijven"],
                 correct: "Dat Theofilus zeker zou weten dat wat hij geleerd had betrouwbaar is",
                 bijbelplaats: "Lucas 1:1-4"
@@ -1665,7 +1665,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 1:18-22, 57-64"
             },
             {
-                vraag: "Welke profeet wordt geciteerd over Johannes de Doper, die 'een stem die roept in de woestijn' is?",
+                vraag: "Johannes de Doper wordt 'een stem die roept in de woestijn' genoemd. Van welke profeet komen die woorden?",
                 antwoorden: ["Mozes", "Jesaja", "Daniël", "Elia"],
                 correct: "Jesaja",
                 bijbelplaats: "Lucas 3:4-6"
@@ -1708,17 +1708,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 19:13"
             },
             {
-                vraag: "Hoe ver lag het dorp Emmaüs van Jeruzalem, volgens Lucas?",
+                vraag: "Hoe ver lag het dorp Emmaüs van Jeruzalem?",
                 antwoorden: ["Tien stadiën", "Zestig stadiën", "Honderd stadiën", "Tweehonderd stadiën"],
                 correct: "Zestig stadiën",
                 bijbelplaats: "Lucas 24:13",
                 uitleg: "Zestig stadiën is ruim elf kilometer — een wandeling van zo'n twee tot drie uur. Dat verklaart waarom de twee leerlingen onderweg alle tijd hadden om met hun onbekende reisgenoot te praten. In Emmaüs drongen ze aan dat Hij bleef, want het werd al avond. Toch liepen ze, toen ze Jezus hadden herkend, meteen dezelfde weg terug naar Jeruzalem. Welk dorp Emmaüs precies was, weet niemand zeker; er zijn meerdere plaatsen die er aanspraak op maken."
-            },
-            {
-                vraag: "In de gelijkenis van de onrechtvaardige rentmeester laat de rentmeester twee schuldenaren hun schuld verlagen. Waarin waren die schulden uitgedrukt?",
-                antwoorden: ["Goud en zilver", "Olie en tarwe", "Wijn en brood", "Geld en land"],
-                correct: "Olie en tarwe",
-                bijbelplaats: "Lucas 16:6-7"
             },
             {
                 vraag: "Een edelman deelt in een gelijkenis geldmaten uit aan zijn dienaren. Hoeveel daglonen was zo'n geldmaat waard?",
@@ -1741,11 +1735,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "In het Grieks heet deze maat <span class='grieks'>βάτος</span> (batos), naar de Hebreeuwse maat bat. Eén vat was volgens de meeste schattingen ongeveer 22 liter, zo'n twee volle emmers; sommige geleerden komen hoger uit. Honderd vat olie is dus ruim tweeduizend liter — en tien van die vaten samen vormden één kor."
             },
             {
-                vraag: "In de gelijkenis van de onrechtvaardige rentmeester was iemand honderd zakken tarwe schuldig. Ongeveer hoeveel ging er in één zo'n zak?",
+                vraag: "In de gelijkenis van de onrechtvaardige rentmeester was iemand honderd zakken tarwe schuldig. Hoeveel ging er ongeveer in één zak?",
                 antwoorden: ["Ongeveer 220 liter", "Ongeveer 22 liter", "Ongeveer 50 liter", "Ongeveer 2200 liter"],
                 correct: "Ongeveer 220 liter",
                 bijbelplaats: "Lucas 16:7",
-                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. Nederlandse bijbels vertalen dat tegenwoordig met 'zakken'. Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
+                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. In nieuwere Nederlandse bijbels staat 'zakken', in de Statenvertaling 'mudden'. Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
             },
             {
                 vraag: "Bij het Laatste Avondmaal sprak Jezus over een bijzondere afspraak tussen God en de mensen. Hoe noemde Hij die?",
@@ -1776,17 +1770,17 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Bestuurder over een deel van een verdeeld rijk, lager in rang dan een koning", "Opperbevelhebber van het Romeinse leger in een provincie, benoemd door de keizer zelf", "Hogepriester die de tempeldienst in Jeruzalem leidde", "Rechter in de Hoge Raad, de hoogste Joodse rechtbank"],
                 correct: "Bestuurder over een deel van een verdeeld rijk, lager in rang dan een koning",
                 bijbelplaats: "Lucas 3:1-2",
-                uitleg: "Toen Herodes de Grote stierf, verdeelde keizer Augustus zijn rijk onder drie zonen. Geen van hen kreeg de titel koning: Archelaüs werd etnarch, 'heerser over een volk', en Antipas en Filippus werden tetrarch. Tetrarch betekent letterlijk heerser over een vierde deel, maar in de praktijk was het de titel voor een vorst van lagere rang dan een koning.\n\nIn de eerste twee verzen van hoofdstuk 3 noemt Lucas de keizer, de stadhouder, drie tetrarchen én twee hogepriesters — hij zet het verhaal daarmee heel precies op de kaart van de wereldgeschiedenis."
+                uitleg: "Toen Herodes de Grote stierf, verdeelde keizer Augustus zijn rijk onder drie zonen. Geen van hen kreeg de titel koning: Archelaüs werd etnarch, 'heerser over een volk', en Antipas en Filippus werden tetrarch. Tetrarch betekent letterlijk heerser over een vierde deel; in de Statenvertaling staat daarom viervorst. In de praktijk was het de titel voor een vorst van lagere rang dan een koning.\n\nIn de eerste twee verzen van hoofdstuk 3 noemt Lucas de keizer, de stadhouder, drie tetrarchen én twee hogepriesters — hij zet het verhaal daarmee heel precies op de kaart van de wereldgeschiedenis."
             },
             {
-                vraag: "De Herodes die Jezus liet verhoren was niet dezelfde als de Herodes uit het kerstverhaal. Hoe zat dat?",
+                vraag: "De Herodes die Jezus verhoorde, was niet dezelfde als de Herodes uit het kerstverhaal. Hoe zat dat?",
                 antwoorden: ["De eerste was Herodes de Grote, de tweede zijn zoon Herodes Antipas", "Het was dezelfde man, maar hij was oud geworden", "Herodes was een titel en geen naam, net zoals keizer of farao", "De tweede was de kleinzoon van de eerste"],
                 correct: "De eerste was Herodes de Grote, de tweede zijn zoon Herodes Antipas",
                 bijbelplaats: "Lucas 23:7",
                 uitleg: "Herodes de Grote regeerde toen Jezus geboren werd en stierf kort daarna. Zijn rijk werd verdeeld onder zijn zonen. Herodes Antipas kreeg Galilea — hij is degene die Johannes de Doper liet onthoofden en die Jezus verhoorde. Nog weer later komt in Handelingen een Herodes Agrippa voor, een kleinzoon. Er lopen dus drie verschillende Herodessen door het Nieuwe Testament."
             },
             {
-                vraag: "De farizeeër in de gelijkenis zegt dat hij twee keer per week vast. Wat vroeg de wet eigenlijk?",
+                vraag: "In de gelijkenis van de farizeeër en de tollenaar zegt de farizeeër dat hij twee keer per week vast. Wat vroeg de wet eigenlijk?",
                 antwoorden: ["Eén vastendag per jaar, op Grote Verzoendag", "Elke week één dag, op de sabbat", "Vasten tijdens de hele veertig dagen voor Pesach", "De wet zei er niets over"],
                 correct: "Eén vastendag per jaar, op Grote Verzoendag",
                 bijbelplaats: "Lucas 18:12 · Leviticus 16:29",
@@ -1805,13 +1799,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 9:62"
             },
             {
-                vraag: "Jezus zegt tegen Simon dat de satan hem wil \"zeven als tarwe\". Wat gebeurt er bij het zeven?",
+                vraag: "Jezus zegt tegen Simon dat de satan de leerlingen wil \"zeven als tarwe\". Wat gebeurt er bij het zeven?",
                 antwoorden: ["Het graan wordt in een zeef flink heen en weer geschud, zodat het van steentjes en vuil wordt gescheiden", "Het graan wordt fijngemalen tussen twee stenen", "Het graan wordt in water gelegd zodat het bederf bovendrijft", "Het graan wordt geteld en in zakken verdeeld"],
                 correct: "Het graan wordt in een zeef flink heen en weer geschud, zodat het van steentjes en vuil wordt gescheiden",
                 bijbelplaats: "Lucas 22:31"
             },
             {
-                vraag: "In de gelijkenis zegt iemand dat hij vijf span ossen heeft gekocht. Wat is een span?",
+                vraag: "In de gelijkenis van het grote feestmaal zegt een van de genodigden dat hij vijf span ossen heeft gekocht. Wat is een span?",
                 antwoorden: ["Twee ossen die samen onder één juk trekken", "Een os met een wagen erachter", "De hoeveelheid land die één os op een dag ploegt", "Het touw waarmee een os wordt vastgezet"],
                 correct: "Twee ossen die samen onder één juk trekken",
                 bijbelplaats: "Lucas 14:19"
@@ -1824,7 +1818,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "Alle drie de geschenken zeggen iets. Het beste kleed is het eregewaad dat je een gast van aanzien gaf. Een ring hoorde bij iemand met aanzien en gezag; denk aan de farao die Jozef zijn ring gaf (Genesis 41:42). Vaak wordt gedacht aan een zegelring, waarmee je namens de familie zaken kon doen. En sandalen hoorden bij wie thuis is — blootsvoets liep je als je rouwde, gevangen was of niets bezat.\n\nDe zoon had onderweg bedacht dat hij zou vragen om dagloner te mogen worden, iemand die voor loon werkt en verder niets is. Maar dat zegt hij niet meer: zijn vader geeft hem alles terug wat bij een zoon hoort."
             },
             {
-                vraag: "De verloren zoon eindigt als varkenshoeder. Waarom is dat voor een Joodse lezer extra schrijnend?",
+                vraag: "De verloren zoon eindigt als varkenshoeder. Waarom is dat voor een Joodse toehoorder extra schrijnend?",
                 antwoorden: ["Varkens golden als onreine dieren; voor een Joodse toehoorder was dit werk diep vernederend", "Varkenshoeders moesten dag en nacht buiten blijven, ook als het stormde", "Het was het slechtst betaalde werk dat er bestond", "Alleen kinderen deden dat werk, geen volwassen mannen"],
                 correct: "Varkens golden als onreine dieren; voor een Joodse toehoorder was dit werk diep vernederend",
                 bijbelplaats: "Lucas 15:15 · Leviticus 11:7"
