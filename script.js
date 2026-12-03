@@ -731,9 +731,9 @@ const vragenData = {
                 bijbelplaats: "Matteüs 20:20-21"
             },
             {
-                vraag: "Met welke maaltijd, een Joods feest, vierde Jezus het Laatste Avondmaal met Zijn leerlingen?",
-                antwoorden: ["Het Loofhuttenfeest", "Het Pesach (Paasmaal)", "Het Wekenfeest", "De sabbatsmaaltijd"],
-                correct: "Het Pesach (Paasmaal)",
+                vraag: "Het Laatste Avondmaal was de maaltijd van een Joods feest. Welk feest was dat?",
+                antwoorden: ["Het Loofhuttenfeest", "Pesach, het Joodse paasfeest", "Het Wekenfeest", "De wekelijkse sabbat"],
+                correct: "Pesach, het Joodse paasfeest",
                 bijbelplaats: "Matteüs 26:17"
             },
             {
@@ -749,7 +749,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 1:17"
             },
             {
-                vraag: "Welke profeet wordt aangehaald: De maagd zal zwanger zijn en een zoon baren, en men zal Hem Immanuël noemen?",
+                vraag: "Matteüs haalt een profeet aan: \"De maagd zal zwanger zijn en een zoon baren, en men zal Hem de naam Immanuël geven.\" Welke profeet was dat?",
                 antwoorden: ["Jesaja", "Jeremia", "Daniël", "Maleachi"],
                 correct: "Jesaja",
                 bijbelplaats: "Matteüs 1:22-23 · Jesaja 7:14"
@@ -762,7 +762,7 @@ const vragenData = {
             },
             {
                 vraag: "Na Petrus en Andreas riep Jezus nog twee broers, die met hun vader Zebedeüs in de boot hun netten herstelden. Wie waren dat?",
-                antwoorden: ["Jakobus en Johannes", "Petrus en Andreas", "Filippus en Bartolomeüs", "Tomas en Matteüs"],
+                antwoorden: ["Jakobus en Johannes", "Barnabas en Marcus", "Filippus en Bartolomeüs", "Tomas en Matteüs"],
                 correct: "Jakobus en Johannes",
                 bijbelplaats: "Matteüs 4:21-22"
             },
@@ -773,15 +773,15 @@ const vragenData = {
                 bijbelplaats: "Matteüs 18:24"
             },
             {
-                vraag: "Op welk moment van de nacht kwam Jezus over het water naar de leerlingen toe, volgens Matteüs?",
+                vraag: "Op welk moment van de nacht kwam Jezus over het water naar de leerlingen toe?",
                 antwoorden: ["Vlak na het invallen van de duisternis, aan het begin van de avond", "Tijdens de vierde nachtwaak, aan het einde van de nacht", "Rond middernacht, precies midden in de nacht", "Toen de leerlingen net waren weggevaren en de storm nog moest beginnen"],
                 correct: "Tijdens de vierde nachtwaak, aan het einde van de nacht",
                 bijbelplaats: "Matteüs 14:25 · Johannes 6:4",
-                uitleg: "In Jezus' tijd verdeelden de Romeinen de nacht in vier 'nachtwaken'. Zo wisten de wachters wanneer ze elkaar moesten aflossen. De nacht liep van zonsondergang tot zonsopgang, en die werd in vier gelijke stukken verdeeld — in de winter waren die stukken dus wat langer dan in de zomer.\n\nDit verhaal speelt rond de lente, kort voor het Pesachfeest (Johannes 6:4). Dan zijn dag en nacht ongeveer even lang. De eerste nachtwaak liep dan van zo'n 18.00 tot 21.00 uur, de tweede tot middernacht, de derde tot 3.00 uur en de vierde van 3.00 tot 6.00 uur.\n\nJezus kwam dus in de vierde nachtwaak over het water lopen: in het laatste deel van de nacht, ergens tussen drie en zes uur."
+                uitleg: "In Jezus' tijd verdeelden de Romeinen de nacht in vier 'nachtwaken'. Zo wisten de wachters wanneer ze elkaar moesten aflossen. De nacht liep van zonsondergang tot zonsopgang en werd in vier gelijke stukken verdeeld — in de winter waren die stukken dus wat langer dan in de zomer.\n\nDit verhaal speelt in het voorjaar, kort voor het Pesachfeest (Johannes 6:4). Dan zijn dag en nacht ongeveer even lang. De eerste nachtwaak liep dan van zo'n 18.00 tot 21.00 uur, de tweede tot middernacht, de derde tot 3.00 uur en de vierde van 3.00 tot 6.00 uur.\n\nJezus kwam dus in de vierde nachtwaak over het water lopen: in het laatste deel van de nacht, ergens tussen drie en zes uur."
             },
             {
                 vraag: "Een denarie was een Romeinse zilveren munt. Hoeveel was die ongeveer waard?",
-                antwoorden: ["Het loon voor één dag werk", "Het loon voor één uur", "Het loon voor één jaar", "Een paar cent, het was de kleinste munt"],
+                antwoorden: ["Het loon voor één dag werk", "Het loon voor één uur", "Het loon voor één jaar", "Een paar cent: het was de kleinste munt"],
                 correct: "Het loon voor één dag werk",
                 bijbelplaats: "Matteüs 20:2"
             },
@@ -793,19 +793,19 @@ const vragenData = {
             },
             {
                 vraag: "In de gelijkenis van het zuurdesem mengt een vrouw zuurdesem door 'drie maten' (sata) meel. Wat valt op aan die hoeveelheid?",
-                antwoorden: ["Het was een heel grote hoeveelheid, genoeg om voor heel veel mensen brood te bakken", "Het was ongeveer precies de hoeveelheid meel die een gewoon gezin op één hele dag opat", "Het was precies genoeg voor één broodje", "Het was te weinig om brood van te bakken"],
+                antwoorden: ["Het was een heel grote hoeveelheid, genoeg om voor heel veel mensen brood te bakken", "Het was ongeveer de hoeveelheid meel voor het brood dat een gewoon gezin in één dag opat", "Het was precies genoeg voor één broodje", "Het was te weinig om brood van te bakken"],
                 correct: "Het was een heel grote hoeveelheid, genoeg om voor heel veel mensen brood te bakken",
                 bijbelplaats: "Matteüs 13:33"
             },
             {
-                vraag: "Jozef was op aarde de vader van Jezus. Wie was volgens Matteüs de vader van Jozef?",
+                vraag: "Jozef was op aarde de vader van Jezus. Wie noemt Matteüs als de vader van Jozef?",
                 antwoorden: ["Jakob", "Mattan", "Eleazar", "Achim"],
                 correct: "Jakob",
                 bijbelplaats: "Matteüs 1:6, 16 · Lucas 3:23, 31, 38 · Romeinen 1:3",
                 uitleg: "Jakob! In het evangelie van Matteüs staat: \"Jakob was de vader van Jozef.\" En Jozef was de man van Maria. Jozef was niet de biologische vader van Jezus, maar door God uitgekozen om Zijn vader op aarde te zijn.\n\nVoor de eerste christenen was het belangrijk dat Jezus een nakomeling van koning David was. Dat was Hij op twee manieren. Via Jozef, Zijn vader op aarde, had Hij recht op de troon van David: de koninklijke afstamming. En Paulus schrijft dat Jezus ook als mens uit de familie van David kwam: de biologische afstamming (Romeinen 1:3).\n\nMatteüs en Lucas geven allebei een stamboom, maar die lopen anders. Matteüs begint bij Abraham en volgt de lijn van de koningen, via Salomo, de zoon van David. Lucas begint bij Jezus en gaat terug in de tijd, via Natan, een andere zoon van David, helemaal tot Adam. Bij Lucas heet de vader van Jozef dan ook Eli. Hoe de twee stambomen precies bij elkaar passen, weten we niet zeker."
             },
             {
-                vraag: "Jezus verwees naar een profeet die drie dagen in een grote vis zat, als beeld van Zijn eigen opstanding. Over welke profeet ging het?",
+                vraag: "Jezus verwees naar een profeet die drie dagen in een grote vis zat, als beeld van Zijn eigen dood en opstanding. Over welke profeet ging het?",
                 antwoorden: ["Jona", "Elia", "Jesaja", "Daniël"],
                 correct: "Jona",
                 bijbelplaats: "Matteüs 12:39-40"
@@ -858,7 +858,7 @@ const vragenData = {
                 antwoorden: ["Als het sikkels waren: ongeveer vier daglonen, dus dertig stuks waren zo'n vier maanden loon", "Ongeveer één dagloon, net als een denarie", "Precies één jaarloon per stuk", "Het was geen echt geld, maar een tempelmunt zonder waarde"],
                 correct: "Als het sikkels waren: ongeveer vier daglonen, dus dertig stuks waren zo'n vier maanden loon",
                 bijbelplaats: "Matteüs 26:15 · 27:9-10 · Zacharia 11:12-13",
-                uitleg: "Matteüs noemt dertig zilverstukken, maar zegt niet welke munt het was. Meestal denkt men aan de sikkel, de munt waarmee ook de tempelbelasting werd betaald. Eén sikkel was ongeveer vier daglonen waard, dus dertig sikkels kwamen neer op vier maanden loon voor een gewone arbeider. Veel geld, maar geen fortuin.\n\nHet bedrag is niet toevallig: Matteüs vertelt zelf dat hiermee een oude profetie in vervulling ging (Matteüs 27:9-10). Bij de profeet Zacharia krijgt een herder precies dertig zilverstukken als loon, en dat geld wordt in de tempel voor de pottenbakker neergegooid (Zacharia 11:12-13)."
+                uitleg: "Matteüs noemt dertig zilverstukken, maar zegt niet welke munt het was. Meestal denkt men aan de sikkel, de munt waarmee ook de tempelbelasting werd betaald. Eén sikkel was ongeveer vier daglonen waard, dus dertig sikkels kwamen neer op vier maanden loon voor een gewone arbeider. Veel geld, maar geen fortuin.\n\nHet bedrag is niet toevallig: Matteüs vertelt zelf dat hiermee een oude profetie in vervulling ging (Matteüs 27:9-10). Hij noemt daarbij de profeet Jeremia, maar de woorden lijken het meest op die van Zacharia. Daar krijgt een herder precies dertig zilverstukken als loon, en dat geld wordt in de tempel voor de pottenbakker neergegooid (Zacharia 11:12-13)."
             },
             {
                 vraag: "Johannes de Doper zegt over degene die na hem komt: Hij heeft de wan in Zijn hand. Wat voor werktuig wordt hier met 'wan' bedoeld?",
@@ -895,20 +895,21 @@ const vragenData = {
                 antwoorden: ["Het zout uit de Dode Zee zat vol andere mineralen; in vocht spoelde het zoute deel eruit en bleef er smakeloos gruis over", "Zout wordt oud en verliest dan vanzelf zijn smaak", "Zout dat je te lang bewaart verandert in zand", "Zout verliest zijn smaak als er licht op valt"],
                 correct: "Het zout uit de Dode Zee zat vol andere mineralen; in vocht spoelde het zoute deel eruit en bleef er smakeloos gruis over",
                 bijbelplaats: "Matteüs 5:13 · Lucas 14:34-35",
-                uitleg: "Wat men zout noemde, waren brokken van de oever van de Dode Zee. Daar zit naast echt zout ook gips en kalk in. Echt zout lost sneller op dan die andere stoffen, dus lag zo'n brok lang in een vochtige voorraadkamer, dan trok het zoute eruit en bleef er korrelig gruis over dat nergens meer naar smaakte.\n\nEen beetje goed zout werd soms op de akker of de mesthoop gebruikt, maar dit gruis was daar ook niet meer goed voor (Lucas 14:35). Dus strooide men het op de paden. Vandaar dat Jezus zegt dat het wordt weggeworpen en vertrapt."
+                uitleg: "Veel zout kwam in brokken van de oever van de Dode Zee. Daar zitten naast echt zout ook gips en kalk in. Echt zout lost sneller op dan die andere stoffen. Lag zo'n brok lang in een vochtige voorraadkamer, dan trok het zout eruit en bleef er korrelig gruis over dat nergens meer naar smaakte.\n\nEen beetje goed zout werd soms op de akker of de mesthoop gebruikt, maar dit gruis was daar ook niet meer goed voor (Lucas 14:35). Dus strooide men het op de paden. Vandaar dat Jezus zegt dat het wordt weggeworpen en vertrapt."
             },
             {
-                vraag: "Jozef wilde Maria \"in stilte verlaten\" toen bleek dat zij zwanger was. Waarom was dat nodig, terwijl ze nog niet getrouwd waren?",
+                vraag: "Jozef wilde Maria \"in stilte verlaten\" toen bleek dat zij zwanger was. Waarom moest dat officieel geregeld worden, terwijl ze nog niet getrouwd waren?",
                 antwoorden: ["Een verloving was al juridisch bindend; verbreken kon alleen met een officiële scheidbrief", "Hij had haar bruidsschat al betaald en die moest hij terugvragen", "Ze woonden al samen, dus hij moest verhuizen", "Alleen een priester mocht een verloving beëindigen"],
                 correct: "Een verloving was al juridisch bindend; verbreken kon alleen met een officiële scheidbrief",
                 bijbelplaats: "Matteüs 1:19, 24",
-                uitleg: "Trouwen ging in twee stappen. Eerst de verloving, waarbij de afspraak juridisch werd vastgelegd — vanaf dat moment heette je al man en vrouw en kon je alleen nog uit elkaar met een scheidbrief. Pas na een tijd van voorbereiding, vaak zo'n jaar, haalde de bruidegom zijn bruid op en begon het feest en het samenwonen. Jozef en Maria zaten dus in die tussenperiode. Dat verklaart waarom Matteüs Jozef \"haar man\" noemt terwijl het huwelijk nog niet voltrokken was."
+                uitleg: "Trouwen ging in twee stappen. Eerst de verloving, waarbij de afspraak juridisch werd vastgelegd — vanaf dat moment heette je al man en vrouw en kon je alleen nog uit elkaar met een scheidbrief. Pas na een tijd van voorbereiding, vaak zo'n jaar, haalde de bruidegom zijn bruid op bij haar ouders. Dan werd de bruiloft gevierd en gingen ze samenwonen. Jozef en Maria zaten dus in die tussenperiode. Dat verklaart waarom Matteüs Jozef \"haar man\" noemt terwijl het huwelijk nog niet voltrokken was."
             },
             {
                 vraag: "Jezus hekelt leiders die zeggen: zweren bij de tempel telt niet, maar zweren bij het goud van de tempel wel. Wat was daar mis mee?",
-                antwoorden: ["Zo maakten zij van een eed een spel met regels, terwijl je gewoon de waarheid hoort te spreken", "Zweren was helemaal verboden en zij deden het toch", "Zij zwoeren bij goud, en dat was afgoderij", "Alleen priesters mochten een eed afleggen"],
+                antwoorden: ["Zo maakten zij van een eed een spel met regels, terwijl je gewoon de waarheid hoort te spreken", "Zij lieten anderen in hun plaats zweren", "Zij zwoeren bij goud, en dat was afgoderij", "Alleen priesters mochten een eed afleggen"],
                 correct: "Zo maakten zij van een eed een spel met regels, terwijl je gewoon de waarheid hoort te spreken",
-                bijbelplaats: "Matteüs 23:16"
+                bijbelplaats: "Matteüs 23:16-22 · 5:37",
+                uitleg: "Sommige leiders hadden regels bedacht over welke eed wel telde en welke niet. Zwoer je bij de tempel, dan hoefde je je belofte niet na te komen. Zwoer je bij het goud van de tempel, dan wel. Jezus zegt dat dit nergens op slaat: het goud is juist heilig omdat het in de tempel is, en wie bij de tempel zweert, zweert bij God die daar woont. Zo werd een eed een trucje om onder je belofte uit te komen. Jezus wil dat je gewoon de waarheid spreekt: laat je ja ja zijn en je nee nee."
             },
             {
                 vraag: "De tien meisjes wachtten 's nachts op de bruidegom, maar hij liet lang op zich wachten. Wat deden de meisjes in de tussentijd?",
@@ -929,7 +930,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 27:7"
             },
             {
-                vraag: "In de gelijkenis laat de dienaar zijn medeknecht in de gevangenis zetten tot hij betaalt. Kon iemand in die tijd echt gevangengezet worden voor een schuld?",
+                vraag: "In de gelijkenis van de onbarmhartige dienaar laat die dienaar zijn medeknecht in de gevangenis zetten tot hij betaalt. Kon iemand in die tijd echt gevangengezet worden voor een schuld?",
                 antwoorden: ["Ja, een schuldeiser kon iemand via de rechter laten opsluiten tot de schuld betaald was", "Nee, wie zijn schulden niet betaalde, werd het land uitgezet", "Ja, maar alleen bij schulden aan de koning", "Nee, schulden werden altijd na zeven jaar kwijtgescholden"],
                 correct: "Ja, een schuldeiser kon iemand via de rechter laten opsluiten tot de schuld betaald was",
                 bijbelplaats: "Matteüs 18:30 · 5:25-26"
@@ -939,7 +940,7 @@ const vragenData = {
                 antwoorden: ["Kwastjes die elke Joodse man aan zijn mantel droeg, om aan de geboden te denken", "De gouden rand die alleen leraren mochten dragen", "Een strook met daarop zijn naam geborduurd", "De rand die je opvouwde om er geld in te bewaren"],
                 correct: "Kwastjes die elke Joodse man aan zijn mantel droeg, om aan de geboden te denken",
                 bijbelplaats: "Matteüs 9:20",
-                uitleg: "In Numeri 15 staat dat het volk kwastjes aan de hoeken van hun kleren moest maken, met een blauwe draad erin. Ze waren bedoeld als geheugensteun: zie je ze, dan denk je aan Gods geboden. Jezus droeg ze dus gewoon, zoals iedere Joodse man. Later verwijt Hij sommige leiders dat ze hun kwastjes extra lang maken — hetzelfde verwijt als bij de brede gebedsriemen: goed bedoeld, maar bedoeld om gezien te worden."
+                uitleg: "In Numeri 15 staat dat de Israëlieten kwastjes aan de hoeken van hun kleren moesten maken, met een blauwe draad erin. Ze waren bedoeld als geheugensteun: zie je ze, dan denk je aan Gods geboden. Jezus droeg ze dus gewoon, zoals iedere Joodse man. Later verwijt Hij sommige leiders dat ze hun kwastjes extra lang maken — hetzelfde verwijt als bij de brede gebedsriemen: op zich goed, maar zij deden het om gezien te worden."
             },
             {
                 vraag: "Jezus verwijst naar David, die de \"toonbroden\" at. Wat waren dat?",
@@ -949,8 +950,8 @@ const vragenData = {
             },
             {
                 vraag: "De vijf onverstandige meisjes namen geen olie mee voor hun lampen. Wat voor olie was dat?",
-                antwoorden: ["Olijfolie, die je in een schaaltje goot waarin een pit brandde", "Dierlijk vet dat men smolt boven het vuur", "Kostbare parfumolie uit het oosten", "Aardolie die men uit de bodem bij de Dode Zee haalde"],
-                correct: "Olijfolie, die je in een schaaltje goot waarin een pit brandde",
+                antwoorden: ["Olijfolie, de gewone brandstof voor lampen in die tijd", "Dierlijk vet dat men smolt boven het vuur", "Kostbare parfumolie uit het oosten", "Aardolie die men uit de bodem bij de Dode Zee haalde"],
+                correct: "Olijfolie, de gewone brandstof voor lampen in die tijd",
                 bijbelplaats: "Matteüs 25:3"
             },
             {
@@ -958,7 +959,7 @@ const vragenData = {
                 antwoorden: ["Zij hoorden bij de rouw: men huurde muzikanten en klaagvrouwen in", "Zij hadden een dokter laten halen en wachtten tot die kwam", "Zij oefenden voor de tempeldienst van de volgende dag", "Zij verjoegen met lawaai de dieren van het erf"],
                 correct: "Zij hoorden bij de rouw: men huurde muzikanten en klaagvrouwen in",
                 bijbelplaats: "Matteüs 9:23",
-                uitleg: "Rouwen deed je in het openbaar en met veel geluid. Men huurde fluitspelers en klaagvrouwen in. In de Joodse wetten die iets later zijn opgeschreven, staat zelfs dat een man bij de begrafenis van zijn vrouw, hoe arm hij ook was, minstens twee fluitspelers en één klaagvrouw moest inhuren. Luid misbaar was een teken van respect voor de gestorvene. Jezus stuurde hen allemaal weg en zei dat het meisje sliep. De mensen lachten Hem uit. Toen nam Hij haar hand en stond ze op."
+                uitleg: "Rouwen deed je in het openbaar en met veel geluid. Men huurde fluitspelers en klaagvrouwen in. In de Joodse wetten die iets later zijn opgeschreven, staat zelfs dat een man bij de begrafenis van zijn vrouw, hoe arm hij ook was, minstens twee fluitspelers en één klaagvrouw moest inhuren. Luid misbaar was een teken van respect voor de gestorvene. Jezus zei dat het meisje sliep. De mensen lachten Hem uit. Hij stuurde hen allemaal weg, nam haar hand, en ze stond op."
             },
             {
                 vraag: "Jezus noemt sommige leiders \"witgepleisterde graven\". Waarom waren graven wit gekalkt?",
