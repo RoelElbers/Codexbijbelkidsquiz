@@ -362,6 +362,9 @@ bijbelpapier). Dit is de officiële spelling (Woordenlijst), geen
 eerbiedshoofdletter. De veldnaam bijbelplaats in de code wordt nooit
 aangepast; de regel geldt alleen voor tekst die de speler of bezoeker leest.
 
+Meervoud of exemplaar van het boek: bijbels (kleine letter), bijv.
+'in oudere bijbels'. De naam: de Bijbel.
+
 ### Bijbelplaatsen
 
 - Nummering volgens **Nederlandse bijbels** (NBV, NBG, Willibrord). Die wijkt

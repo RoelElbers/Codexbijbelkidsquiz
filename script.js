@@ -1677,7 +1677,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 3:23-38"
             },
             {
-                vraag: "Jezus stuurde tweeënzeventig leerlingen twee aan twee voor Zich uit — in sommige Bijbels staat zeventig. Wat moesten zij onderweg doen?",
+                vraag: "Jezus stuurde tweeënzeventig leerlingen twee aan twee voor Zich uit — in sommige bijbels staat zeventig. Wat moesten zij onderweg doen?",
                 antwoorden: ["Vooruitgaan naar elke stad waar Jezus nog zou komen, zieken genezen en Gods koninkrijk aankondigen", "Een lijst maken van alle zieken, zodat Jezus later bij hen langs kon gaan", "In elke synagoge de boekrol van Jesaja voorlezen, zoals Jezus in Nazaret had gedaan", "Van huis tot huis trekken en in elke stad bij zo veel mogelijk gezinnen aan tafel gaan"],
                 correct: "Vooruitgaan naar elke stad waar Jezus nog zou komen, zieken genezen en Gods koninkrijk aankondigen",
                 bijbelplaats: "Lucas 10:1-9",
@@ -1731,7 +1731,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Ongeveer 10 meter", "Ongeveer 185 meter", "Ongeveer 1 kilometer", "Ongeveer 5 kilometer"],
                 correct: "Ongeveer 185 meter",
                 bijbelplaats: "Lucas 24:13",
-                uitleg: "Een stadie was ongeveer 185 meter; de precieze lengte verschilde per plaats. Het Griekse woord is stadion, en daar komt ons woord voor het sportveld vandaan: de hardloopbaan in een Grieks stadion was één stadie lang — in Olympia ruim 192 meter. In Nederlandse Bijbels staat het meervoud stadiën. Ook het woord stadium komt ervan: zo heette de renbaan in het Latijn. Later ging het 'fase' betekenen, zoals in 'een vroeg stadium' — een afstand is het dan niet meer."
+                uitleg: "Een stadie was ongeveer 185 meter; de precieze lengte verschilde per plaats. Het Griekse woord is stadion, en daar komt ons woord voor het sportveld vandaan: de hardloopbaan in een Grieks stadion was één stadie lang — in Olympia ruim 192 meter. In Nederlandse bijbels staat het meervoud stadiën. Ook het woord stadium komt ervan: zo heette de renbaan in het Latijn. Later ging het 'fase' betekenen, zoals in 'een vroeg stadium' — een afstand is het dan niet meer."
             },
             {
                 vraag: "In de gelijkenis van de onrechtvaardige rentmeester was iemand honderd vat olie schuldig. Ongeveer hoeveel liter ging er in één vat?",
@@ -1745,7 +1745,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Ongeveer 220 liter", "Ongeveer 22 liter", "Ongeveer 50 liter", "Ongeveer 2200 liter"],
                 correct: "Ongeveer 220 liter",
                 bijbelplaats: "Lucas 16:7",
-                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. Nederlandse Bijbels vertalen dat tegenwoordig met 'zakken'. Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
+                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. Nederlandse bijbels vertalen dat tegenwoordig met 'zakken'. Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
             },
             {
                 vraag: "Bij het Laatste Avondmaal sprak Jezus over een bijzondere afspraak tussen God en de mensen. Hoe noemde Hij die?",
@@ -4640,7 +4640,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             antwoorden: ["De vergadering waarop de burgers samen beslisten", "De school waar de jongens van de stad les kregen", "Het bestuur dat door de keizer was aangesteld", "De tempel waar men de goden van de stad diende"],
             correct: "De vergadering waarop de burgers samen beslisten",
             bijbelplaats: "1 Tessalonicenzen 1:1",
-            uitleg: "Ekklesia was al lang vóór het christendom een gewoon Grieks woord voor een vergadering. In Griekse steden kon het de bijeenkomst zijn waarin burgers over zaken van de stad beslisten. In de Griekse vertaling van het Oude Testament was het ook het woord voor de samenkomst van Gods volk. De eerste christenen gebruikten datzelfde woord voor hun eigen gemeenschap. Daarom kan het in Nederlandse Bijbels worden vertaald met \"gemeente\" of \"kerk\"."
+            uitleg: "Ekklesia was al lang vóór het christendom een gewoon Grieks woord voor een vergadering. In Griekse steden kon het de bijeenkomst zijn waarin burgers over zaken van de stad beslisten. In de Griekse vertaling van het Oude Testament was het ook het woord voor de samenkomst van Gods volk. De eerste christenen gebruikten datzelfde woord voor hun eigen gemeenschap. Daarom kan het in Nederlandse bijbels worden vertaald met \"gemeente\" of \"kerk\"."
         },
         {
             vraag: "Paulus waarschuwt voor mensen die \"ongeregeld\" leven. Welk beeld past bij het Griekse woord dat hij gebruikt?",
@@ -6149,7 +6149,7 @@ vragenData["Petrus & Judas"] = {
             antwoorden: ["Henoch", "Noach", "Metusalem", "Set"],
             correct: "Henoch",
             bijbelplaats: "Judas 14",
-            uitleg: "Judas haalt hier een oude profetie van Henoch aan. Deze woorden zijn ook bekend uit het oude Boek Henoch, een Joods geschrift uit de eeuwen rond de tijd van Jezus. In de meeste christelijke Bijbels staat dit boek niet. In Ethiopië is dat anders: de Ethiopisch-Orthodoxe Tewahedo Kerk heeft het Boek Henoch wel in haar Bijbel staan."
+            uitleg: "Judas haalt hier een oude profetie van Henoch aan. Deze woorden zijn ook bekend uit het oude Boek Henoch, een Joods geschrift uit de eeuwen rond de tijd van Jezus. In de meeste christelijke bijbels staat dit boek niet. In Ethiopië is dat anders: de Ethiopisch-Orthodoxe Tewahedo Kerk heeft het Boek Henoch wel in haar Bijbel staan."
         },
         {
             vraag: "Petrus richt zijn eerste brief aan gelovigen die verspreid wonen. Hoe noemt hij hen?",
