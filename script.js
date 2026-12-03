@@ -612,18 +612,18 @@ const vragenData = {
             },
             {
                 vraag: "In de gelijkenis van de talenten: wat deed de dienaar die maar één talent had gekregen?",
-                antwoorden: ["Hij ging ermee handelen en verdiende er nog een talent bij", "Hij begroef het in de grond", "Hij gaf het weg aan de armen in zijn dorp", "Hij ging ermee gokken en had alles verloren"],
+                antwoorden: ["Hij ging ermee handelen en verdiende er nog een talent bij", "Hij begroef het in de grond", "Hij gaf het weg aan de armen in zijn dorp", "Hij ging ermee gokken en verloor alles"],
                 correct: "Hij begroef het in de grond",
                 bijbelplaats: "Matteüs 25:14-30"
             },
             {
-                vraag: "Wat zei Jezus dat je moest doen als iemand je op de ene wang slaat?",
+                vraag: "Wat zei Jezus dat je moet doen als iemand je op de ene wang slaat?",
                 antwoorden: ["Terugslaan", "De andere wang ook toekeren", "Weglopen", "De ander meteen bij de rechter aanklagen"],
                 correct: "De andere wang ook toekeren",
                 bijbelplaats: "Matteüs 5:39"
             },
             {
-                vraag: "Een engel waarschuwde Jozef in een droom dat koning Herodes het kind Jezus zocht. Wat moest hij doen?",
+                vraag: "Een engel waarschuwde Jozef in een droom dat koning Herodes het kind Jezus zocht. Wat moest Jozef doen?",
                 antwoorden: ["Met Maria en het kind naar Egypte vluchten", "Het kind in het geheim bij familie in Nazaret verbergen", "Zo snel mogelijk naar koning Herodes gaan", "Met het gezin de bergen bij Betlehem in trekken"],
                 correct: "Met Maria en het kind naar Egypte vluchten",
                 bijbelplaats: "Matteüs 2:13"
@@ -659,15 +659,15 @@ const vragenData = {
                 bijbelplaats: "Matteüs 10:5"
             },
             {
-                vraag: "Jezus riep Zijn eerste leerlingen bij het meer. Wat deden ze toen Hij zei 'volg mij'?",
+                vraag: "Jezus riep Zijn eerste leerlingen bij het meer. Wat deden ze toen Hij zei: 'Volg Mij'?",
                 antwoorden: ["Ze vroegen eerst of ze hun boot mochten verkopen", "Ze lieten meteen hun netten achter en gingen mee", "Ze gingen eerst afscheid nemen van hun familie", "Ze zeiden dat ze de volgende dag zouden komen"],
                 correct: "Ze lieten meteen hun netten achter en gingen mee",
                 bijbelplaats: "Matteüs 4:18-22"
             },
             {
                 vraag: "Jozef van Arimatea gaf zijn eigen nieuwe graf aan Jezus. Waarom was dat zo bijzonder?",
-                antwoorden: ["Zo'n graf was bedoeld voor de eigen familie, generatie na generatie", "Omdat het naast het graf van koning David lag", "Omdat er al een profeet in begraven lag", "Omdat hij het van de Romeinen had gekregen"],
-                correct: "Zo'n graf was bedoeld voor de eigen familie, generatie na generatie",
+                antwoorden: ["Omdat zo'n graf bedoeld was voor de eigen familie, generatie na generatie", "Omdat het naast het graf van koning David lag", "Omdat er al een profeet in begraven lag", "Omdat hij het van de Romeinen had gekregen"],
+                correct: "Omdat zo'n graf bedoeld was voor de eigen familie, generatie na generatie",
                 bijbelplaats: "Matteüs 27:57-60",
                 uitleg: "Een graf als dat van Jozef was geen kuil in de grond maar een kamer, uitgehakt in de zachte kalksteen rond Jeruzalem. Zulke graven hadden vooral rijkere families. Binnen liepen stenen banken langs de wanden, en de ingang werd afgesloten met een zware steen. Zo'n graf was bedoeld voor een familie en werd van generatie op generatie gebruikt. Juist daarom valt op wat Matteüs vertelt: Jozef van Arimatea legde Jezus in zijn eigen nieuwe graf, terwijl Jezus niet tot zijn familie hoorde."
             },
@@ -676,12 +676,12 @@ const vragenData = {
                 antwoorden: ["Hij bestuurde Judea namens Rome en was er de hoogste rechter", "Hij was de burgemeester van Jeruzalem en hield toezicht op de markten", "Hij was de opperpriester van de Romeinse tempel", "Hij inde de belasting voor de keizer in Rome"],
                 correct: "Hij bestuurde Judea namens Rome en was er de hoogste rechter",
                 bijbelplaats: "Matteüs 27:2 · Johannes 18:31",
-                uitleg: "Judea was een klein maar onrustig gebied, en werd bestuurd door een prefect: een Romeinse ambtenaar met een eigen legereenheid. Pilatus woonde niet in Jeruzalem maar in Caesarea aan zee. Tijdens de grote feesten kwam hij naar de stad, want dan waren er enorme aantallen pelgrims en was de kans op onrust het grootst.\n\nHij had een bevoegdheid die de Joodse leiders niet hadden: volgens het evangelie van Johannes mochten zij zelf niemand ter dood brengen (Johannes 18:31). Precies daarom moest Jezus na het verhoor door de Hoge Raad alsnog bij hem komen."
+                uitleg: "Judea was een klein maar onrustig gebied en werd bestuurd door een prefect: een Romeinse ambtenaar met een eigen legereenheid. Pilatus woonde niet in Jeruzalem maar in Caesarea aan zee. Tijdens de grote feesten kwam hij naar de stad, want dan waren er enorme aantallen pelgrims en was de kans op onrust het grootst.\n\nHij had een bevoegdheid die de Joodse leiders niet hadden: zij mochten zelf niemand ter dood brengen (Johannes 18:31). Precies daarom moest Jezus na het verhoor door de Hoge Raad alsnog bij hem komen."
             },
             {
                 vraag: "Jezus zegt: een stad op een berg kan niet verborgen blijven. Waarom bouwde men steden op een heuvel?",
-                antwoorden: ["Om vijanden ver van tevoren te zien aankomen en je makkelijker te verdedigen", "Omdat het daar koeler was in de zomer", "Omdat er boven op de heuvels in de winter sneeuw lag waar de kinderen konden spelen", "Omdat er op de heuvels meer water te vinden was"],
-                correct: "Om vijanden ver van tevoren te zien aankomen en je makkelijker te verdedigen",
+                antwoorden: ["Om vijanden al van ver te zien aankomen en je makkelijker te verdedigen", "Omdat het daar koeler was in de zomer", "Omdat er boven op de heuvels in de winter sneeuw lag waar de kinderen konden spelen", "Omdat er op de heuvels meer water te vinden was"],
+                correct: "Om vijanden al van ver te zien aankomen en je makkelijker te verdedigen",
                 bijbelplaats: "Matteüs 5:14",
                 uitleg: "Veel oude steden in Israël lagen op een heuvel. Dat was geen kwestie van uitzicht maar van overleven: een vijand moest omhoog vechten, en jij zag hem al van ver aankomen. De muren stonden op de rand, zodat de helling zelf al een deel van de verdediging was. Water haalde men uit een bron beneden, soms via een tunnel die van binnenuit was uitgehakt.\n\nEn omdat die steden hoog en licht van kleur waren, waren ze bij helder weer van kilometers ver te zien. Precies dat gebruikt Jezus als beeld."
             },
@@ -699,19 +699,19 @@ const vragenData = {
                 uitleg: "Joodse mannen van twintig jaar en ouder betaalden één keer per jaar een halve sikkel voor de tempel. Van dat geld werden vooral de dagelijkse offers betaald, de wierook en de broden die in het heiligdom lagen. Wat overbleef, ging onder meer naar het onderhoud van het gebouw. Het was dus geen belasting voor de Romeinen, maar geld dat de Joden zelf bijeenbrachten voor hun eigen tempel."
             },
             {
-                vraag: "In de gelijkenis huurt de eigenaar nog arbeiders in \"op het elfde uur\". Wat betekent dat?",
+                vraag: "In de gelijkenis van de arbeiders in de wijngaard huurt de eigenaar nog arbeiders in \"op het elfde uur\". Wat betekent dat?",
                 antwoorden: ["Een uur voor het einde van de werkdag", "Om elf uur 's ochtends, halverwege de dag", "De elfde dag van de maand", "Het elfde uur na middernacht"],
                 correct: "Een uur voor het einde van de werkdag",
                 bijbelplaats: "Matteüs 20:6-9"
             },
             {
-                vraag: "De eigenaar vond mannen werkloos op het marktplein staan. Waarom stonden zij daar?",
+                vraag: "De eigenaar van de wijngaard vond mannen werkloos op het marktplein staan. Waarom stonden zij daar?",
                 antwoorden: ["Daar wachtten dagloners tot iemand hen voor die dag inhuurde", "Daar werd de belasting geïnd en moesten zij hun beurt afwachten", "Daar deelden de rijken elke ochtend brood uit", "Daar kwamen zij samen om te bidden voor werk"],
                 correct: "Daar wachtten dagloners tot iemand hen voor die dag inhuurde",
                 bijbelplaats: "Matteüs 20:3"
             },
             {
-                vraag: 'De zaligsprekingen zijn uitspraken van Jezus die allemaal beginnen met "Gelukkig zijn…". Tijdens welke beroemde toespraak sprak Hij ze uit?',
+                vraag: 'De zaligsprekingen zijn uitspraken van Jezus die allemaal beginnen met "Gelukkig…" of "Zalig…". Tijdens welke beroemde toespraak sprak Hij ze uit?',
                 antwoorden: ["De Bergrede", "De Woestijnpreek", "De Tempelrede", "De Zeepreek"],
                 correct: "De Bergrede",
                 bijbelplaats: "Matteüs 5:3-12"
