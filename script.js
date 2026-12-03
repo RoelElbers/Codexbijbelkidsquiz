@@ -1458,7 +1458,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 1:26-28"
             },
             {
-                vraag: "Wie was de oude priester die te horen kreeg dat hij en zijn vrouw Elisabet nog een zoon zouden krijgen — Johannes de Doper?",
+                vraag: "Een oude priester kreeg te horen dat hij en zijn vrouw nog een zoon zouden krijgen: Johannes de Doper. Hoe heette die priester?",
                 antwoorden: ["Zacharias", "Simeon", "Eli", "Aäron"],
                 correct: "Zacharias",
                 bijbelplaats: "Lucas 1:5-13"
@@ -1470,7 +1470,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 1:13, 36"
             },
             {
-                vraag: "Waarom moesten Jozef en Maria naar Betlehem reizen volgens Lucas?",
+                vraag: "Lucas vertelt waarom Jozef en Maria naar Betlehem moesten reizen. Wat was de reden?",
                 antwoorden: ["Voor een bruiloft", "Voor een volkstelling die keizer Augustus had bevolen", "Op vakantie", "Voor het grote jaarlijkse feest in de tempel van Jeruzalem"],
                 correct: "Voor een volkstelling die keizer Augustus had bevolen",
                 bijbelplaats: "Lucas 2:1-5"
@@ -1480,7 +1480,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["In een mand van gevlochten riet", "Op een zacht bed in de herberg", "In een voederbak", "In een mooi versierd houten wiegje"],
                 correct: "In een voederbak",
                 bijbelplaats: "Lucas 2:7",
-                uitleg: "In oudere Bijbels heet zo'n voederbak een kribbe. Het was een stenen of houten bak waar de dieren uit aten. Lucas vertelt er meteen bij waarom Jezus daarin lag: er was voor hen geen plaats in het gastenverblijf."
+                uitleg: "In oudere bijbels heet zo'n voederbak een kribbe. Het was een stenen of houten bak waar de dieren uit aten. Lucas vertelt er meteen bij waarom Jezus daarin lag: er was voor hen geen plaats in het gastenverblijf."
             },
             {
                 vraag: "Aan wie verschenen de engelen om als eersten te vertellen dat Jezus geboren was?",
@@ -1489,7 +1489,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 2:8-14"
             },
             {
-                vraag: "Wat deed Jezus toen Hij twaalf jaar oud was, en Zijn ouders Hem na drie dagen zoeken terugvonden in Jeruzalem?",
+                vraag: "Wat deed Jezus toen Hij twaalf jaar oud was en Zijn ouders Hem na drie dagen zoeken terugvonden in Jeruzalem?",
                 antwoorden: ["Hij hielp op de markt een koopman met het verkopen van zijn waren", "Hij zat in de tempel tussen de leraren, Hij luisterde en stelde vragen", "Hij hielp de tempeldienaren met het schoonmaken van de voorhof", "Hij speelde bij de stadspoort met kinderen die Hij onderweg had leren kennen"],
                 correct: "Hij zat in de tempel tussen de leraren, Hij luisterde en stelde vragen",
                 bijbelplaats: "Lucas 2:41-47"
@@ -1507,20 +1507,20 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 10:30-37"
             },
             {
-                vraag: "Jezus kwam op bezoek bij twee zussen. De één had het druk met het bedienen van de gasten, de ander zat aan Zijn voeten te luisteren. Hoe heetten ze?",
+                vraag: "Jezus kwam op bezoek bij twee zussen. De een had het druk met het bedienen van de gasten, de ander zat aan Zijn voeten te luisteren. Hoe heetten ze?",
                 antwoorden: ["Lea en Rachel", "Marta en Maria", "Hanna en Naomi", "Mirjam en Sara"],
                 correct: "Marta en Maria",
                 bijbelplaats: "Lucas 10:38-42"
             },
             {
                 vraag: 'Jezus vertelde vaak een "gelijkenis". Wat is dat?',
-                antwoorden: ["Een kort verhaal om iets belangrijks mee uit te leggen", "Een lang lied dat je samen in de tempel hoort te zingen", "Een gebed dat je elke dag hardop uitspreekt", "Een regel waar iedereen zich aan moest houden"],
+                antwoorden: ["Een kort verhaal om iets belangrijks mee uit te leggen", "Een lang lied dat je samen in de tempel hoort te zingen", "Een gebed dat je elke dag hardop uitspreekt", "Een regel waar iedereen zich aan moet houden"],
                 correct: "Een kort verhaal om iets belangrijks mee uit te leggen",
                 bijbelplaats: "Lucas 15:3"
             },
             {
                 vraag: "Wat liet de vader doen toen de verloren zoon thuiskwam?",
-                antwoorden: ["Hij nam hem aan als knecht, zoals de zoon zelf had gevraagd", "Hij liet het gemeste kalf slachten en hield een feestmaal", "Hij gaf iedereen de opdracht om hem te negeren", "Hij stuurde hem terug waar hij vandaan gekomen was"],
+                antwoorden: ["Hij nam hem aan als knecht, zoals de zoon van plan was te vragen", "Hij liet het gemeste kalf slachten en hield een feestmaal", "Hij gaf iedereen de opdracht om hem te negeren", "Hij stuurde hem terug waar hij vandaan gekomen was"],
                 correct: "Hij liet het gemeste kalf slachten en hield een feestmaal",
                 bijbelplaats: "Lucas 15:23"
             }
