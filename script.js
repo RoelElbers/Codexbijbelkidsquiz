@@ -1246,8 +1246,8 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Waar begint het Marcus-evangelie mee?",
-                antwoorden: ["Het begin van het verhaal van Jezus", "Het begin van het evangelie van Jezus Christus de Zoon van God", "Het geslachtsregister van Jezus, helemaal terug tot aan koning David", "Er was eens, lang geleden, in een land hier ver vandaan"],
-                correct: "Het begin van het evangelie van Jezus Christus de Zoon van God",
+                antwoorden: ["Het begin van het verhaal van Jezus", "Het begin van het evangelie van Jezus Christus, de Zoon van God", "Het geslachtsregister van Jezus, helemaal terug tot aan koning David", "Er was eens, lang geleden, in een land hier ver vandaan"],
+                correct: "Het begin van het evangelie van Jezus Christus, de Zoon van God",
                 bijbelplaats: "Marcus 1:1"
             },
             {
@@ -1274,7 +1274,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Korban", "Talita koemi", "Effata", "Maranata"],
                 correct: "Talita koemi",
                 bijbelplaats: "Marcus 5:41",
-                uitleg: "Talita koemi betekent 'Meisje, ik zeg je, sta op'. Marcus schrijft vaker Aramese woorden op zoals Jezus ze uitsprak, en zet de vertaling er meteen achter — hij schreef voor lezers die die taal niet kenden. Zo doet hij het ook bij effata ('Ga open') en abba ('Vader')."
+                uitleg: "Talita koemi betekent 'Meisje, Ik zeg je, sta op'. Marcus schrijft vaker Aramese woorden op zoals Jezus ze uitsprak, en zet de vertaling er meteen achter — hij schreef voor lezers die die taal niet kenden. Zo doet hij het ook bij effata ('Ga open') en abba ('Vader')."
             },
             {
                 vraag: "Welke drie leerlingen nam Jezus mee de berg op bij Zijn verheerlijking, en ook mee naar Getsemane?",
@@ -1289,7 +1289,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 15:34"
             },
             {
-                vraag: "Met welke munt liet Jezus de strikvraag over belasting aan de keizer beantwoorden — de munt met de afbeelding van de keizer erop?",
+                vraag: "Bij de strikvraag over belasting aan de keizer liet Jezus een munt brengen met de afbeelding van de keizer erop. Welke munt was dat?",
                 antwoorden: ["Een denarie", "Een talent", "Een pond", "Een sikkel"],
                 correct: "Een denarie",
                 bijbelplaats: "Marcus 12:15-16"
@@ -1299,7 +1299,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Denariën", "Lepta", "Ponden", "Talenten"],
                 correct: "Lepta",
                 bijbelplaats: "Marcus 12:42",
-                uitleg: "Het muntje dat de arme weduwe gaf, heet in het Grieks een lepton; twee lepta waren samen precies één quadrans. In oudere Nederlandse Bijbels heet het een penning — wat dat woord daar precies aanduidt, lees je in Ontdekken bij Geld, onder Grieks geld."
+                uitleg: "De muntjes die de arme weduwe gaf, heten in het Grieks lepta (één lepton); twee lepta waren samen precies één quadrans. In oudere Nederlandse bijbels heten ze penningen — wat dat woord daar precies aanduidt, lees je in Ontdekken bij Geld, onder Grieks geld."
             },
             {
                 vraag: "De Romeinen verdeelden de nacht in 'nachtwaken'. In hoeveel wachten, en hoe lang duurde elk ongeveer?",
@@ -1329,13 +1329,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 8:29 · Johannes 1:41"
             },
             {
-                vraag: 'Volgens Marcus stierf Jezus op het "negende uur". Hoe laat was dat ongeveer?',
+                vraag: 'Jezus stierf op het "negende uur". Hoe laat was dat ongeveer?',
                 antwoorden: ["Ongeveer drie uur 's middags", "Ongeveer negen uur 's ochtends", "Rond middernacht", "Bij zonsopgang"],
                 correct: "Ongeveer drie uur 's middags",
                 bijbelplaats: "Marcus 15:33-34"
             },
             {
-                vraag: "Jezus zei dat het makkelijker is voor een kameel om door het oog van een naald te gaan dan voor een rijke om het Koninkrijk van God binnen te gaan. Wat bedoelde Hij daarmee?",
+                vraag: "Jezus zei dat het makkelijker is voor een kameel om door het oog van een naald te gaan dan voor een rijke om het koninkrijk van God binnen te gaan. Wat bedoelde Hij daarmee?",
                 antwoorden: [
                     "Dat het uit eigen kracht onmogelijk is — alleen bij God is het mogelijk",
                     "Dat een rijke nooit gered kan worden",
@@ -1344,10 +1344,10 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 ],
                 correct: "Dat het uit eigen kracht onmogelijk is — alleen bij God is het mogelijk",
                 bijbelplaats: "Marcus 10:25-27",
-                uitleg: "Het is een onmogelijk beeld: een enorme kameel die door een piepklein naaldgaatje moet. Dat kán gewoon niet — en dat is precies de bedoeling. De leerlingen schrikken ervan en vragen: \"Wie kan er dan nog gered worden?\" Jezus antwoordt: \"Bij mensen is dit onmogelijk, maar bij God is alles mogelijk.\"\n\nEn juist daar zit het hoopvolle. Niemand — rijk of arm — kan zichzelf redden. Maar wat voor mensen onmogelijk is, maakt God mogelijk. Het is dus geen sombere boodschap, maar een uitnodiging om op God te vertrouwen."
+                uitleg: "Het is een onmogelijk beeld: een enorme kameel die door een piepklein naaldgaatje moet. Dat kán gewoon niet — en dat is precies de bedoeling. De leerlingen schrikken ervan en vragen: \"Wie kan er dan nog gered worden?\" Jezus antwoordt: \"Bij mensen is dat onmogelijk, maar niet bij God, want bij God is alles mogelijk.\"\n\nEn juist daar zit het hoopvolle. Niemand — rijk of arm — kan zichzelf redden. Maar wat voor mensen onmogelijk is, maakt God mogelijk. Het is dus geen sombere boodschap, maar een uitnodiging om op God te vertrouwen."
             },
             {
-                vraag: "Bij Jezus' intocht in Jeruzalem roepen de mensen \"Hosanna!\". Wat riepen ze daarmee eigenlijk?",
+                vraag: "Bij Jezus' intocht in Jeruzalem roepen de mensen \"Hosanna!\". Wat roepen ze daarmee eigenlijk?",
                 antwoorden: ["Red ons", "Vrede zij met jou", "Leve de koning", "Dank aan God"],
                 correct: "Red ons",
                 bijbelplaats: "Marcus 11:9 · Psalm 118:25",
@@ -1372,14 +1372,14 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 14:32"
             },
             {
-                vraag: "Marcus schrijft dat het avond werd en de sabbat aanbrak. Wanneer begon een nieuwe dag bij de Joden?",
+                vraag: "Marcus schrijft dat het avond werd en dat het de dag vóór de sabbat was. Wanneer begon een nieuwe dag bij de Joden?",
                 antwoorden: ["Bij zonsondergang, dus de avond hoorde al bij de volgende dag", "Om middernacht, net als bij ons", "Bij zonsopgang, als het licht werd", "Om twaalf uur 's middags"],
                 correct: "Bij zonsondergang, dus de avond hoorde al bij de volgende dag",
                 bijbelplaats: "Marcus 15:42",
-                uitleg: "Dat verklaart de haast rond de begrafenis van Jezus. Hij stierf op vrijdagmiddag, en zodra de zon onderging begon de sabbat — dan mocht er niet meer gewerkt worden. Jozef van Arimatea had dus maar een paar uur. Ook de vrouwen moesten wachten tot de sabbat voorbij was; vroeg op zondagmorgen gingen zij naar het graf."
+                uitleg: "Dat verklaart de haast rond de begrafenis van Jezus. Hij stierf op vrijdagmiddag, en zodra de zon onderging, begon de sabbat — dan mocht er niet meer gewerkt worden. Jozef van Arimatea had dus maar een paar uur. Ook de vrouwen moesten wachten tot de sabbat voorbij was; vroeg op zondagmorgen gingen zij naar het graf."
             },
             {
-                vraag: "De genezen man ging het verhaal vertellen in \"Dekapolis\". Wat was dat?",
+                vraag: "De man die Jezus in het gebied van de Gerasenen van de demonen had bevrijd, ging zijn verhaal vertellen in \"Dekapolis\". Wat was dat?",
                 antwoorden: ["Een gebied met tien Griekse steden, de meeste ten oosten van het meer van Galilea en de Jordaan", "De tiende wijk van Jeruzalem", "Een groep van tien dorpen rond Nazaret", "Het gebied waar tien stammen van Israël woonden"],
                 correct: "Een gebied met tien Griekse steden, de meeste ten oosten van het meer van Galilea en de Jordaan",
                 bijbelplaats: "Marcus 5:19-20",
@@ -1390,10 +1390,10 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Havensteden aan de kust, buiten Israël, waar vooral niet-Joden woonden", "Twee dorpen vlak bij Nazaret", "Het bergland waar de Samaritanen woonden", "Twee Romeinse legerkampen in de woestijn"],
                 correct: "Havensteden aan de kust, buiten Israël, waar vooral niet-Joden woonden",
                 bijbelplaats: "Marcus 7:24",
-                uitleg: "Twee oude havensteden aan de kust van het huidige Libanon, buiten Israël. Ze leefden van de zeehandel en van purperverf, gewonnen uit zeeslakken — vandaar dat purper zo duur was. In het Oude Testament komen ze vaak voor als het toonbeeld van rijkdom en hoogmoed.\n\nDaarmee kwam Jezus in een gebied waar een Joodse leraar niet werd verwacht. Marcus vertelt dat Hij daar onopgemerkt wilde blijven, maar dat lukte niet: juist daar spreekt de Syro-Fenicische vrouw Hem aan over de kruimels onder de tafel."
+                uitleg: "Tyrus en Sidon waren twee oude havensteden aan de kust van het huidige Libanon, buiten Israël. Ze leefden van de zeehandel en van purperverf, gewonnen uit zeeslakken. Voor een klein beetje verf waren duizenden slakken nodig — vandaar dat purper zo duur was. In het Oude Testament komen ze vaak voor als het toonbeeld van rijkdom en hoogmoed.\n\nDaarmee kwam Jezus in een gebied waar een Joodse leraar niet werd verwacht. Marcus vertelt dat Hij daar onopgemerkt wilde blijven, maar dat lukte niet: juist daar spreekt de Syro-Fenicische vrouw Hem aan over de kruimels onder de tafel."
             },
             {
-                vraag: "Tijdens de storm lag Jezus in de boot te slapen. Waar lag Hij?",
+                vraag: "Tijdens de storm lag Jezus in de boot te slapen. Welke plek in de boot was dat?",
                 antwoorden: ["Het verhoogde achterdek, waar de stuurman zat en waar een kussen lag om op te zitten", "De ruimte onder het dek, waar de lading werd bewaard", "Een net dat achterin was opgehangen om op te liggen", "De voorplecht, waar het droogst was"],
                 correct: "Het verhoogde achterdek, waar de stuurman zat en waar een kussen lag om op te zitten",
                 bijbelplaats: "Marcus 4:38",
@@ -1441,8 +1441,8 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Aan het kruis kreeg Jezus zure wijn aangeboden op een spons. Wat was dat voor drank?",
-                antwoorden: ["Goedkope wijn met water, wat de soldaten zelf dronken tegen de dorst", "Wijn die bedorven was en daarom werd weggegooid", "Wijn uit de tempel, die alleen de priesters mochten drinken", "Een dure wijn die een rijke voorbijganger had meegebracht"],
-                correct: "Goedkope wijn met water, wat de soldaten zelf dronken tegen de dorst",
+                antwoorden: ["Goedkope wijn met water, die de soldaten zelf dronken tegen de dorst", "Wijn die bedorven was en daarom werd weggegooid", "Wijn uit de tempel, die alleen de priesters mochten drinken", "Een dure wijn die een rijke voorbijganger had meegebracht"],
+                correct: "Goedkope wijn met water, die de soldaten zelf dronken tegen de dorst",
                 bijbelplaats: "Marcus 15:23, 36",
                 uitleg: "Soldaten dronken posca, verdunde wijn die zuur smaakte maar goed de dorst leste. Marcus vertelt dat iemand een spons in die zure wijn doopte en Jezus te drinken gaf. Eerder had Jezus wijn met mirre geweigerd. Waarom die werd aangeboden, zegt Marcus niet; vaak wordt gedacht dat hij de pijn moest verzachten."
             }
