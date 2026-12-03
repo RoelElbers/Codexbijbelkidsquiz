@@ -857,7 +857,7 @@ const vragenData = {
                 vraag: "Judas kreeg dertig zilverstukken. Wat was zo'n zilverstuk ongeveer waard?",
                 antwoorden: ["Als het sikkels waren: ongeveer vier daglonen, dus dertig stuks waren zo'n vier maanden loon", "Ongeveer één dagloon, net als een denarie", "Precies één jaarloon per stuk", "Het was geen echt geld, maar een tempelmunt zonder waarde"],
                 correct: "Als het sikkels waren: ongeveer vier daglonen, dus dertig stuks waren zo'n vier maanden loon",
-                bijbelplaats: "Matteüs 26:15 · 27:9-10 · Zacharia 11:12-13",
+                bijbelplaats: "Matteüs 26:15; 27:9-10 · Zacharia 11:12-13",
                 uitleg: "Matteüs noemt dertig zilverstukken, maar zegt niet welke munt het was. Meestal denkt men aan de sikkel, de munt waarmee ook de tempelbelasting werd betaald. Eén sikkel was ongeveer vier daglonen waard, dus dertig sikkels kwamen neer op vier maanden loon voor een gewone arbeider. Veel geld, maar geen fortuin.\n\nHet bedrag is niet toevallig: Matteüs vertelt zelf dat hiermee een oude profetie in vervulling ging (Matteüs 27:9-10). Hij noemt daarbij de profeet Jeremia, maar de woorden lijken het meest op die van Zacharia. Daar krijgt een herder precies dertig zilverstukken als loon, en dat geld wordt in de tempel voor de pottenbakker neergegooid (Zacharia 11:12-13)."
             },
             {
@@ -908,7 +908,7 @@ const vragenData = {
                 vraag: "Jezus hekelt leiders die zeggen: zweren bij de tempel telt niet, maar zweren bij het goud van de tempel wel. Wat was daar mis mee?",
                 antwoorden: ["Zo maakten zij van een eed een spel met regels, terwijl je gewoon de waarheid hoort te spreken", "Zij lieten anderen in hun plaats zweren", "Zij zwoeren bij goud, en dat was afgoderij", "Alleen priesters mochten een eed afleggen"],
                 correct: "Zo maakten zij van een eed een spel met regels, terwijl je gewoon de waarheid hoort te spreken",
-                bijbelplaats: "Matteüs 23:16-22 · 5:37",
+                bijbelplaats: "Matteüs 23:16-22; 5:37",
                 uitleg: "Sommige leiders hadden regels bedacht over welke eed wel telde en welke niet. Zwoer je bij de tempel, dan hoefde je je belofte niet na te komen. Zwoer je bij het goud van de tempel, dan wel. Jezus zegt dat dit nergens op slaat: het goud is juist heilig omdat het in de tempel is, en wie bij de tempel zweert, zweert bij God die daar woont. Zo werd een eed een trucje om onder je belofte uit te komen. Jezus wil dat je gewoon de waarheid spreekt: laat je ja ja zijn en je nee nee."
             },
             {
@@ -933,7 +933,7 @@ const vragenData = {
                 vraag: "In de gelijkenis van de onbarmhartige dienaar laat die dienaar zijn medeknecht in de gevangenis zetten tot hij betaalt. Kon iemand in die tijd echt gevangengezet worden voor een schuld?",
                 antwoorden: ["Ja, een schuldeiser kon iemand via de rechter laten opsluiten tot de schuld betaald was", "Nee, wie zijn schulden niet betaalde, werd het land uitgezet", "Ja, maar alleen bij schulden aan de koning", "Nee, schulden werden altijd na zeven jaar kwijtgescholden"],
                 correct: "Ja, een schuldeiser kon iemand via de rechter laten opsluiten tot de schuld betaald was",
-                bijbelplaats: "Matteüs 18:30 · 5:25-26"
+                bijbelplaats: "Matteüs 18:30; 5:25-26"
             },
             {
                 vraag: "Een zieke vrouw raakte \"de zoom van Zijn kleed\" aan. Wat zat daar precies?",
