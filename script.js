@@ -1626,11 +1626,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "De Samaritanen waren verwanten van de Joden, met dezelfde eerste vijf bijbelboeken. Maar ze aanbaden God op de berg Gerizim in plaats van in Jeruzalem, en dat verschil liep hoog op — ruim een eeuw voor Jezus' geboorte liet de Joodse vorst Johannes Hyrkanus zelfs de Samaritaanse tempel verwoesten. Johannes schrijft dan ook dat Joden niet met Samaritanen omgingen (Johannes 4:9).\n\nDat maakt de gelijkenis scherp: de priester en de leviet horen erbij, en juist de buitenstaander doet wat nodig is."
             },
             {
-                vraag: "De farizeeër in de gelijkenis zegt dat hij tienden geeft van alles wat hij binnenkrijgt. Wat zijn tienden?",
+                vraag: "In de gelijkenis van de farizeeër en de tollenaar zegt de farizeeër dat hij tienden geeft van alles wat hij binnenkrijgt. Wat zijn tienden?",
                 antwoorden: ["Een tiende deel van je oogst of inkomen, bestemd voor God en de tempel", "Tien munten die je jaarlijks moest betalen", "De tiende dag van elke maand, die je apart hield", "De tien geboden die je uit je hoofd leerde"],
                 correct: "Een tiende deel van je oogst of inkomen, bestemd voor God en de tempel",
-                bijbelplaats: "Lucas 18:12; 11:42",
-                uitleg: "Een tiende deel van de oogst was bestemd voor de levieten. Zij verzorgden de dienst in de tempel en hadden als enige stam geen eigen land gekregen, dus dit was hun inkomen. De levieten gaven daar zelf weer een tiende deel van door aan de priesters. Daarnaast was er elke drie jaar een tiende voor de armen, de weduwen, de wezen en de vreemdelingen.\n\nDe farizeeër uit de gelijkenis gaf van al zijn inkomsten een tiende. Elders zegt Jezus dat de farizeeën zelfs van de kruiden in hun tuin een tiende gaven (Lucas 11:42)."
+                bijbelplaats: "Lucas 18:12; 11:42 · Deuteronomium 14:28-29",
+                uitleg: "Een tiende deel van de oogst was bestemd voor de levieten. Zij verzorgden de dienst in de tempel en hadden als enige stam geen eigen land gekregen, dus dit was hun inkomen. De levieten gaven daar zelf weer een tiende deel van door aan de priesters. Daarnaast was er elke drie jaar een tiende voor de levieten en voor de vreemdelingen, de wezen en de weduwen.\n\nDe farizeeër uit de gelijkenis gaf van al zijn inkomsten een tiende. Elders zegt Jezus dat de farizeeën zelfs van de kruiden in hun tuin een tiende gaven (Lucas 11:42)."
             }
         ],
         expert: [
