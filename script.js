@@ -1951,7 +1951,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Eeuwig leven", "Een lang leven op aarde", "Dat hij nooit meer water uit de put hoeft te halen", "Genezing van ziekten"],
                 correct: "Eeuwig leven",
                 bijbelplaats: "Johannes 4:13-15 · Jeremia 2:13",
-                uitleg: "In het Grieks staat er hudōr zōn, \"levend water\". De Bijbel maakt verschil tussen gewoon water en levend water, in het Hebreeuws van het Oude Testament majim chajiem. Gewoon water stond stil, bijvoorbeeld in een regenbak die in de rots was uitgehakt. Levend water stroomde: het kwam uit een bron of een rivier, was fris en bleef altijd in beweging. De profeet Jeremia noemt God zelfs \"de bron van levend water\".\n\nDaarom denkt de Samaritaanse vrouw eerst aan echt stromend water: dan hoeft ze niet meer elke dag naar de put te lopen (vers 15). Maar Jezus bedoelt iets anders: het leven dat Hij geeft en dat nooit opdroogt, het eeuwige leven."
+                uitleg: "In het Grieks staat er hudōr zōn, \"levend water\", in het Hebreeuws van het Oude Testament majim chajiem. Daarmee bedoelde men stromend water uit een bron of een rivier: fris en altijd in beweging. Water uit een regenbak werd ook gedronken, maar het stond stil en kon muf worden. De profeet Jeremia noemt God zelfs \"de bron van levend water\".\n\nDaarom denkt de Samaritaanse vrouw eerst aan echt stromend water: dan hoeft ze niet meer elke dag naar de put te lopen (vers 15). Maar Jezus bedoelt iets anders: het leven dat Hij geeft en dat nooit opdroogt, het eeuwige leven."
             },
             {
                 vraag: "Hoeveel mannen waren er bij de broodvermenigvuldiging?",
@@ -2215,8 +2215,8 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Bij de arrestatie van Jezus kwam er een cohort mee, een afdeling van het Romeinse leger. Hoe groot was zo'n cohort?",
-                antwoorden: ["Een paar honderd soldaten, een tiende deel van een legioen", "Ongeveer tachtig man, de groep van één centurio", "Ongeveer tien soldaten met één aanvoerder", "Het hele Romeinse leger in Judea"],
-                correct: "Een paar honderd soldaten, een tiende deel van een legioen",
+                antwoorden: ["Zo'n vijfhonderd soldaten, een tiende deel van een legioen", "Ongeveer tachtig man, de groep van één centurio", "Ongeveer tien soldaten met één aanvoerder", "Het hele Romeinse leger in Judea"],
+                correct: "Zo'n vijfhonderd soldaten, een tiende deel van een legioen",
                 bijbelplaats: "Johannes 18:3",
                 uitleg: "Het Romeinse leger was opgedeeld in legioenen van zo'n vijfduizend man, en elk legioen bestond weer uit tien cohorten. In Jeruzalem lag één cohort gelegerd, in de burcht Antonia naast de tempel. Vooral tijdens de feesten, wanneer de stad volstroomde met pelgrims en de kans op onrust het grootst was, hielden de soldaten van daaruit de tempel goed in de gaten. Johannes is de enige evangelist die vertelt dat er Romeinse soldaten meekwamen bij de arrestatie; de andere drie noemen alleen de tempelwacht."
             },
