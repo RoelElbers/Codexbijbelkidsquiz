@@ -5619,14 +5619,16 @@ a.tekst-link { width: fit-content; text-align: center; }
 }
 
 /* =========================================================================
-   TELEFOON RECHTOP — schermvullend-knop kleiner en dichter in de hoek. De
-   knop staat fixed boven alle schermen; de tekst scrolt eronder door en kan
-   er niet omheen lopen. Op 412px begon hij 8px vóór het eind van de
-   tekstkolom (die eindigt 64px van de rand) en dekte hij het laatste woord
-   van een regel af. Zo blijft er 11-12px ruimte. 44px is nog steeds een
-   gangbare maat om met een vinger te tikken.
+   TELEFOON (RECHTOP EN LIGGEND) — schermvullend-knop kleiner en dichter in
+   de hoek. De knop staat fixed boven alle schermen; de tekst scrolt eronder
+   door en kan er niet omheen lopen. Rechtop op 412px begon hij 8px vóór het
+   eind van de tekstkolom (die eindigt 64px van de rand) en dekte hij het
+   laatste woord van een regel af; zo blijft er 11-12px ruimte. Liggend
+   (max-height: 500px) bleef er in het woordenboek maar 5px over; daarom
+   geldt de regel daar ook. 44px is nog steeds een gangbare maat om met een
+   vinger te tikken.
 ========================================================================= */
-@media (max-width: 600px) {
+@media (max-width: 600px), (max-height: 500px) {
     .fullscreen-button {
         top: 8px;
         right: 8px;
@@ -5636,6 +5638,17 @@ a.tekst-link { width: fit-content; text-align: center; }
     .fullscreen-button svg {
         width: 22px;
         height: 22px;
+    }
+}
+
+/* Telefoon rechtop: schermtitels kleiner. Op 4rem (64px) was één lang woord
+   ("Woordenboek", "waarschijnlijk") breder dan de tekstkolom en werd het aan
+   de rand afgekapt. 2.5rem laat het langste woord ook op 360px passen;
+   overflow-wrap breekt alleen als een woord tóch te lang is. */
+@media (max-width: 600px) {
+    .quiz-title {
+        font-size: 2.5rem;
+        overflow-wrap: break-word;
     }
 }
 
