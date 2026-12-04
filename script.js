@@ -1947,14 +1947,14 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 1:1"
             },
             {
-                vraag: "Jezus belooft de Samaritaanse vrouw 'levend water'. Wat krijgt degene die daarvan drinkt?",
-                antwoorden: ["Eeuwig leven", "Een lang leven op aarde", "Dat je nooit meer water uit de put hoeft te halen", "Genezing van ziekten"],
+                vraag: "Jezus spreekt met de Samaritaanse vrouw over 'levend water'. Wat belooft Hij aan wie daarvan drinkt?",
+                antwoorden: ["Eeuwig leven", "Een lang leven op aarde", "Dat hij nooit meer water uit de put hoeft te halen", "Genezing van ziekten"],
                 correct: "Eeuwig leven",
                 bijbelplaats: "Johannes 4:13-15 · Jeremia 2:13",
-                uitleg: "In het Grieks staat er hudōr zōn, \"levend water\". De Bijbel maakt verschil tussen gewoon water en levend water, in het Hebreeuws van het Oude Testament majim chajiem. Gewoon water stond stil, bijvoorbeeld in een regenbak die in de rots was uitgehakt. Levend water stroomde: het kwam uit een bron of een rivier, was fris en bleef altijd in beweging. De profeet Jeremia noemt God zelfs \"de bron van levend water\".\n\nDaarom denkt de Samaritaanse vrouw eerst aan gewoon drinkwater: dan hoeft ze niet meer elke dag naar de put te lopen (vers 15). Maar Jezus bedoelt iets anders: het leven dat Hij geeft en dat nooit opdroogt, het eeuwige leven."
+                uitleg: "In het Grieks staat er hudōr zōn, \"levend water\". De Bijbel maakt verschil tussen gewoon water en levend water, in het Hebreeuws van het Oude Testament majim chajiem. Gewoon water stond stil, bijvoorbeeld in een regenbak die in de rots was uitgehakt. Levend water stroomde: het kwam uit een bron of een rivier, was fris en bleef altijd in beweging. De profeet Jeremia noemt God zelfs \"de bron van levend water\".\n\nDaarom denkt de Samaritaanse vrouw eerst aan echt stromend water: dan hoeft ze niet meer elke dag naar de put te lopen (vers 15). Maar Jezus bedoelt iets anders: het leven dat Hij geeft en dat nooit opdroogt, het eeuwige leven."
             },
             {
-                vraag: "Hoeveel mannen waren er volgens Johannes bij de broodvermenigvuldiging?",
+                vraag: "Hoeveel mannen waren er bij de broodvermenigvuldiging?",
                 antwoorden: ["Ongeveer 1000", "Ongeveer 2000", "Ongeveer 5000", "Ongeveer 10.000"],
                 correct: "Ongeveer 5000",
                 bijbelplaats: "Johannes 6:10"
@@ -1966,13 +1966,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 11:25"
             },
             {
-                vraag: "Waaraan zouden de mensen volgens Jezus kunnen zien dat iemand bij Hem hoort?",
+                vraag: "Jezus zei dat iedereen aan één ding zou kunnen zien dat Zijn leerlingen bij Hem horen. Wat was dat?",
                 antwoorden: ["Dat ze veel bidden", "Dat ze elkaar liefhebben", "Dat ze veel kennis hebben", "Dat ze altijd witte kleren dragen"],
                 correct: "Dat ze elkaar liefhebben",
                 bijbelplaats: "Johannes 13:34-35"
             },
             {
-                vraag: "Wat beloofde Jezus aan Zijn leerlingen te zenden na Zijn vertrek, ook wel 'de Trooster' of 'de Pleitbezorger' genoemd?",
+                vraag: "Jezus beloofde Zijn leerlingen dat na Zijn vertrek 'de Trooster' of 'de Pleitbezorger' zou komen. Wie of wat bedoelde Hij daarmee?",
                 antwoorden: ["Engelen", "De Heilige Geest", "Een profeet", "Een nieuw boek"],
                 correct: "De Heilige Geest",
                 bijbelplaats: "Johannes 14:16-17, 26"
@@ -1990,13 +1990,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 21:15-17"
             },
             {
-                vraag: "Een man genaamd Nikodemus kwam 's nachts bij Jezus op bezoek. Tot welke groep behoorde hij?",
+                vraag: "Een man die Nikodemus heette, kwam 's nachts bij Jezus op bezoek. Tot welke groep behoorde hij?",
                 antwoorden: ["De farizeeën", "De Romeinse soldaten", "De tollenaars", "De vissers"],
                 correct: "De farizeeën",
                 bijbelplaats: "Johannes 3:1"
             },
             {
-                vraag: "Jezus vertelde over een schaapskooi waar de schapen 's nachts veilig binnen zijn. Hij zei dat de schapen alleen langs Hem naar binnen konden. Hoe noemde Hij Zichzelf in dat beeld?",
+                vraag: "Jezus vertelde over een schaapskooi waar de schapen 's nachts veilig binnen zijn. Hij zei dat de schapen alleen via Hem naar binnen konden. Hoe noemde Hij Zichzelf in dat beeld?",
                 antwoorden: ["De deur", "De muur", "Het dak", "Het raam"],
                 correct: "De deur",
                 bijbelplaats: "Johannes 10:7-9"
@@ -2008,8 +2008,8 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 15:1"
             },
             {
-                vraag: "Jezus zei: 'Ik ben het ___ dat leven geeft.' Welk woord hoort hier?",
-                antwoorden: ["brood", "water", "wijn", "vis"],
+                vraag: "Jezus zei: 'Ik ben het ___ dat leven geeft.' Welk woord hoort op de open plek?",
+                antwoorden: ["brood", "water", "zout", "vuur"],
                 correct: "brood",
                 bijbelplaats: "Johannes 6:35"
             },
@@ -2020,32 +2020,32 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 15:5"
             },
             {
-                vraag: "Twee leerlingen noemen Jezus \"Rabbi\". Johannes vertelt er meteen bij wat dat woord betekent. Wat is het?",
+                vraag: "Twee leerlingen noemen Jezus \"Rabbi\". Johannes vertelt er meteen bij wat dat betekent. Wat betekent \"Rabbi\"?",
                 antwoorden: ["Meester", "Redder", "Vriend", "Koning"],
                 correct: "Meester",
                 bijbelplaats: "Johannes 1:38"
             },
             {
                 vraag: "Jezus wast de voeten van Zijn leerlingen. Waarom was dat zo opvallend?",
-                antwoorden: ["In een huis was dit werk voor de laagste bediende, en Hij deed het als hun meester", "Het mocht alleen op de sabbat gebeuren en het was geen sabbat", "Het was een taak van de gastvrouw, niet van een man", "Het gebeurde normaal pas na de maaltijd, niet ervoor"],
-                correct: "In een huis was dit werk voor de laagste bediende, en Hij deed het als hun meester",
+                antwoorden: ["In een huis was dit werk voor de laagste bediende, terwijl Hij hun meester was", "Het mocht alleen op de sabbat gebeuren en het was geen sabbat", "Het was een taak van de gastvrouw, niet van een man", "Het gebeurde normaal pas na de maaltijd, niet ervoor"],
+                correct: "In een huis was dit werk voor de laagste bediende, terwijl Hij hun meester was",
                 bijbelplaats: "Johannes 13:5"
             },
             {
                 vraag: "Jezus stelt de goede herder tegenover een huurling. Wat is het verschil?",
-                antwoorden: ["Een huurling past op voor geld en vlucht bij gevaar, want de schapen zijn niet van hem", "Een huurling werkt alleen in de zomer, een herder het hele jaar", "Een huurling mag de schapen niet aanraken, een herder wel", "Een huurling hoedt runderen, een herder schapen"],
-                correct: "Een huurling past op voor geld en vlucht bij gevaar, want de schapen zijn niet van hem",
+                antwoorden: ["Een huurling hoedt de schapen voor geld en vlucht bij gevaar, want ze zijn niet van hem", "Een huurling werkt alleen in de zomer, een herder het hele jaar", "Een huurling mag de schapen niet aanraken, een herder wel", "Een huurling hoedt runderen, een herder schapen"],
+                correct: "Een huurling hoedt de schapen voor geld en vlucht bij gevaar, want ze zijn niet van hem",
                 bijbelplaats: "Johannes 10:12"
             },
             {
                 vraag: "Wat zei Tomas toen hij Jezus na de opstanding zag?",
-                antwoorden: ["Mijn Heer en mijn God!", "Het is echt Jezus!", "Vergeef mij", "Eerst wil ik Uw handen zien"],
+                antwoorden: ["Mijn Heer en mijn God!", "Het is echt Jezus!", "Vergeef mij", "Waarom bent U eerst zonder mij gekomen?"],
                 correct: "Mijn Heer en mijn God!",
                 bijbelplaats: "Johannes 20:28"
             },
             {
-                vraag: "Wie kwam als eerste bij het graf van Jezus op de eerste dag van de week, volgens Johannes?",
-                antwoorden: ["Petrus", "Maria Magdalena", "Johannes", "De twaalf leerlingen"],
+                vraag: "Johannes vertelt wie er op de eerste dag van de week als eerste bij het graf van Jezus kwam. Wie was dat?",
+                antwoorden: ["Petrus", "Maria Magdalena", "Tomas", "De twaalf leerlingen"],
                 correct: "Maria Magdalena",
                 bijbelplaats: "Johannes 20:1"
             }
