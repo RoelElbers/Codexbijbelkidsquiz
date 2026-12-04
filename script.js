@@ -2160,13 +2160,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 vraag: 'Jezus zat moe bij de put toen Hij de Samaritaanse vrouw ontmoette. Het was "ongeveer het zesde uur". Hoe laat was dat?',
                 antwoorden: [
                     "Rond het middaguur (12 uur)",
-                    "'s Ochtends vroeg (9 uur)",
-                    "'s Middags laat (3 uur)",
+                    "Aan het begin van de ochtend (9 uur)",
+                    "Halverwege de middag (3 uur)",
                     "Bij zonsondergang (6 uur 's avonds)"
                 ],
                 correct: "Rond het middaguur (12 uur)",
                 bijbelplaats: "Johannes 4:6",
-                uitleg: "Geteld vanaf zonsopgang is het 'zesde uur' ongeveer twaalf uur 's middags: het heetst van de dag. Water putten deed men meestal tegen de avond, als het koeler was (Genesis 24:11). Dit was dus een ongewone tijd, en Jezus was moe van de reis."
+                uitleg: "Geteld vanaf zonsopgang is het 'zesde uur' ongeveer twaalf uur 's middags: het heetst van de dag. Water putten deed men meestal tegen de avond, als het koeler was (Genesis 24:11). Dit was dus een ongewone tijd om water te halen, en Jezus was moe van de reis."
             },
             {
                 vraag: "De vier evangeliën zijn niet allemaal tegelijk geschreven. Als hoeveelste van de vier is het evangelie van Johannes ontstaan?",
@@ -2179,7 +2179,8 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 vraag: "Jezus zei iets bijzonders over Zichzelf: 'Voordat ___ er was, ben Ik.' Hij bedoelde dat Hij al lang vóór deze persoon bestond. Over wie ging het?",
                 antwoorden: ["Abraham", "Mozes", "David", "Noach"],
                 correct: "Abraham",
-                bijbelplaats: "Johannes 8:58"
+                bijbelplaats: "Johannes 8:58",
+                uitleg: "Jezus zegt niet 'was Ik', maar 'ben Ik'. Dat doet denken aan de naam waarmee God Zich aan Mozes bekendmaakte: 'Ik ben' (Exodus 3:14). Jezus zegt hiermee dat Hij er altijd al was, net als God. Daar begint Johannes zijn evangelie ook mee: 'In het begin was het Woord, het Woord was bij God en het Woord was God' (Johannes 1:1). Wie niet geloofde dat Jezus Gods Zoon was, vond dit godslastering: een mens die zegt dat hij God is. Daarom raapten sommige toehoorders stenen op. Maar Jezus verborg Zich en verliet de tempel (Johannes 8:59)."
             },
             {
                 vraag: "Jezus zei: 'Ik ben de goede herder.' Wat doet de goede herder volgens Hem voor Zijn schapen?",
@@ -2193,27 +2194,28 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 10:11"
             },
             {
-                vraag: "Jezus stuurt een blinde man naar het badwater Siloam. Johannes schrijft erbij wat die naam betekent. Wat is het?",
+                vraag: "Jezus stuurt een blinde man naar het badwater Siloam. Johannes schrijft erbij wat die naam betekent. Wat betekent \"Siloam\"?",
                 antwoorden: ["Gezonden", "Genezen", "Levend water", "Geopend"],
                 correct: "Gezonden",
                 bijbelplaats: "Johannes 9:7"
             },
             {
-                vraag: "Op de bruiloft in Kana stonden zes grote stenen watervaten klaar. Waar dienden die voor?",
+                vraag: "Op de bruiloft in Kana stonden grote stenen watervaten klaar. Waar dienden die voor?",
                 antwoorden: ["Voor het ritueel wassen van handen en vaatwerk, zoals de Joodse gewoonte was", "Voor het bewaren van regenwater voor tijden van droogte", "Voor het mengen van wijn met water tijdens de maaltijd", "Voor het wassen van de voeten van de gasten bij binnenkomst"],
                 correct: "Voor het ritueel wassen van handen en vaatwerk, zoals de Joodse gewoonte was",
-                bijbelplaats: "Johannes 2:6"
+                bijbelplaats: "Johannes 2:6",
+                uitleg: "Johannes vertelt dat de vaten er stonden voor de reiniging die bij de Joden gebruikelijk was. Voor het eten wasten Joden hun handen, en ook bekers en kommen werden gereinigd (Marcus 7:3-4). De vaten waren van steen, omdat steen volgens de Joodse regels niet onrein kon worden."
             },
             {
-                vraag: "Jezus werd na Zijn arrestatie eerst naar Annas gebracht en daarna naar Kajafas, die dat jaar hogepriester was. Waarom werd Hij eerst bij Annas gebracht?",
-                antwoorden: ["Annas was zelf eerder hogepriester geweest en hield veel invloed; Kajafas was zijn schoonzoon", "Er waren altijd twee hogepriesters tegelijk in dienst", "De een ging over de tempel, de ander over de synagogen", "Annas verving Kajafas als die ziek was"],
-                correct: "Annas was zelf eerder hogepriester geweest en hield veel invloed; Kajafas was zijn schoonzoon",
+                vraag: "Jezus werd na Zijn arrestatie eerst naar Annas gebracht en daarna naar Kajafas, die dat jaar hogepriester was. Waarom brachten ze Hem eerst naar Annas?",
+                antwoorden: ["Annas was zelf eerder hogepriester geweest en had nog veel invloed; Kajafas was zijn schoonzoon", "Er waren altijd twee hogepriesters tegelijk in dienst", "De een ging over de tempel, de ander over de synagogen", "Annas verving Kajafas als die ziek was"],
+                correct: "Annas was zelf eerder hogepriester geweest en had nog veel invloed; Kajafas was zijn schoonzoon",
                 bijbelplaats: "Johannes 18:13",
                 uitleg: "Volgens de wet van Mozes bleef een hogepriester zijn leven lang in functie. Onder Romeins bestuur benoemde en ontsloeg de gouverneur hen echter naar believen. Annas was ongeveer tien jaar hogepriester geweest en werd afgezet, maar hij bleef achter de schermen de machtigste man in Jeruzalem: vijf van zijn zonen én zijn schoonzoon Kajafas werden na hem hogepriester.\n\nWie iets wilde regelen, ging dus eerst langs Annas. Johannes zegt er zelf bij dat Annas de schoonvader van Kajafas was (Johannes 18:13). Dat verklaart ook waarom Lucas twee namen tegelijk noemt als hij vertelt wanneer Johannes de Doper begon (Lucas 3:2)."
             },
             {
                 vraag: "Bij de arrestatie van Jezus kwam er een cohort mee, een afdeling van het Romeinse leger. Hoe groot was zo'n cohort?",
-                antwoorden: ["Een paar honderd soldaten, een tiende deel van een legioen", "Ongeveer tachtig man, zoveel als er in één tent sliepen", "Ongeveer tien soldaten met één aanvoerder", "Het hele Romeinse leger in Judea"],
+                antwoorden: ["Een paar honderd soldaten, een tiende deel van een legioen", "Ongeveer tachtig man, de groep van één centurio", "Ongeveer tien soldaten met één aanvoerder", "Het hele Romeinse leger in Judea"],
                 correct: "Een paar honderd soldaten, een tiende deel van een legioen",
                 bijbelplaats: "Johannes 18:3",
                 uitleg: "Het Romeinse leger was opgedeeld in legioenen van zo'n vijfduizend man, en elk legioen bestond weer uit tien cohorten. In Jeruzalem lag één cohort gelegerd, in de burcht Antonia naast de tempel. Vooral tijdens de feesten, wanneer de stad volstroomde met pelgrims en de kans op onrust het grootst was, hielden de soldaten van daaruit de tempel goed in de gaten. Johannes is de enige evangelist die vertelt dat er Romeinse soldaten meekwamen bij de arrestatie; de andere drie noemen alleen de tempelwacht."
@@ -2250,15 +2252,15 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 15:2"
             },
             {
-                vraag: "Bij de maaltijd wordt gezegd dat een leerling \"aanlag\" tegen Jezus. Hoe zat men aan tafel?",
-                antwoorden: ["Half liggend op kussens rond een lage tafel, steunend op één elleboog", "Rechtop op houten stoelen aan een hoge tafel", "Gehurkt op de vloer, zonder tafel", "Elk op een eigen matje, met het eten in het midden"],
-                correct: "Half liggend op kussens rond een lage tafel, steunend op één elleboog",
+                vraag: "Bij het Laatste Avondmaal lag een van de leerlingen tegen Jezus aan. Hoe zat men toen aan tafel?",
+                antwoorden: ["Half liggend rond een lage tafel, steunend op één elleboog", "Rechtop op houten stoelen aan een hoge tafel", "Gehurkt op de vloer, zonder tafel", "Elk op een eigen matje, met het eten in het midden"],
+                correct: "Half liggend rond een lage tafel, steunend op één elleboog",
                 bijbelplaats: "Johannes 13:23",
                 uitleg: "Bij een gewone maaltijd zat men, maar bij een feestmaal lag men aan — een gewoonte die de Joden van de Grieken hadden overgenomen. Je lag op je linkerzij op een bank, met je hoofd naar de tafel en je voeten naar buiten. Daardoor had je hoofd vlak bij de borst van je buurman. Dat maakt twee dingen begrijpelijk: dat Johannes tegen Jezus aan kon leunen, en dat Maria in Betanië Jezus' voeten kon zalven zonder onder de tafel te kruipen (Johannes 12:3)."
             },
             {
-                vraag: "Wat dacht Maria Magdalena dat Jezus was toen ze Hem na de opstanding bij het graf zag?",
-                antwoorden: ["De bewaker van het graf", "De tuinman", "Een soldaat", "Een vreemde"],
+                vraag: "Voor wie hield Maria Magdalena Jezus, toen ze Hem na de opstanding bij het graf zag?",
+                antwoorden: ["De bewaker van het graf", "De tuinman", "Een soldaat", "Een van de leerlingen"],
                 correct: "De tuinman",
                 bijbelplaats: "Johannes 20:15"
             },
