@@ -1848,7 +1848,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Bij welke gelegenheid veranderde Jezus water in wijn?",
-                antwoorden: ["Op Zijn verjaardag", "Bij een bruiloft in Kana", "In de tempel", "Bij een feest in Jeruzalem"],
+                antwoorden: ["Op Zijn verjaardag", "Bij een bruiloft in Kana", "Bij een dienst in de synagoge", "Bij een feest in Jeruzalem"],
                 correct: "Bij een bruiloft in Kana",
                 bijbelplaats: "Johannes 2:1-11"
             },
@@ -1860,22 +1860,22 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
             },
             {
                 vraag: "Wat deed Jezus voor de man die al vanaf zijn geboorte blind was?",
-                antwoorden: ["Hij luisterde naar wat de man te zeggen had", "Hij genas hem zodat hij kon zien", "Hij zei dat zijn ouders iets verkeerds hadden gedaan", "Hij liep door"],
-                correct: "Hij genas hem zodat hij kon zien",
+                antwoorden: ["Hij luisterde naar wat de man te zeggen had", "Hij genas hem, zodat hij kon zien", "Hij zei dat zijn ouders iets verkeerds hadden gedaan", "Hij liep door"],
+                correct: "Hij genas hem, zodat hij kon zien",
                 bijbelplaats: "Johannes 9:1-7"
             },
             {
-                vraag: "Van wie waren de vijf broden en twee vissen die Jezus gebruikte om de vijfduizend te voeden?",
+                vraag: "Van wie waren de vijf broden en twee vissen waarmee Jezus vijfduizend man te eten gaf?",
                 antwoorden: ["Van een jongen", "Van een priester", "Van een visser", "Van Petrus"],
                 correct: "Van een jongen",
-                bijbelplaats: "Johannes 6:9"
+                bijbelplaats: "Johannes 6:9-10"
             },
             {
-                vraag: "Welke vriend van Jezus uit Betanië werd door Jezus opgewekt nadat hij al vier dagen in het graf lag?",
+                vraag: "Welke vriend van Jezus uit Betanië werd door Hem opgewekt, nadat hij al vier dagen in het graf lag?",
                 antwoorden: ["Petrus", "Lazarus", "Johannes", "Nikodemus"],
                 correct: "Lazarus",
                 bijbelplaats: "Johannes 11:1-44",
-                uitleg: "In het Nieuwe Testament komen twee mannen met de naam Lazarus voor, en ze hebben niets met elkaar te maken. Deze Lazarus is een echte vriend van Jezus, de broer van Marta en Maria uit Betanië. De andere is een bedelaar in een gelijkenis die Jezus vertelt bij Lucas. De naam is een vorm van Eleazar en betekent 'God heeft geholpen'. Hij kwam in die tijd veel voor."
+                uitleg: "In het Nieuwe Testament komen twee mannen met de naam Lazarus voor, en ze hebben niets met elkaar te maken. Deze Lazarus heeft echt geleefd: hij was een vriend van Jezus, de broer van Marta en Maria uit Betanië. De andere Lazarus is een bedelaar in een gelijkenis die Jezus vertelt (Lucas 16:19-31). De naam is een vorm van Eleazar en betekent 'God heeft geholpen'. Het was in die tijd een veelvoorkomende naam."
             },
             {
                 vraag: "Wat zagen de leerlingen Jezus doen toen zij 's avonds in de boot het meer overstaken?",
@@ -1884,16 +1884,17 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 6:16-21"
             },
             {
-                vraag: "Welke leerling protesteerde tegen het feit dat Jezus zijn voeten wilde wassen?",
+                vraag: "Welke leerling wilde eerst niet dat Jezus zijn voeten waste?",
                 antwoorden: ["Judas", "Petrus", "Tomas", "Andreas"],
                 correct: "Petrus",
                 bijbelplaats: "Johannes 13:6-8"
             },
             {
                 vraag: 'Wat is een "discipel"?',
-                antwoorden: ["Een leerling van Jezus die met Hem meeging en van Hem leerde", "Een priester in de tempel", "Een Romeinse soldaat", "Een dienaar die in de tempel het heilige vuur brandend hield"],
-                correct: "Een leerling van Jezus die met Hem meeging en van Hem leerde",
-                bijbelplaats: "Johannes 1:35-40"
+                antwoorden: ["Een leerling die met zijn meester meetrok en van hem leerde", "Een priester in de tempel", "Een Romeinse soldaat", "Een dienaar die in de tempel het heilige vuur brandend hield"],
+                correct: "Een leerling die met zijn meester meetrok en van hem leerde",
+                bijbelplaats: "Johannes 1:35-40",
+                uitleg: "Een discipel is een leerling die met zijn meester meetrekt en van hem leert. Niet alleen Jezus had discipelen: ook Johannes de Doper had ze. Twee van hen gingen met Jezus mee."
             },
             {
                 vraag: 'Wat betekent het woord "opstanding"?',
@@ -1908,13 +1909,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 2:13-22"
             },
             {
-                vraag: "Jezus zei: 'Ik ben de weg, de waarheid en het ___.' Welk woord hoort op de open plek?",
+                vraag: "Jezus zei: 'Ik ben de weg, de waarheid en ___.' Wat hoort er op de open plek?",
                 antwoorden: ["het leven", "het licht", "de liefde", "de vrede"],
                 correct: "het leven",
                 bijbelplaats: "Johannes 14:6"
             },
             {
-                vraag: "Jezus noemde Zichzelf 'de goede ___'. Hoe noemde Hij Zich?",
+                vraag: "Jezus noemde Zichzelf 'de goede ___'. Welk woord hoort op de open plek?",
                 antwoorden: ["herder", "koning", "leraar", "visser"],
                 correct: "herder",
                 bijbelplaats: "Johannes 10:11"
@@ -1926,13 +1927,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 8:12"
             },
             {
-                vraag: "In de Bijbel worden de mensen die bij Jezus horen vergeleken met dieren die hun herder volgen. Met welke dieren?",
+                vraag: "Jezus vergelijkt de mensen die bij Hem horen met dieren die hun herder volgen. Welke dieren zijn dat?",
                 antwoorden: ["Schapen", "Geiten", "Koeien", "Duiven"],
                 correct: "Schapen",
                 bijbelplaats: "Johannes 10:27"
             },
             {
-                vraag: "Wie kwam er 's nachts in het geheim bij Jezus om met Hem te praten?",
+                vraag: "Wie kwam er 's nachts bij Jezus om met Hem te praten?",
                 antwoorden: ["Petrus", "Nikodemus", "Natanaël", "Lazarus"],
                 correct: "Nikodemus",
                 bijbelplaats: "Johannes 3:1-2"
