@@ -2070,9 +2070,9 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 14:8"
             },
             {
-                vraag: "Het evangelie van Johannes beschrijft zeven bijzondere wonderen van Jezus. Welk wonder was het eerste?",
-                antwoorden: ["De genezing van de blindgeborene", "De bruiloft te Kana, water in wijn", "De opwekking van Lazarus", "De wonderbaarlijke visvangst"],
-                correct: "De bruiloft te Kana, water in wijn",
+                vraag: "In het evangelie van Johannes tellen uitleggers zeven bijzondere wonderen van Jezus. Welk wonder gebeurde er als eerste?",
+                antwoorden: ["De genezing van de blindgeborene", "Het water dat wijn werd in Kana", "De opwekking van Lazarus", "De wonderbaarlijke visvangst"],
+                correct: "Het water dat wijn werd in Kana",
                 bijbelplaats: "Johannes 2:1-11",
                 uitleg: "De eerste twee wonderen nummert Johannes zelf: het water dat wijn werd in Kana is het eerste (Johannes 2:11), de genezing van de zoon van een koninklijke ambtenaar het tweede (Johannes 4:54). Daarna telt hij niet verder; de zeven wonderen zijn een telling van latere uitleggers."
             },
@@ -2081,7 +2081,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["3", "6", "7", "12"],
                 correct: "6",
                 bijbelplaats: "Johannes 2:6",
-                uitleg: "Een metreet was ongeveer 39 liter. Elk vat kon twee tot drie metreten bevatten, dus zo'n 80 tot 120 liter per stuk. Zes vaten samen leverden vijfhonderd tot zevenhonderd liter wijn — een enorme hoeveelheid."
+                uitleg: "In het Grieks staat dat elk vat twee of drie metreten kon bevatten. Een metreet was ongeveer 39 liter, dus elk vat hield zo'n 80 tot 120 liter. Zes vaten samen leverden vijfhonderd tot zevenhonderd liter wijn — een enorme hoeveelheid."
             },
             {
                 vraag: "Hoeveel vissen telde de wonderbaarlijke vangst toen de leerlingen na de opstanding het net binnenhaalden?",
@@ -2090,19 +2090,19 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 21:11"
             },
             {
-                vraag: "Wat was de bijnaam (in het Aramees: Kefas) die Jezus aan Simon Petrus gaf, toen Andreas hem bij Jezus bracht?",
+                vraag: "Toen Andreas zijn broer Simon bij Jezus bracht, gaf Jezus hem een nieuwe naam: Kefas. Wat betekent die naam?",
                 antwoorden: ["De rots", "De vurige", "De zoon van Zebedeüs", "De visser"],
                 correct: "De rots",
                 bijbelplaats: "Johannes 1:42"
             },
             {
-                vraag: "Hoe heette de man bij het bad van Betesda in Jeruzalem die al 38 jaar verlamd was en door Jezus genezen werd?",
+                vraag: "Hoe heette de man bij het bad van Betesda in Jeruzalem die al 38 jaar ziek was en slecht kon lopen, en door Jezus genezen werd?",
                 antwoorden: ["Bartimeüs", "Een man die niet bij naam wordt genoemd", "Lazarus", "Nikodemus"],
                 correct: "Een man die niet bij naam wordt genoemd",
                 bijbelplaats: "Johannes 5:1-9"
             },
             {
-                vraag: "Filippus bracht zijn vriend Natanaël bij Jezus. Nog voor ze elkaar gesproken hadden, zei Jezus dat Hij hem al eerder had gezien. Waar had Hij hem gezien?",
+                vraag: "Filippus nam Natanaël mee naar Jezus. Ze hadden elkaar nooit ontmoet, maar Jezus zei dat Hij Natanaël al had gezien, nog voordat Filippus hem riep. Waar had Hij hem gezien?",
                 antwoorden: ["Onder de vijgenboom", "In de tempel, terwijl hij bad", "Op de markt", "Op het land, aan het werk"],
                 correct: "Onder de vijgenboom",
                 bijbelplaats: "Johannes 1:47-49",
@@ -2116,25 +2116,25 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "Deze leerling wordt nooit bij naam genoemd. Aan het slot van het evangelie staat wel dat híj het is die dit alles heeft opgeschreven (Johannes 21:24). Rond het jaar 180 schrijft de kerkvader Irenaeus dat het om Johannes gaat, de leerling die bij het Laatste Avondmaal naast Jezus lag."
             },
             {
-                vraag: "Na Zijn opstanding stond Jezus op een ochtend onverwachts aan de oever, terwijl de leerlingen nog aan het vissen waren. Ze zagen wel iemand staan, maar herkenden Hem eerst niet. Hoe groot was de afstand tussen hun boot en de oever, volgens Johannes?",
+                vraag: "Na Zijn opstanding stond Jezus op een ochtend onverwachts aan de oever, terwijl de leerlingen nog aan het vissen waren. Ze zagen wel iemand staan, maar herkenden Hem eerst niet. Hoe ver lag hun boot van de oever?",
                 antwoorden: ["Vijftig el (ruim twintig meter)", "Honderd el (ruim veertig meter)", "Tweehonderd el (ongeveer negentig meter)", "Vijfhonderd el (ruim tweehonderd meter)"],
                 correct: "Tweehonderd el (ongeveer negentig meter)",
                 bijbelplaats: "Johannes 21:8",
-                uitleg: "Een el was ongeveer 45 centimeter, zo lang als de afstand van je elleboog tot je vingertoppen. Tweehonderd el is dus zo'n negentig meter — bijna de lengte van een voetbalveld. Pas toen het net vol zat, zei Johannes tegen Petrus: 'Het is de Heer!'"
+                uitleg: "Een el was ongeveer 45 centimeter: de lengte van de onderarm van een volwassene, van de elleboog tot de vingertoppen. Tweehonderd el is dus zo'n negentig meter — bijna de lengte van een voetbalveld. Pas toen het net vol zat, zei Johannes tegen Petrus: 'Het is de Heer!'"
             },
             {
                 vraag: "Je kunt in de Dode Zee gaan zwemmen zonder ooit te zinken: je blijft er vanzelf drijven, alsof het water je draagt. Hoe kan dat?",
                 antwoorden: ["Er zit zoveel zout in het water dat het je omhoog duwt", "Het water is er zo koud dat het je omhoog stuwt", "Er borrelt van onderaf steeds lucht uit de bodem omhoog", "Het meer is overal zo ondiep dat je gewoon kunt staan"],
                 correct: "Er zit zoveel zout in het water dat het je omhoog duwt",
                 bijbelplaats: "Genesis 14:3",
-                uitleg: "Het water zit zó vol zout dat er geen vissen of waterplanten in kunnen leven, alleen piepkleine organismen die tegen veel zout kunnen — vandaar de naam. De oever is bovendien de laagste plek op het land van de hele aarde: ruim 400 meter onder de zeespiegel."
+                uitleg: "Een liter zout water is zwaarder dan een liter gewoon water, en daardoor draagt het je beter. Het water van de Dode Zee zit zó vol zout dat er geen vissen of waterplanten in kunnen leven, alleen piepkleine organismen die tegen veel zout kunnen. Vandaar de naam Dode Zee. De oever is bovendien de laagste plek op het land van de hele aarde: ruim 400 meter onder de zeespiegel."
             },
             {
                 vraag: "De Jordaan is de belangrijkste rivier uit de Bijbel. Hij stroomt van het noorden naar het zuiden door het land. Waar komt hij uiteindelijk uit?",
                 antwoorden: ["In de Dode Zee, die zelf geen uitgang heeft", "In de Middellandse Zee, bij de haven van Jafo", "In de Rode Zee, waar Mozes het volk doorheen leidde", "In de Eufraat, de grote rivier in het oosten"],
                 correct: "In de Dode Zee, die zelf geen uitgang heeft",
                 bijbelplaats: "Jozua 3:16",
-                uitleg: "De Jordaan ontspringt in het noorden, aan de voet van de berg Hermon. Onderweg stroomt hij door het meer van Galilea. De Bijbel noemt dat meer ook het meer van Gennesaret (Lucas 5:1) of het meer van Tiberias (Johannes 6:1). Daarna loopt de Jordaan verder naar het zuiden en komt uit in de Dode Zee.\n\nDe Dode Zee heeft geen uitgang: het water kan nergens heen en verdampt in de hitte. Het zout blijft achter, en daarom is het water daar zo zout dat je er vanzelf in blijft drijven.\n\nIn de tijd van Jezus lag er in het noorden nog een klein meer, het Hulameer, waar de Jordaan ook doorheen stroomde. Het Hulameer bestaat vandaag bijna niet meer: in de jaren vijftig is het grotendeels drooggelegd om er landbouwgrond van te maken. Later is een klein deel weer onder water gezet, als natuurgebied waar trekvogels rusten."
+                uitleg: "De Jordaan ontspringt in het noorden, aan de voet van de berg Hermon. Onderweg stroomt hij door het meer van Galilea. Daarna loopt de Jordaan verder naar het zuiden en komt uit in de Dode Zee.\n\nDe Dode Zee heeft geen uitgang: het water kan nergens heen en verdampt in de hitte. Het zout blijft achter, en daarom is het water daar zo zout dat je er vanzelf in blijft drijven.\n\nIn de tijd van Jezus lag er in het noorden nog een klein meer, het Hulameer, waar de Jordaan ook doorheen stroomde. Het Hulameer bestaat vandaag bijna niet meer: in de jaren vijftig is het grotendeels drooggelegd om er landbouwgrond van te maken. Later is een klein deel weer onder water gezet, als natuurgebied waar trekvogels rusten."
             },
             {
                 vraag: "In het evangelie van Johannes hebben de wonderen van Jezus een eigen, bijzondere naam. Hoe noemt Johannes ze?",
@@ -2143,14 +2143,14 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 2:11"
             },
             {
-                vraag: '"Pond" betekent niet altijd geld. Waar gaat het bij het "pond kostbare olie" om?',
-                antwoorden: ["Een gewicht (ruim 300 gram)", "Een gewicht (1 kilo)", "Een grote som geld, genoeg voor een heel huis", "Een tijdsmaat"],
+                vraag: 'In de Bijbel is een "pond" soms een geldbedrag. Wat betekent "pond" bij het "pond kostbare olie" waarmee Maria Jezus zalfde?',
+                antwoorden: ["Een gewicht (ruim 300 gram)", "Een gewicht (een halve kilo)", "Een grote som geld, genoeg voor een heel huis", "Een tijdsmaat"],
                 correct: "Een gewicht (ruim 300 gram)",
                 bijbelplaats: "Johannes 12:3",
-                uitleg: "Het woord dat hier met 'pond' vertaald wordt, is een gewichtsmaat van ongeveer 327 gram (een Romeins pond) — het gaat dus om het gewicht van de olie, niet om geld."
+                uitleg: "Het woord dat hier met 'pond' vertaald wordt, is een gewichtsmaat van ongeveer 327 gram (een Romeins pond) — het gaat dus om het gewicht van de olie, niet om geld. Een Nederlands pond is 500 gram; een Romeins pond was dus een stuk lichter."
             },
             {
-                vraag: "Maria zalfde Jezus' voeten met heel kostbare nardusolie. Hoeveel was die olie ongeveer waard?",
+                vraag: "Maria uit Betanië zalfde Jezus' voeten met heel kostbare nardusolie. Hoeveel was die olie ongeveer waard?",
                 antwoorden: ["Driehonderd denarie", "Drie denarie", "Vijftig denarie", "Een paar muntjes"],
                 correct: "Driehonderd denarie",
                 bijbelplaats: "Johannes 12:5",
