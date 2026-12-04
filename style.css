@@ -5619,6 +5619,40 @@ a.tekst-link { width: fit-content; text-align: center; }
 }
 
 /* =========================================================================
+   TELEFOON RECHTOP — schermvullend-knop kleiner en dichter in de hoek. De
+   knop staat fixed boven alle schermen; de tekst scrolt eronder door en kan
+   er niet omheen lopen. Op 412px begon hij 8px vóór het eind van de
+   tekstkolom (die eindigt 64px van de rand) en dekte hij het laatste woord
+   van een regel af. Zo blijft er 11-12px ruimte. 44px is nog steeds een
+   gangbare maat om met een vinger te tikken.
+========================================================================= */
+@media (max-width: 600px) {
+    .fullscreen-button {
+        top: 8px;
+        right: 8px;
+        width: 44px;
+        height: 44px;
+    }
+    .fullscreen-button svg {
+        width: 22px;
+        height: 22px;
+    }
+}
+
+/* =========================================================================
+   LEESVAKKEN TOT 1000PX BREED — binnenruimte binnen de 90vw houden. Met de
+   standaard content-box kwam er 2 × 50px binnenruimte bij de 90vw, en werd
+   het vak op een tablet staand (820px) breder dan het scherm (842px). De
+   tekst schoof dan onder de schermvullend-knop door. Vanaf 1001px blijft
+   alles zoals het was.
+========================================================================= */
+@media (max-width: 1000px) {
+    .quiz-box.naslag-box {
+        box-sizing: border-box;
+    }
+}
+
+/* =========================================================================
    DRAAI-HINT — telefoon rechtop. Standaard display: none, dus hij vangt geen
    klikken af. Alleen zichtbaar op een smal scherm in staande stand, als
    initDraaiHint() de teksten heeft ingevuld (html.draai-hint-klaar) en de
