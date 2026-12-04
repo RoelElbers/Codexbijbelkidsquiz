@@ -26,3 +26,7 @@ Acht momenten om beter te zwijgen:
 Slotvraag voor het kind: hoe vaak heb jij al gemerkt dat je beter had kunnen zwijgen? Dat we mogen leren onze woorden met wijsheid te gebruiken.
 
 Mogelijke uitbreiding, de andere kant: wanneer je juist moet spreken. Jona (die niet wilde), Jeremia 20:9 (Gods woord brandt als een vuur), Handelingen 4:20 (wij kunnen niet zwijgen over wat we gezien en gehoord hebben). Ook: Jezus zwijgt voor Herodes Antipas (Lucas 23:9) en voor Pilatus (Matteüs 27:14).
+
+## Personen in de Bijbel (wie is wie)
+
+- Apart onderwerp in het menu: "Personen in de Bijbel" (wie is wie). Kinderen vragen dit echt. Persoonslemma's die nu in het woordenboek staan (te beginnen met Lazarus), kunnen daar later naartoe.
