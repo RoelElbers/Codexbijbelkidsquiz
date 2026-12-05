@@ -2534,8 +2534,7 @@ vragenData["Romeinen"] = {
             vraag: "Had Paulus de christenen in Rome al bezocht toen hij de brief aan de Romeinen schreef?",
             antwoorden: ["Nee, maar hij wilde er graag heen", "Ja, hij had de gemeente in Rome zelf opgericht", "Ja, hij was er geboren en opgegroeid", "Nee, en hij wilde er nooit heen"],
             correct: "Nee, maar hij wilde er graag heen",
-            bijbelplaats: "Romeinen 1:10-13",
-            kist: false
+            bijbelplaats: "Romeinen 1:10-13"
         }
     ],
     expert: [
@@ -2543,7 +2542,8 @@ vragenData["Romeinen"] = {
             vraag: "In Romeinen 11 vergelijkt Paulus Gods volk met een olijfboom. Wat bedoelt hij als hij zegt dat gelovigen uit andere volken als 'wilde takken' worden geënt?",
             antwoorden: ["Ook mensen die geen Jood zijn, krijgen deel aan wat God aan Israël beloofde", "Alleen Joden kunnen echt bij God horen", "De oude takken, Israël, tellen niet meer mee", "Paulus had zich vergist, hij bedoelde iets anders"],
             correct: "Ook mensen die geen Jood zijn, krijgen deel aan wat God aan Israël beloofde",
-            bijbelplaats: "Romeinen 11:17-24"
+            bijbelplaats: "Romeinen 11:17-24",
+            uitleg: "Enten doe je bij bomen: je snijdt een tak van de ene boom en zet die vast in een inkeping van een andere boom. De tak groeit dan mee en leeft van de wortels van die boom. Zo krijgen mensen die geen Jood zijn deel aan de wortel waaruit Israël leeft: Gods beloften."
         },
         {
             vraag: "Voor werk krijg je loon. Maar Gods vergeving is geen loon, zegt Paulus. Wat is het dan?",
@@ -2583,34 +2583,34 @@ vragenData["Romeinen"] = {
             kist: false
         },
         {
-            vraag: "Welk echtpaar groet Paulus, dat samen met hem in het werk hielp?",
+            vraag: "Paulus vraagt de gemeente in Rome een echtpaar te groeten dat met hem had samengewerkt. Welk echtpaar is dat?",
             antwoorden: ["Maria en Jozef", "Zacharias en Elisabet", "Priscilla en Aquila", "Abraham en Sara"],
             correct: "Priscilla en Aquila",
             bijbelplaats: "Romeinen 16:3 · Handelingen 18:2"
         },
         {
-            vraag: "Paulus liet zijn brief aan de Romeinen opschrijven door een schrijver die Tertius heette. En dan gebeurt er aan het eind iets bijzonders. Wat doet Tertius?",
+            vraag: "Paulus liet zijn brief aan de Romeinen opschrijven door een schrijver die Tertius heette. Aan het eind van de brief doet Tertius iets bijzonders. Wat is dat?",
             antwoorden: ["Hij schrijft er even zijn eigen groet tussen", "Hij zet zijn handtekening onder de brief", "Hij vraagt Paulus om betaling", "Hij weigert het laatste stuk op te schrijven"],
             correct: "Hij schrijft er even zijn eigen groet tussen",
             bijbelplaats: "Romeinen 16:22"
         },
         {
-            vraag: "Helemaal aan het eind van zijn brief aan de Romeinen schrijft Paulus dat God iets voor de gelovigen kan doen. Wat kan God volgens hem doen?",
+            vraag: "Helemaal aan het eind van zijn brief aan de Romeinen schrijft Paulus dat God iets voor de gelovigen kan doen. Wat is dat?",
             antwoorden: ["Hij kan hen sterk maken in het geloof", "Hij kan hen machtiger maken dan alle koningen", "Hij kan hen beroemd maken", "Hij kan hen de baas maken"],
             correct: "Hij kan hen sterk maken in het geloof",
             bijbelplaats: "Romeinen 16:25"
         },
         {
             vraag: "Paulus noemt zijn boodschap het \"evangelie\", een woord dat toen al bestond. Wat betekende het in de gewone taal?",
-            antwoorden: ["Goed nieuws dat een bode kwam brengen, zoals een overwinning", "Een boek waarin het leven van een groot en machtig man beschreven werd", "Een plechtige brief van de keizer aan een stad ergens in zijn rijk", "Een lied dat soldaten zongen als ze naar huis gingen"],
+            antwoorden: ["Goed nieuws dat een bode kwam brengen, zoals een overwinning", "Een boek waarin het leven van een groot en machtig man beschreven werd", "Een gebed dat de priesters in de tempel uitspraken", "Een lied dat soldaten zongen als ze naar huis gingen"],
             correct: "Goed nieuws dat een bode kwam brengen, zoals een overwinning",
             bijbelplaats: "Romeinen 1:1; 10:15 · Jesaja 52:7",
             uitleg: "Als een leger had gewonnen, stuurde men een bode met het goede nieuws. Ook blijde berichten over de keizer heetten zo: in de provincie Asia noemde men de verjaardag van keizer Augustus zelfs het begin van het goede nieuws voor de wereld. Paulus kende het woord ook uit zijn eigen Bijbel. De profeet Jesaja schrijft over een bode die over de bergen komt aanlopen met het goede nieuws van vrede en redding, en Paulus haalt die woorden in deze brief zelf aan."
         },
         {
             vraag: "Paulus schrijft: groet elkaar met een heilige kus. Wat was dat?",
-            antwoorden: ["Een kus als begroeting, als teken dat ze bij elkaar hoorden", "Een zegen die alleen een oudste mocht geven", "Een kus op de boekrol voor het voorlezen", "Een afscheid dat je alleen bij een sterfbed gaf"],
-            correct: "Een kus als begroeting, als teken dat ze bij elkaar hoorden",
+            antwoorden: ["Een kus als begroeting, als teken dat ze één familie waren", "Een zegen die alleen een oudste mocht geven", "Een kus op de boekrol voor het voorlezen", "Een kus op de hand van een koning, uit eerbied"],
+            correct: "Een kus als begroeting, als teken dat ze één familie waren",
             bijbelplaats: "Romeinen 16:16",
             uitleg: "In de tijd van Paulus begroetten familieleden en goede vrienden elkaar met een kus, zoals wij een hand geven of zwaaien. Voor ons klinkt dat vreemd, en dat mag ook. Gewoontes verschillen nu eenmaal per land en per tijd: in Engeland rijdt iedereen links, en dat vinden wij raar — terwijl een Engels kind het net zo raar vindt dat wij rechts rijden. Geen van beide is beter of slechter, het is gewoon anders.\n\nRond de Middellandse Zee is de begroetingskus tot op vandaag heel gewoon. Paulus noemt hem een heilige kus: de gelovigen mochten elkaar begroeten als familie, want in Christus waren ze broers en zussen geworden. In de eerste kerken kreeg die kus al snel een vaste plek in de viering. Daar komt de vredeswens vandaan, die je in veel kerken nog steeds tegenkomt. In Nederland geven de mensen elkaar in de kerk meestal een hand, en in pinkster- en evangelische gemeenten omhelzen ze elkaar vaak."
         },
@@ -2626,7 +2626,7 @@ vragenData["Romeinen"] = {
             antwoorden: ["Hij kreeg dezelfde naam en dezelfde erfenis als een eigen zoon", "Hij mocht in huis wonen, maar erfde niets", "Hij bleef bediende, maar werd beter behandeld", "Hij kreeg een nieuwe naam, maar moest het huis verlaten"],
             correct: "Hij kreeg dezelfde naam en dezelfde erfenis als een eigen zoon",
             bijbelplaats: "Romeinen 8:15-17",
-            uitleg: "Adoptie was in het Romeinse Rijk een echte, wettelijke handeling, en hij ging ver. De aangenomen zoon kreeg de naam van zijn nieuwe vader en werd erfgenaam naast de eigen zonen: in de wet was er geen verschil meer tussen hem en een zoon die in het gezin geboren was. Paulus trekt zelf die lijn: wie kind van God is, is ook erfgenaam. Het beeld zegt iets over hoe vast die verhouding ligt."
+            uitleg: "Adoptie was in het Romeinse Rijk een echte, wettelijke handeling, en die ging ver. De aangenomen zoon kreeg de naam van zijn nieuwe vader en werd erfgenaam naast de eigen zonen: in de wet was er geen verschil meer tussen hem en een zoon die in het gezin geboren was. Paulus trekt zelf die lijn: wie kind van God is, is ook erfgenaam. Het beeld zegt iets over hoe vast die verhouding ligt."
         },
         {
             vraag: "Paulus schrijft dat alles wat vroeger is opgeschreven, er is om ons hoop te geven. Welk deel van de Bijbel bedoelt hij?",
@@ -2635,7 +2635,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 15:4"
         },
         {
-            vraag: "Paulus zet twee dingen tegenover elkaar: je moet niet traag zijn, maar juist wat?",
+            vraag: "Paulus schrijft: wees niet traag in je ijver. Wat moet je in plaats daarvan zijn?",
             antwoorden: ["Vurig van geest", "Sterk van arm", "Snel van tong", "Wijs van hoofd"],
             correct: "Vurig van geest",
             bijbelplaats: "Romeinen 12:11"
