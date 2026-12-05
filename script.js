@@ -535,7 +535,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 13:31-32"
             },
             {
-                vraag: "Een herder heeft honderd schapen en er raakt er één kwijt. Wat doet hij volgens Jezus?",
+                vraag: "Jezus vertelt over een herder met honderd schapen. Eén schaap raakt kwijt. Wat doet de herder dan?",
                 antwoorden: ["Hij laat de negenennegentig achter om dat ene te zoeken", "Hij vergeet dat ene schaap en telt gewoon rustig verder", "Hij koopt een nieuw schaap", "Hij wacht tot het vanzelf terugkomt"],
                 correct: "Hij laat de negenennegentig achter om dat ene te zoeken",
                 bijbelplaats: "Matteüs 18:12-14",
@@ -2183,7 +2183,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "Jezus zegt niet 'was Ik', maar 'ben Ik'. Dat doet denken aan de naam waarmee God Zich aan Mozes bekendmaakte: 'Ik ben' (Exodus 3:14). Jezus zegt hiermee dat Hij er altijd al was, net als God. Daar begint Johannes zijn evangelie ook mee: 'In het begin was het Woord, het Woord was bij God en het Woord was God' (Johannes 1:1). Wie niet geloofde dat Jezus Gods Zoon was, vond dit godslastering: een mens die zegt dat hij God is. Daarom raapten sommige toehoorders stenen op. Maar Jezus verborg Zich en verliet de tempel (Johannes 8:59)."
             },
             {
-                vraag: "Jezus zei: 'Ik ben de goede herder.' Wat doet de goede herder volgens Hem voor Zijn schapen?",
+                vraag: "Jezus zei: 'Ik ben de goede herder.' Wat doet de goede herder voor Zijn schapen?",
                 antwoorden: [
                     "Hij geeft Zijn leven voor de schapen",
                     "Hij verkoopt ze",
@@ -2441,8 +2441,7 @@ vragenData["Romeinen"] = {
             vraag: "Aan wie schreef Paulus de brief aan de Romeinen?",
             antwoorden: ["De christenen in Rome", "De christenen in Korinte", "De keizer van Rome", "De leiders van de tempel in Jeruzalem"],
             correct: "De christenen in Rome",
-            bijbelplaats: "Romeinen 1:7",
-            kist: false
+            bijbelplaats: "Romeinen 1:7"
         }
     ],
     advanced: [
@@ -2454,12 +2453,12 @@ vragenData["Romeinen"] = {
         },
         {
             vraag: "Paulus gebruikt een beeld om te zeggen dat het oude leven echt voorbij is. Waarmee vergelijkt hij de doop?",
-            antwoorden: ["Met sterven en begraven worden, en daarna opstaan", "Met een nieuwe naam krijgen", "Met het oversteken van een rivier naar een nieuw land", "Met het aansteken van een lamp"],
+            antwoorden: ["Met sterven en begraven worden, en daarna opstaan", "Met een nieuwe naam krijgen", "Met het opknappen van een oud huis", "Met het aansteken van een lamp"],
             correct: "Met sterven en begraven worden, en daarna opstaan",
             bijbelplaats: "Romeinen 6:3-4"
         },
         {
-            vraag: "Paulus merkt dat hij het goede niet altijd zelf voor elkaar krijgt. Wie of wat kan hem daaruit redden, zegt hij?",
+            vraag: "Paulus wil het goede doen, maar merkt dat het hem niet altijd lukt. Hij roept: 'Wie zal mij redden?' Welk antwoord geeft hij zelf?",
             antwoorden: ["Hijzelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "Zich helemaal toewijden aan de wet van Mozes"],
             correct: "Jezus Christus, onze Heer",
             bijbelplaats: "Romeinen 7:24-25"
@@ -2496,18 +2495,18 @@ vragenData["Romeinen"] = {
         },
         {
             vraag: "Paulus grijpt in Romeinen 6 naar een hard beeld voor hoe mensen aan iets vastzitten. Welk beeld gebruikt hij?",
-            antwoorden: ["Slaaf zijn: je bent slaaf van de zonde", "Gevangene zijn in een cel", "Schuldenaar zijn die niet kan terugbetalen", "Ziek zijn en beter moeten worden"],
+            antwoorden: ["Slaaf zijn: je bent slaaf van de zonde", "Vastzitten in diepe modder", "Schuldenaar zijn die niet kan terugbetalen", "Ziek zijn en beter moeten worden"],
             correct: "Slaaf zijn: je bent slaaf van de zonde",
             bijbelplaats: "Romeinen 6:16-22"
         },
         {
-            vraag: "Wat doet Jezus volgens Paulus nu voor ons bij God?",
+            vraag: "Paulus schrijft wat Jezus nu voor ons doet bij God. Wat is dat?",
             antwoorden: ["Hij is ons vergeten", "Hij komt voor ons op", "Hij klaagt ons aan", "Hij houdt Zich afzijdig"],
             correct: "Hij komt voor ons op",
             bijbelplaats: "Romeinen 8:34"
         },
         {
-            vraag: "Wat raadt Paulus aan over vrede met andere mensen?",
+            vraag: "Wat schrijft Paulus over vrede met andere mensen?",
             antwoorden: ["Sluit alleen vrede met de mensen die jij zelf aardig vindt en vertrouwt", "Probeer met iedereen in vrede te leven, voor zover het van jou afhangt", "Praat liever met niemand, dan krijg je ook geen ruzie", "Vrede is niet belangrijk, als je maar gelijk krijgt"],
             correct: "Probeer met iedereen in vrede te leven, voor zover het van jou afhangt",
             bijbelplaats: "Romeinen 12:18"
@@ -2519,7 +2518,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 13:12"
         },
         {
-            vraag: "Paulus vergelijkt de gelovigen met één lichaam met veel delen. Wat zegt hij erbij over die delen?",
+            vraag: "Paulus vergelijkt de gelovigen met één lichaam dat uit veel delen bestaat. Wat zegt hij over die delen?",
             antwoorden: ["Ze hebben niet allemaal dezelfde taak", "Ze zijn allemaal even sterk", "Ze kunnen ook los van elkaar verder", "Ze moeten allemaal hetzelfde doen"],
             correct: "Ze hebben niet allemaal dezelfde taak",
             bijbelplaats: "Romeinen 12:4-5"
@@ -2529,10 +2528,10 @@ vragenData["Romeinen"] = {
             antwoorden: ["Iemand die wordt uitgezonden met een opdracht", "Iemand die de heilige boeken uit zijn hoofd geleerd heeft", "Iemand die voorgaat in het gebed", "Iemand die als eerste ging geloven"],
             correct: "Iemand die wordt uitgezonden met een opdracht",
             bijbelplaats: "Romeinen 1:1",
-            uitleg: "Het woord komt van het Griekse werkwoord voor wegsturen. Een gezant sprak met het gezag van degene die hem stuurde: zijn boodschap was niet zijn eigen mening. Paulus zegt in dezelfde zin ook dat hij is uitverkoren om het evangelie van God te verkondigen. Het was dus niet zijn eigen boodschap."
+            uitleg: "Het woord komt van het Griekse apostellein: uitzenden. Een apostel was dus een gezant. Hij sprak met het gezag van degene die hem stuurde, en zijn boodschap was niet zijn eigen mening. Paulus zegt in dezelfde zin ook dat hij is uitverkoren om het evangelie van God te verkondigen."
         },
         {
-            vraag: "Had Paulus de christenen in Rome al bezocht toen hij deze brief schreef?",
+            vraag: "Had Paulus de christenen in Rome al bezocht toen hij de brief aan de Romeinen schreef?",
             antwoorden: ["Nee, maar hij wilde er graag heen", "Ja, hij had de gemeente in Rome zelf opgericht", "Ja, hij was er geboren en opgegroeid", "Nee, en hij wilde er nooit heen"],
             correct: "Nee, maar hij wilde er graag heen",
             bijbelplaats: "Romeinen 1:10-13",
