@@ -2764,11 +2764,11 @@ vragenData["Handelingen"] = {
     ],
     advanced: [
         {
-            vraag: "Wie schreef het boek Handelingen, volgens de vroege kerk?",
+            vraag: "Wie schreef het boek Handelingen?",
             antwoorden: ["Petrus", "Lucas", "Paulus", "Marcus"],
             correct: "Lucas",
             bijbelplaats: "Handelingen 1:1 · Lucas 1:3",
-            uitleg: "Lucas noemt zijn naam nergens. Maar Handelingen begint, net als het evangelie van Lucas, met een opdracht aan Theofilus, en verwijst naar \"mijn eerste boek\" (Handelingen 1:1). Het zijn dus twee delen van één verhaal. Al vroeg schreef de kerk beide boeken toe aan Lucas, de arts die met Paulus meereisde."
+            uitleg: "Lucas noemt zijn naam nergens. Maar Handelingen is, net als het evangelie van Lucas, gericht aan Theofilus, en verwijst naar \"mijn eerste boek\" (Handelingen 1:1). Het zijn dus twee delen van één verhaal. Al vroeg schreven de eerste christenen beide boeken toe aan Lucas, de arts die met Paulus meereisde."
         },
         {
             vraag: "Wat konden de leerlingen ineens doen toen ze de Heilige Geest kregen?",
@@ -2783,7 +2783,7 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 2:14"
         },
         {
-            vraag: "In het begin van Handelingen noemt Lucas Paulus nog anders. Welke naam gebruikt hij daar voor hem?",
+            vraag: "In de eerste helft van Handelingen heet Paulus nog anders. Welke naam gebruikt Lucas daar voor hem?",
             antwoorden: ["Simon", "Saulus", "Silas", "Stefanus"],
             correct: "Saulus",
             bijbelplaats: "Handelingen 13:9",
@@ -2796,20 +2796,20 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 12:7-10"
         },
         {
-            vraag: "Vanuit welke stad vertrok Paulus op zijn eerste drie grote zendingsreizen?",
+            vraag: "Vanuit welke stad vertrok Paulus op zijn drie grote zendingsreizen?",
             antwoorden: ["Antiochië", "Jeruzalem", "Damascus", "Tarsus"],
             correct: "Antiochië",
             bijbelplaats: "Handelingen 13:1-3; 15:35-40; 18:22-23"
         },
         {
-            vraag: "Toen Jezus omhoogging naar de hemel, stonden er opeens twee mannen in witte kleren bij de leerlingen. Wat zeiden zij?",
-            antwoorden: ["Dat ze Jezus nooit meer zouden zien", "Dat Jezus op een dag net zo terug zal komen", "Dat ze meteen moesten verhuizen", "Dat ze het geheim moesten houden"],
-            correct: "Dat Jezus op een dag net zo terug zal komen",
+            vraag: "Toen Jezus omhoogging naar de hemel, stonden er opeens twee mannen in witte kleren bij de leerlingen. Wat was hun boodschap?",
+            antwoorden: ["Dat ze Jezus nooit meer zouden zien", "Dat Jezus op een dag net zo terug zou komen", "Dat ze meteen moesten verhuizen", "Dat ze het geheim moesten houden"],
+            correct: "Dat Jezus op een dag net zo terug zou komen",
             bijbelplaats: "Handelingen 1:10-11"
         },
         {
             vraag: "Hoe leefden de allereerste christenen met elkaar?",
-            antwoorden: ["Ze kwamen alleen op de sabbat een enkele keer bijeen", "Ze woonden ver uit elkaar", "Ze deelden alles en kwamen vaak samen", "Ze spraken nooit af"],
+            antwoorden: ["Ze kwamen maar af en toe bijeen, op de sabbat", "Ze woonden ver uit elkaar", "Ze deelden alles en kwamen vaak samen", "Ze spraken nooit af"],
             correct: "Ze deelden alles en kwamen vaak samen",
             bijbelplaats: "Handelingen 2:44-46"
         },
@@ -2820,14 +2820,14 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 3:6-8"
         },
         {
-            vraag: "Filippus ontmoette een man uit Ethiopië die uit de Bijbel zat te lezen, maar het niet begreep. Hoe hielp Filippus hem?",
-            antwoorden: ["Hij legde uit dat het over Jezus ging en doopte hem", "Hij gaf hem een eigen boekrol mee voor onderweg", "Hij bracht hem naar de apostelen in Jeruzalem", "Hij las het boek voor maar legde er verder niets over uit"],
+            vraag: "Filippus ontmoette een man uit Ethiopië die in zijn wagen uit de boekrol van de profeet Jesaja las, maar het niet begreep. Hoe hielp Filippus hem?",
+            antwoorden: ["Hij legde uit dat het over Jezus ging en doopte hem", "Hij gaf hem een eigen boekrol mee voor onderweg", "Hij bracht hem naar de apostelen in Jeruzalem", "Hij las de boekrol voor, maar legde er verder niets over uit"],
             correct: "Hij legde uit dat het over Jezus ging en doopte hem",
             bijbelplaats: "Handelingen 8:30-38"
         },
         {
             vraag: "Cornelius was een Romeinse legerofficier. Wat leerde Petrus door hem?",
-            antwoorden: ["Dat alleen Joden erbij horen", "Dat het goede nieuws óók voor niet-Joden is", "Dat hij soldaat moest blijven", "Dat Romeinse soldaten geen christen mochten worden"],
+            antwoorden: ["Dat het goede nieuws alleen voor Joden is", "Dat het goede nieuws óók voor niet-Joden is", "Dat Cornelius soldaat moest blijven", "Dat Romeinse soldaten geen christen mogen worden"],
             correct: "Dat het goede nieuws óók voor niet-Joden is",
             bijbelplaats: "Handelingen 10:34-35"
         },
@@ -2856,15 +2856,15 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 7:59-60"
         },
         {
-            vraag: "Een man, Simon, wilde de kracht van de Heilige Geest met geld kopen. Wat zei Petrus tegen hem?",
+            vraag: "Een tovenaar, Simon, zag dat mensen de Heilige Geest ontvingen als de apostelen hun de handen oplegden. Hij bood geld om dat ook te kunnen. Wat zei Petrus tegen hem?",
             antwoorden: ["Dat hij meer moest betalen", "Dat Gods gave nooit met geld te koop is", "Dat hij het geld eerst aan de armen moest geven", "Dat hij later terug moest komen, na overleg met de andere apostelen"],
             correct: "Dat Gods gave nooit met geld te koop is",
-            bijbelplaats: "Handelingen 8:18-20"
+            bijbelplaats: "Handelingen 8:9, 18-20"
         },
         {
             vraag: "Op het eiland Malta beet er een gevaarlijke slang in Paulus' hand. Wat gebeurde er met hem?",
-            antwoorden: ["Zijn hand zwol op, precies zoals de eilanders al verwachtten", "Hij viel flauw en moest dagenlang in bed blijven", "Er gebeurde niets, hij bleef ongedeerd", "Hij werd zo ziek dat hij er bijna aan doodging"],
-            correct: "Er gebeurde niets, hij bleef ongedeerd",
+            antwoorden: ["Zijn hand zwol op, precies zoals de eilanders al verwachtten", "Hij viel flauw en moest dagenlang in bed blijven", "Er gebeurde niets: hij bleef ongedeerd", "Hij werd zo ziek dat hij er bijna aan doodging"],
+            correct: "Er gebeurde niets: hij bleef ongedeerd",
             bijbelplaats: "Handelingen 28:3-6"
         },
         {
@@ -2875,7 +2875,7 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "Omdat Paulus een Romeins burger was, mocht hij iets bijzonders vragen. Wat vroeg hij?",
-            antwoorden: ["Om door de Joodse raad in Jeruzalem zelf berecht te worden", "Om met rust gelaten te worden", "Om zijn zaak door de keizer in Rome te laten behandelen", "Om met een schip naar zijn geboortestad Tarsus te mogen"],
+            antwoorden: ["Om in Jeruzalem door de Joodse raad berecht te worden", "Om met rust gelaten te worden", "Om zijn zaak door de keizer in Rome te laten behandelen", "Om met een schip naar zijn geboortestad Tarsus te mogen"],
             correct: "Om zijn zaak door de keizer in Rome te laten behandelen",
             bijbelplaats: "Handelingen 25:11"
         },
@@ -2889,35 +2889,35 @@ vragenData["Handelingen"] = {
             vraag: "Paulus werkte zelf hard, zodat hij niemand tot last zou zijn. Wat was zijn beroep?",
             antwoorden: ["Tentenmaker", "Visser", "Timmerman", "Herder"],
             correct: "Tentenmaker",
-            bijbelplaats: "Handelingen 18:3"
+            bijbelplaats: "Handelingen 18:3; 20:34 · 1 Tessalonicenzen 2:9"
         },
         {
-            vraag: "De gelovigen kwamen samen \"op de eerste dag van de week\". Welke dag was dat?",
+            vraag: "In Troas kwamen de gelovigen met Paulus samen \"op de eerste dag van de week\". Welke dag was dat?",
             antwoorden: ["De zondag, de dag na de sabbat, waarop Jezus was opgestaan", "De maandag, het begin van de werkweek", "De zaterdag, dezelfde dag als de sabbat", "De vrijdagavond, als de sabbat begon"],
             correct: "De zondag, de dag na de sabbat, waarop Jezus was opgestaan",
             bijbelplaats: "Handelingen 20:7",
-            uitleg: "De Joodse week telde geen namen maar nummers: de eerste dag, de tweede dag, en zo verder tot de sabbat. De eerste dag van de week is dus wat wij zondag noemen. De eerste christenen bleven aanvankelijk gewoon op sabbat naar de synagoge gaan, maar kwamen daarnaast op die eerste dag bijeen om brood te breken — de dag waarop Jezus was opgestaan.\n\nWaarom praatte Paulus tot na middernacht door? Lucas vertelt het er zelf bij: Paulus wilde de volgende ochtend vertrekken, en dit was zijn laatste avond met de gemeente. Het was zondagavond."
+            uitleg: "De Joodse week telde geen namen maar nummers: de eerste dag, de tweede dag, en zo verder tot de sabbat. De eerste dag van de week is dus wat wij zondag noemen. De eerste christenen bleven aanvankelijk gewoon op de sabbat naar de synagoge gaan, maar kwamen daarnaast op die eerste dag bijeen om brood te breken — de dag waarop Jezus was opgestaan.\n\nPaulus praatte die avond tot na middernacht door. Lucas vertelt er zelf bij waarom: Paulus wilde de volgende ochtend vertrekken, en dit was zijn laatste avond met de gemeente."
         },
         {
             vraag: "In Antiochië werden de leerlingen voor het eerst \"christenen\" genoemd. Wat voor stad was dat?",
-            antwoorden: ["Een grote handelsstad met Joden en niet-Joden in één gemeente", "Een klein bergdorp waar alleen Joodse families woonden", "De hoofdstad van Israël na Jeruzalem", "Een stad in Egypte, aan de monding van de Nijl"],
+            antwoorden: ["Een grote handelsstad met Joden en niet-Joden in één gemeente", "Een klein bergdorp waar alleen Joodse families woonden", "De tweede stad van het land, na Jeruzalem", "Een stad in Egypte, aan de monding van de Nijl"],
             correct: "Een grote handelsstad met Joden en niet-Joden in één gemeente",
             bijbelplaats: "Handelingen 11:26",
-            uitleg: "Antiochië lag in het noorden, in het huidige Turkije, en was met een paar honderdduizend inwoners na Rome en Alexandrië de derde stad van het rijk. Er woonden veel Joden, maar ook Grieken en Syriërs door elkaar. In de gemeente daar kwamen Joden en niet-Joden samen (Handelingen 11:20-21). Waarom de leerlingen juist daar voor het eerst christenen werden genoemd, vertelt Lucas niet.\n\nVanuit Antiochië vertrok Paulus later op zijn grote zendingsreizen."
+            uitleg: "Antiochië lag in de Romeinse provincie Syrië, in wat nu het zuiden van Turkije is, en was met een paar honderdduizend inwoners na Rome en Alexandrië de derde stad van het rijk. Er woonden veel Joden, maar ook Grieken en Syriërs door elkaar. In de gemeente daar kwamen Joden en niet-Joden samen (Handelingen 11:20-21). Waarom de leerlingen juist daar voor het eerst christenen werden genoemd, vertelt Lucas niet.\n\nVanuit Antiochië vertrok Paulus later op zijn grote zendingsreizen."
         },
         {
             vraag: "De eerste gelovigen hadden \"alles gemeenschappelijk\". Wat betekende dat in de praktijk?",
             antwoorden: ["Wie bezit had, verkocht het als er iemand tekortkwam", "Niemand mocht nog iets bezitten, alles moest weg", "Ze woonden allemaal samen in één groot huis", "Ze deelden alleen het brood bij de maaltijd"],
             correct: "Wie bezit had, verkocht het als er iemand tekortkwam",
             bijbelplaats: "Handelingen 2:44-45",
-            uitleg: "Er kwam geen regel dat je alles moest afstaan. Wat er gebeurde was praktischer: wie een stuk grond of een huis over had, verkocht het als er iemand tekortkwam, en legde de opbrengst aan de voeten van de apostelen. Zij deelden het uit aan wie iets nodig had (Handelingen 4:34-35). Later in Handelingen zegt Petrus tegen Ananias dat het bezit van hem was geweest en dat hij het had mogen houden. Het bijzondere zat dus niet in een verplichting, maar in de vanzelfsprekendheid: niemand liet een ander tekortkomen.\n\nEr stond ook iets tegenover. Wie kon meewerken, werkte mee: Paulus schrijft later aan de gemeente in Tessalonica dat wie niet wíl werken, ook niet hoeft te eten. Maar voor wie het niet kón — ouderen, zieken, weduwen zonder familie — zorgde de gemeente juist wel.\n\nDaar ging het in Handelingen 6 zelfs mis, toen sommige weduwen bij het uitdelen werden overgeslagen; daarom werden er zeven mannen aangewezen die het eerlijk gingen verdelen."
+            uitleg: "Er kwam geen regel dat je alles moest afstaan. Wat er gebeurde, was praktischer: wie een stuk grond of een huis over had, verkocht het als er iemand tekortkwam, en legde de opbrengst aan de voeten van de apostelen. Zij deelden het uit aan wie iets nodig had (Handelingen 4:34-35). Later in Handelingen zegt Petrus tegen Ananias dat het bezit van hem was geweest en dat hij het had mogen houden. Het bijzondere zat dus niet in een verplichting, maar in de vanzelfsprekendheid: niemand liet een ander tekortkomen.\n\nEr stond ook iets tegenover. Wie kon meewerken, werkte mee: Paulus schrijft later aan de gemeente in Tessalonica dat wie niet wíl werken, ook niet mag eten. Maar voor wie het niet kón — ouderen, zieken, weduwen zonder familie — zorgde de gemeente juist wel.\n\nDaar ging het in Handelingen 6 zelfs mis, toen sommige weduwen bij het uitdelen werden overgeslagen; daarom werden er zeven mannen aangewezen die het eerlijk gingen verdelen."
         },
         {
             vraag: "De apostelen legden de zeven mannen de handen op. Wat betekende dat gebaar?",
             antwoorden: ["Iemand aanwijzen voor een taak en hem daarbij zegenen", "Controleren of iemand gezond was", "Iemand welkom heten in de gemeente", "Iemand vergeving schenken voor zijn fouten"],
             correct: "Iemand aanwijzen voor een taak en hem daarbij zegenen",
             bijbelplaats: "Handelingen 6:6",
-            uitleg: "Handen opleggen was een oud gebaar met twee betekenissen: iemand zegenen, en iemand aanwijzen voor een taak. In het Oude Testament legt Mozes zijn handen op Jozua als die zijn opvolger wordt. In de eerste gemeente gebeurde het bij het uitzenden van Paulus en Barnabas, en hier bij de zeven mannen. Het gebaar maakte zichtbaar wat er gebeurde: dit is niet iets wat je jezelf toe-eigent, het wordt je gegeven.\n\nHet gebruik leeft nog steeds. In katholieke kerken hoort handoplegging bij de wijding van een diaken of priester, in protestantse kerken bij de bevestiging van een predikant, ouderling of diaken, en in evangelische gemeenten legt men elkaar vaak de handen op bij het gebed voor iemand die ziek is."
+            uitleg: "Handen opleggen was een oud gebaar met twee betekenissen: iemand zegenen, en iemand aanwijzen voor een taak. In het Oude Testament legt Mozes zijn handen op Jozua als die zijn opvolger wordt. In de eerste gemeente gebeurde het bij het uitzenden van Paulus en Barnabas, en hier bij de zeven mannen. Het gebaar maakte zichtbaar wat er gebeurde: dit is niet iets wat je jezelf toe-eigent: het wordt je gegeven.\n\nHet gebruik leeft nog steeds. In katholieke kerken hoort handoplegging bij de wijding van een diaken, priester of bisschop. In protestantse kerken hoort ze bij de bevestiging van een predikant, en in veel gemeenten ook van ouderlingen en diakens. In evangelische gemeenten legt men elkaar vaak de handen op bij het gebed voor iemand die ziek is."
         },
         {
             vraag: "Hoeveel mensen gingen op de Pinksterdag in Jezus geloven en lieten zich dopen?",
@@ -2926,19 +2926,19 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 2:41"
         },
         {
-            vraag: "In Damascus kon Saulus drie dagen lang niets zien. Wie hielp hem zodat hij weer kon zien?",
+            vraag: "In Damascus was Saulus drie dagen lang blind. Toen stuurde God iemand naar hem toe, en Saulus kon weer zien. Wie was dat?",
             antwoorden: ["Petrus", "Ananias", "Barnabas", "Stefanus"],
             correct: "Ananias",
             bijbelplaats: "Handelingen 9:17-18"
         },
         {
             vraag: "Petrus klopte 's nachts aan bij een huis waar de gemeente bijeen was. Een meisje, Rhode, herkende zijn stem. Wat deed ze van blijdschap?",
-            antwoorden: ["Ze deed meteen open", "Ze rende eerst weg om het te vertellen en vergat de deur open te doen", "Ze dacht dat het zijn geest was en durfde de deur niet voor hem open te doen", "Ze geloofde niet dat het Petrus was en deed de deur op slot"],
-            correct: "Ze rende eerst weg om het te vertellen en vergat de deur open te doen",
+            antwoorden: ["Ze deed meteen open", "Ze vergat de deur open te doen en rende naar binnen om het te vertellen", "Ze dacht dat het zijn geest was en durfde de deur niet voor hem open te doen", "Ze geloofde niet dat het Petrus was en deed de deur op slot"],
+            correct: "Ze vergat de deur open te doen en rende naar binnen om het te vertellen",
             bijbelplaats: "Handelingen 12:13-14"
         },
         {
-            vraag: "In Troas viel een jongen, Eutychus, tijdens een lange toespraak in slaap en viel uit een hoog raam. Wat deed Paulus?",
+            vraag: "In Troas raakte een jongen, Eutychus, tijdens een lange toespraak in slaap en viel uit een hoog raam. Wat deed Paulus?",
             antwoorden: ["Hij praatte gewoon door en deed alsof er niks aan de hand was", "Hij ging naar beneden, sloeg zijn armen om hem heen en zei dat hij leefde", "Hij schrok en vluchtte weg", "Hij riep een dokter"],
             correct: "Hij ging naar beneden, sloeg zijn armen om hem heen en zei dat hij leefde",
             bijbelplaats: "Handelingen 20:9-12",
@@ -2946,7 +2946,7 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "Toen Paulus gevangenzat, hoorde zijn jonge neef van een plan om Paulus kwaad te doen. Wat deed hij?",
-            antwoorden: ["Hij zei niets, want hij was bang voor de mannen met het plan", "Hij liep weg en ging terug naar zijn familie in Tarsus", "Hij waarschuwde Paulus, en daarna de Romeinse bevelhebber", "Hij stond aan de kant van deze slechte mensen"],
+            antwoorden: ["Hij zei niets, want hij was bang voor de mannen met het plan", "Hij liep weg en ging terug naar zijn familie in Tarsus", "Hij waarschuwde Paulus, en daarna de Romeinse bevelhebber", "Hij koos de kant van de mannen met het slechte plan"],
             correct: "Hij waarschuwde Paulus, en daarna de Romeinse bevelhebber",
             bijbelplaats: "Handelingen 23:16-22"
         }
