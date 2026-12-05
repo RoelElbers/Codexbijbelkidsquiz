@@ -2959,7 +2959,7 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 1:23-26"
         },
         {
-            vraag: "In de stad Joppe maakte Petrus een vrouw weer levend die veel goeds had gedaan voor arme mensen. Hoe heette zij?",
+            vraag: "In de stad Joppe was een vrouw gestorven die veel goeds had gedaan voor arme mensen. Petrus bad, en God maakte haar weer levend. Hoe heette zij?",
             antwoorden: ["Maria", "Lydia", "Tabita", "Marta"],
             correct: "Tabita",
             bijbelplaats: "Handelingen 9:36-41",
@@ -2990,20 +2990,20 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 16:25"
         },
         {
-            vraag: "Wat gebeurde er toen Paulus en Silas in de gevangenis zongen?",
+            vraag: "Paulus en Silas zongen 's nachts in de gevangenis van Filippi. Wat gebeurde er toen?",
             antwoorden: ["Andere gevangenen begonnen mee te zingen", "De wachters vielen in slaap", "Er kwam een aardbeving en de deuren sprongen open", "Andere gevangenen werden boos en vroegen of ze wilden stoppen met zingen"],
             correct: "Er kwam een aardbeving en de deuren sprongen open",
             bijbelplaats: "Handelingen 16:26"
         },
         {
-            vraag: "In de stad Lystra genas Paulus een man die nooit had kunnen lopen. Wat dachten de mensen toen?",
+            vraag: "In de stad Lystra riep Paulus tegen een man die nog nooit had kunnen lopen dat hij moest opstaan. De man sprong op en liep. Wat dachten de mensen toen?",
             antwoorden: ["Dat het toeval was", "Dat Paulus en Barnabas goden waren", "Dat Paulus een goede dokter was", "Dat het niet echt was en dat het kwakzalvers waren"],
             correct: "Dat Paulus en Barnabas goden waren",
             bijbelplaats: "Handelingen 14:11",
-            uitleg: "De mensen in Lystra spraken hun eigen streektaal en riepen dat de goden als mensen naar hen toe waren gekomen: Barnabas noemden zij Zeus en Paulus Hermes, omdat hij het woord voerde. De priester van Zeus kwam zelfs met stieren en bloemenkransen aanzetten om offers te brengen. Paulus en Barnabas schrokken daar zo van dat ze hun kleren scheurden en riepen dat zij gewone mensen waren, net als de anderen.\n\nEen kwakzalver, uit een van de andere antwoorden, is iemand die doet alsof hij zieke mensen kan genezen terwijl hij dat helemaal niet kan. In sommige Bijbelvertalingen komt het woord ook voor: in de NBV21 noemt Job zijn vrienden kwakzalvers, omdat ze wel raad geven maar hem niet echt helpen."
+            uitleg: "De mensen in Lystra spraken hun eigen streektaal en riepen dat de goden als mensen naar hen toe waren gekomen: Barnabas noemden zij Zeus en Paulus Hermes, omdat hij het woord voerde. De priester van Zeus kwam zelfs met stieren en bloemenkransen aanzetten om offers te brengen. Paulus en Barnabas schrokken daar zo van dat ze hun kleren scheurden en riepen dat zij gewone mensen waren, net als de anderen.\n\nEen kwakzalver is iemand die doet alsof hij zieke mensen kan genezen, terwijl hij dat helemaal niet kan. In sommige Bijbelvertalingen noemt Job zijn vrienden kwakzalvers (Job 13:4), omdat ze wel raad geven maar hem niet echt helpen."
         },
         {
-            vraag: "De christenen in Jeruzalem waren eerst bang voor Saulus. Wie nam het voor hem op en stelde hem aan de anderen voor?",
+            vraag: "De christenen in Jeruzalem waren eerst bang voor Saulus. Wie nam het voor hem op en bracht hem bij de apostelen?",
             antwoorden: ["Petrus", "Barnabas", "Stefanus", "Lucas"],
             correct: "Barnabas",
             bijbelplaats: "Handelingen 9:26-27"
@@ -3012,11 +3012,11 @@ vragenData["Handelingen"] = {
             vraag: "De profeet Agabus kwam naar de gemeente in Antiochië en voorspelde dat er iets ergs zou komen over het hele Romeinse Rijk. Wat voorspelde hij?",
             antwoorden: ["Een grote storm", "Een grote hongersnood", "Een oorlog", "Een grote plaag"],
             correct: "Een grote hongersnood",
-            bijbelplaats: "Handelingen 11:28",
-            uitleg: "Agabus hoorde bij een groepje profeten dat vanuit Jeruzalem naar Antiochië kwam. Hij komt twee keer voor in Handelingen, en allebei de keren voorspelt hij iets. Hier de hongersnood, die volgens Lucas kwam toen Claudius keizer was.\n\nDe tweede keer ontmoet hij Paulus in Caesarea: hij pakt Paulus' riem, bindt zichzelf er handen en voeten mee vast en zegt dat het de eigenaar van die riem in Jeruzalem zo zal vergaan. Profeten deden dat vaker — een gebaar dat je niet vergeet, in plaats van alleen woorden."
+            bijbelplaats: "Handelingen 11:27-28; 21:10-11",
+            uitleg: "Agabus hoorde bij een groepje profeten dat vanuit Jeruzalem naar Antiochië kwam. Hij komt twee keer voor in Handelingen, en allebei de keren voorspelt hij iets. Hier voorspelt hij de hongersnood, die er inderdaad kwam toen Claudius keizer was.\n\nDe tweede keer ontmoet hij Paulus in Caesarea: hij pakt Paulus' riem, bindt er zijn eigen handen en voeten mee vast en zegt dat het de eigenaar van die riem in Jeruzalem zo zal vergaan. Profeten deden dat vaker — een gebaar dat je niet vergeet, in plaats van alleen woorden."
         },
         {
-            vraag: "Toen spotters dachten dat de leerlingen dronken waren, zei Petrus dat dat niet kon: 'het is pas het derde uur van de dag.' Hoe laat op de dag was dat ongeveer?",
+            vraag: "Op de Pinksterdag dachten spotters dat de leerlingen dronken waren. Petrus zei dat dat niet kon: 'Het is pas het derde uur van de dag.' Hoe laat was dat ongeveer?",
             antwoorden: [
                 "Ongeveer negen uur 's ochtends",
                 "Rond het middaguur",
@@ -3029,9 +3029,9 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "Paulus zegt dat hij \"aan de voeten van Gamaliël\" is opgeleid. Wat betekent die uitdrukking?",
-            antwoorden: ["Hij was leerling van die leraar en zat letterlijk lager dan hij", "Hij heeft die leraar verzorgd toen die oud werd", "Hij is als kind door hem gedoopt", "Hij heeft zijn schoenen mogen dragen als eerbetoon"],
-            correct: "Hij was leerling van die leraar en zat letterlijk lager dan hij",
-            bijbelplaats: "Handelingen 22:3",
+            antwoorden: ["Hij was leerling van die leraar en zat bij de lessen op de grond", "Hij heeft die leraar verzorgd toen die oud werd", "Hij is als kind door hem gedoopt", "Hij heeft zijn schoenen mogen dragen als eerbetoon"],
+            correct: "Hij was leerling van die leraar en zat bij de lessen op de grond",
+            bijbelplaats: "Handelingen 22:3 · Lucas 10:39",
             uitleg: "Een leraar zat op een stoel of verhoging, en zijn leerlingen zaten op de grond om hem heen. \"Aan iemands voeten zitten\" werd daardoor de gewone uitdrukking voor \"bij iemand in de leer zijn\". Datzelfde beeld staat bij Maria, de zus van Marta: zij zat aan Jezus' voeten en luisterde. Dat was voor een vrouw ongebruikelijk — zij nam de plaats in van een leerling."
         },
         {
@@ -3042,10 +3042,10 @@ vragenData["Handelingen"] = {
             uitleg: "Deze raad heette het Sanhedrin. Volgens de Joodse overlevering telde hij eenenzeventig leden — priesters, oudsten en schriftgeleerden — onder leiding van de hogepriester. Het was de hoogste Joodse raad en rechtbank, maar onder Romeins bestuur had hij niet het laatste woord: een doodvonnis kon hij niet zonder de Romeinen uitvoeren (Johannes 18:31). Daarom werd Jezus na het verhoor doorgestuurd naar Pilatus."
         },
         {
-            vraag: "Paulus zegt: ik beroep mij op de keizer. Waarom kon hij dat doen?",
+            vraag: "Paulus zegt: 'Ik beroep mij op de keizer.' Waarom kon hij dat doen?",
             antwoorden: ["Hij was Romeins burger, en die had het recht zijn zaak in Rome te laten behandelen", "Hij was priester geweest en had daardoor bijzondere rechten", "Hij had de gouverneur betaald voor die gunst", "Iedere gevangene mocht dat vragen, maar het werd bijna nooit werkelijk toegestaan"],
             correct: "Hij was Romeins burger, en die had het recht zijn zaak in Rome te laten behandelen",
-            bijbelplaats: "Handelingen 25:11",
+            bijbelplaats: "Handelingen 25:11; 26:32",
             uitleg: "Het Romeinse burgerrecht gaf een handvol rechten die voor gewone inwoners niet golden: je mocht niet zonder vonnis gegeseld worden, niet gekruisigd worden, en je mocht je zaak naar Rome laten verwijzen. Zodra Paulus die woorden uitsprak, was de zaak uit handen van de gouverneur — die kón hem daarna niet meer vrijlaten, ook al vond hij hem onschuldig. Het beroep bracht Paulus dus naar Rome, maar het sloot tegelijk de deur naar vrijlating."
         },
         {
@@ -3053,14 +3053,14 @@ vragenData["Handelingen"] = {
             antwoorden: ["Dat was verboden, en wie het toch deed kon zelf gestraft worden", "Zij hadden geen bevel van de gouverneur gekregen", "Geselen mocht alleen op de sabbat niet", "Zij dachten dat hij een priester was"],
             correct: "Dat was verboden, en wie het toch deed kon zelf gestraft worden",
             bijbelplaats: "Handelingen 22:25",
-            uitleg: "Twee oude Romeinse wetten verboden het om een burger zonder vonnis te binden of te slaan. Wie dat toch deed, riskeerde zelf een zware straf, en de commandant in dit verhaal schrikt dan ook oprecht — hij had Paulus al laten vastbinden.\n\nHet burgerrecht was niet aan een gebied gebonden: je nam het mee waar je ook kwam, en één zin was genoeg om het in te roepen. Precies dat maakt het ook zo bijzonder dat Paulus die zin niet altijd uitsprak; in Filippi liet hij zich eerst afranselen en zei hij het pas achteraf."
+            uitleg: "Twee oude Romeinse wetten verboden het om een burger zonder vonnis te binden of te slaan. Wie dat toch deed, riskeerde zelf een zware straf, en de commandant in dit verhaal schrikt dan ook oprecht — hij had Paulus al laten vastbinden.\n\nHet burgerrecht was niet aan een gebied gebonden: je nam het mee waar je ook kwam, en één zin was genoeg om het in te roepen. Daarom valt het op dat Paulus die zin niet altijd uitsprak: in Filippi werd hij eerst met stokken geslagen, en pas de volgende dag zei hij dat hij Romeins burger was (Handelingen 16:37)."
         },
         {
             vraag: "Paulus werd overgezet op een schip uit Alexandrië, op weg naar Italië. Wat vervoerde zo'n schip vooral?",
             antwoorden: ["Graan uit Egypte, waarmee de stad Rome werd gevoed", "Marmer voor de bouw van tempels", "Soldaten die met verlof gingen", "Wilde dieren voor de spelen in het theater"],
             correct: "Graan uit Egypte, waarmee de stad Rome werd gevoed",
             bijbelplaats: "Handelingen 27:6, 38",
-            uitleg: "Egypte was de graanschuur van het rijk. Elk jaar voeren grote vrachtschepen graan naar Rome, want de stad had ruim een miljoen inwoners en kon zichzelf niet voeden. Die schepen waren de grootste van hun tijd — er konden honderden mensen mee. Daarom staat er ook dat er 276 opvarenden waren toen het schip verging: dat is geen legerkonvooi, maar één vrachtschip vol graan en passagiers."
+            uitleg: "Egypte was de graanschuur van het rijk. Elk jaar voeren grote vrachtschepen graan naar Rome, want de stad had naar schatting zo'n miljoen inwoners en kon zichzelf niet voeden. Die schepen waren de grootste van hun tijd — er konden honderden mensen mee. Daarom konden er 276 mensen aan boord zijn toen het schip verging. Om het schip lichter te maken, gooiden ze het graan ten slotte overboord."
         },
         {
             vraag: "Op het Wekenfeest waren er in Jeruzalem \"Joden en proselieten\". Wat is een proseliet?",
