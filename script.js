@@ -3064,13 +3064,13 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "Op het Wekenfeest waren er in Jeruzalem \"Joden en proselieten\". Wat is een proseliet?",
-            antwoorden: ["Iemand die geen Jood was maar wel helemaal Jood was geworden", "Iemand die alleen op feestdagen naar de tempel ging", "Een Jood die in het buitenland woonde", "Een leerling van een schriftgeleerde"],
-            correct: "Iemand die geen Jood was maar wel helemaal Jood was geworden",
+            antwoorden: ["Iemand die niet als Jood geboren was, maar wel helemaal Jood was geworden", "Iemand die alleen op feestdagen naar de tempel ging", "Een Jood die in het buitenland woonde", "Een leerling van een schriftgeleerde"],
+            correct: "Iemand die niet als Jood geboren was, maar wel helemaal Jood was geworden",
             bijbelplaats: "Handelingen 2:10-11",
-            uitleg: "Er waren twee soorten buitenstaanders die zich tot de God van Israël wendden. Een godvrezende kwam naar de synagoge en vereerde de God van Israël, maar bleef formeel buiten het volk. Een proseliet ging helemaal over: hij liet zich besnijden en gold daarna volledig als Jood.\n\nLucas noemt beide groepen apart — Cornelius was godvrezende, de mensen in dit vers waren proselieten. Dat onderscheid verklaart waarom de vraag of niet-Joden zich moesten laten besnijden later zo'n groot conflict werd."
+            uitleg: "Er waren twee soorten buitenstaanders die zich tot de God van Israël wendden. Een godvrezende kwam naar de synagoge en vereerde de God van Israël, maar bleef formeel buiten het volk. Een proseliet ging helemaal over: hij liet zich besnijden en gold daarna volledig als Jood.\n\nLucas noemt beide groepen apart — Cornelius was een godvrezende, en onder de pelgrims op het Wekenfeest waren proselieten. Dat onderscheid verklaart waarom de vraag of niet-Joden zich moesten laten besnijden later zo'n groot conflict werd."
         },
         {
-            vraag: "De apostelen kozen zeven mannen voor een bepaalde taak. Waarom was dat nodig?",
+            vraag: "In de eerste gemeente werden zeven mannen gekozen voor een bepaalde taak. Waarom was dat nodig?",
             antwoorden: ["Griekssprekende weduwen werden overgeslagen bij de dagelijkse voedselverdeling", "Er waren te weinig mensen om de tempel schoon te houden", "De apostelen wilden elk jaar een tijd met vakantie en hadden vervangers nodig", "Er moest iemand de brieven van Paulus rondbrengen"],
             correct: "Griekssprekende weduwen werden overgeslagen bij de dagelijkse voedselverdeling",
             bijbelplaats: "Handelingen 6:1-3",
@@ -3081,7 +3081,7 @@ vragenData["Handelingen"] = {
             antwoorden: ["Het viel zeven weken na Pesach, aan het eind van de graanoogst", "Het duurde zeven weken achter elkaar", "Men vastte er zeven weken op vooruit", "Het werd elke zeven weken opnieuw gevierd, het hele jaar door"],
             correct: "Het viel zeven weken na Pesach, aan het eind van de graanoogst",
             bijbelplaats: "Handelingen 2:1 · Leviticus 23:15-16",
-            uitleg: "Het Wekenfeest viel vijftig dagen na Pesach, aan het eind van de graanoogst: men bracht de eerste broden van de nieuwe tarwe naar de tempel. Griekssprekende Joden noemden die dag pentēkostē, \"de vijftigste\", en daar komt ons woord Pinksteren vandaan.\n\nHet christelijke Pinksteren is dus niet hetzelfde feest, maar valt er wel op — net zoals het lijden en opstaan van Jezus samenvielen met Pesach. Dat is geen toeval: wat christenen vieren, gebeurde op die Joodse feestdagen. En omdat Jeruzalem op zo'n feest vol pelgrims uit alle windstreken was, waren er die dag ook zoveel talen te horen."
+            uitleg: "Het Wekenfeest viel vijftig dagen na Pesach, aan het eind van de graanoogst: men bracht de eerste broden van de nieuwe tarwe naar de tempel. Griekssprekende Joden noemden die dag pentēkostē, \"de vijftigste\", en daar komt ons woord Pinksteren vandaan.\n\nHet christelijke Pinksteren is dus niet hetzelfde feest, maar het eerste Pinksteren viel wel op die dag — net zoals het lijden en opstaan van Jezus samenvielen met Pesach. Dat is geen toeval: wat christenen vieren, gebeurde op die Joodse feestdagen. En omdat Jeruzalem op zo'n feest vol pelgrims uit alle windstreken was, waren er die dag ook zoveel talen te horen."
         },
         {
             vraag: "Paulus verdiende zijn brood als tentenmaker. Van welke stof uit zijn geboortestreek Cilicië werden tenten vaak gemaakt?",
@@ -3095,21 +3095,21 @@ vragenData["Handelingen"] = {
             antwoorden: ["Een rotsheuvel waar de raad van de stad bijeenkwam", "De grootste tempel van de stad", "De markt waar de kooplieden stonden", "Het theater waar toneelstukken werden opgevoerd"],
             correct: "Een rotsheuvel waar de raad van de stad bijeenkwam",
             bijbelplaats: "Handelingen 17:19",
-            uitleg: "De naam betekent \"heuvel van Ares\", de Griekse oorlogsgod — de Romeinen noemden hem Mars, vandaar dat je ook \"Marsheuvel\" leest. De raad die oorspronkelijk op die heuvel vergaderde, droeg dezelfde naam: de Areopagus. Of Paulus op de heuvel zelf sprak of voor die raad werd gebracht, vertelt Lucas niet precies. Wel moest hij daar uitleggen wat hij leerde, omdat de Atheners zijn boodschap nieuw en vreemd vonden (Handelingen 17:19-20)."
+            uitleg: "De naam betekent \"heuvel van Ares\", de Griekse oorlogsgod, die de Romeinen Mars noemden. De raad die oorspronkelijk op die heuvel vergaderde, droeg dezelfde naam: de Areopagus. Of Paulus op de heuvel zelf sprak of voor die raad werd gebracht, vertelt Lucas niet precies. Wel moest hij daar uitleggen wat hij leerde, omdat de Atheners zijn boodschap nieuw en vreemd vonden (Handelingen 17:19-20)."
         },
         {
             vraag: "Vier mannen in Jeruzalem hadden een gelofte gedaan. Paulus ging met hen mee naar de tempel en betaalde hun kosten. Wat hoorde er bij het einde van zo'n gelofte?",
             antwoorden: ["Je hoofd kaalscheren en offers brengen in de tempel", "Een jaar lang de stad niet verlaten, ook niet voor het feest", "Je haar laten groeien tot het op de grond kwam", "Zeven dagen vasten in de woestijn"],
             correct: "Je hoofd kaalscheren en offers brengen in de tempel",
-            bijbelplaats: "Handelingen 21:23-26",
-            uitleg: "Zo'n gelofte staat beschreven in Numeri 6. Wie hem aflegde, zette zich een tijd lang apart voor God: geen wijn, geen druiven, en geen schaar of scheermes over je haar. Aan het einde schoor je je hoofd kaal en verbrandde je het haar bij het offer. Het lange haar was dus zichtbaar bewijs dat je middenin zo'n periode zat."
+            bijbelplaats: "Handelingen 21:23-26 · Numeri 6:18",
+            uitleg: "Zo'n gelofte staat beschreven in Numeri 6. Wie hem aflegde, zette zich een tijd lang apart voor God: geen wijn, geen druiven, en geen schaar of scheermes over je haar. Aan het einde schoor je je hoofd kaal en verbrandde je het haar bij het offer. Het lange haar was dus zichtbaar bewijs dat je midden in zo'n periode zat."
         },
         {
             vraag: "Cornelius wordt \"godvrezend\" genoemd. Wat waren godvrezenden?",
             antwoorden: ["Niet-Joden die de God van Israël vereerden zonder helemaal Jood te worden", "Joden die strenger leefden dan de anderen", "Mensen die bang waren voor Gods straf en daarom liever bij de tempel wegbleven", "Priesters die alleen in de tempel mochten dienen"],
             correct: "Niet-Joden die de God van Israël vereerden zonder helemaal Jood te worden",
             bijbelplaats: "Handelingen 10:2",
-            uitleg: "Rond de synagogen in de Romeinse wereld hing een groep niet-Joden die de God van Israël vereerden: ze kwamen luisteren, probeerden naar Gods geboden te leven en gaven geld, maar lieten zich niet besnijden en bleven dus formeel buiten het volk. Lucas noemt hen godvrezenden. Wie wél helemaal overging heette een proseliet.\n\nCornelius hoorde bij de eerste groep, en juist daarom is zijn verhaal zo belangrijk: bij hem zegt Petrus hardop dat God geen onderscheid maakt tussen mensen, en ontvangen niet-Joden de Heilige Geest zonder eerst Jood te worden (Handelingen 10:34-35, 44-47)."
+            uitleg: "Rond de synagogen in de Romeinse wereld hing een groep niet-Joden die de God van Israël vereerden: ze kwamen luisteren, probeerden naar Gods geboden te leven en gaven geld, maar lieten zich niet besnijden en bleven dus formeel buiten het volk. Lucas noemt hen godvrezenden. Wie wél helemaal overging, heette een proseliet.\n\nCornelius hoorde bij de eerste groep, en juist daarom is zijn verhaal zo belangrijk: bij hem zegt Petrus hardop dat God geen onderscheid maakt tussen mensen, en ontvangen niet-Joden de Heilige Geest zonder eerst Jood te worden (Handelingen 10:34-35, 44-47)."
         },
         {
             vraag: "Lucas schrijft dat de Olijfberg \"een sabbatsreis\" van Jeruzalem lag. Wat is dat voor afstand?",
@@ -3123,21 +3123,21 @@ vragenData["Handelingen"] = {
             antwoorden: ["Of je het volgens de wet van Mozes wel of niet mocht eten", "Of het dier wild was of door mensen gehouden werd", "Of het dier gezond of ziek was", "Of het dier jong of oud was"],
             correct: "Of je het volgens de wet van Mozes wel of niet mocht eten",
             bijbelplaats: "Handelingen 10:14",
-            uitleg: "In Leviticus 11 staat welke dieren wel en niet gegeten mochten worden. Het ging daarbij niet om vies of schoon, en ook niet om gezond of ongezond — het was een regel die het volk Israël anders maakte dan de volken om hen heen. Rein en onrein gold trouwens niet alleen voor eten. Wie een dode had aangeraakt, een bepaalde huidziekte had gehad of net een kind had gekregen, was ook een tijd onrein en moest wachten voordat hij weer naar de tempel mocht."
+            uitleg: "In Leviticus 11 staat welke dieren wel en niet gegeten mochten worden. Het ging daarbij niet om vies of schoon, en ook niet om gezond of ongezond — het was een regel die het volk Israël anders maakte dan de volken eromheen. Rein en onrein gold trouwens niet alleen voor eten. Wie een dode had aangeraakt, een bepaalde huidziekte had gehad of net een kind had gekregen, was ook een tijd onrein en moest wachten voordat hij weer naar de tempel mocht."
         },
         {
             vraag: "De zeelieden zochten een haven om te \"overwinteren\". Waarom voer men 's winters niet?",
             antwoorden: ["Stormen en slecht zicht maakten de zee te gevaarlijk; men wachtte tot het voorjaar", "Het water bevroor in die tijd", "De schepen moesten elk jaar gerepareerd worden, want hout ging in het water rotten", "Er waaide in de winter te weinig wind om te varen"],
             correct: "Stormen en slecht zicht maakten de zee te gevaarlijk; men wachtte tot het voorjaar",
             bijbelplaats: "Handelingen 27:12",
-            uitleg: "Overwinteren betekende voor zeelieden: het schip in een beschutte haven leggen en daar de hele winter blijven liggen, bemanning en passagiers erbij. Van ongeveer november tot maart vermeed men lange zeereizen zoveel mogelijk. Schepen voeren op zicht — overdag op de kust, 's nachts op de sterren — en met winterse bewolking zag je vaak geen van beide. Bovendien waren de stormen zwaar.\n\nPaulus was als gevangene op weg naar Rome, en die reis liep precies tegen die periode aan. Daar ging het mis: men voer toch door, en het schip verging."
+            uitleg: "Overwinteren betekende voor zeelieden: het schip in een beschutte haven leggen en daar de hele winter blijven liggen, bemanning en passagiers erbij. Van ongeveer november tot maart vermeed men lange zeereizen zoveel mogelijk. Schepen voeren op zicht — overdag op de kust, 's nachts op de sterren — en met winterse bewolking zag je vaak geen van beide. Bovendien waren de stormen zwaar.\n\nPaulus was als gevangene op weg naar Rome, en die reis liep precies tegen die periode aan. Paulus raadde aan om te blijven, maar men wilde nog naar een betere winterhaven varen. Onderweg raakte het schip in een zware storm en verging het."
         },
         {
             vraag: "Petrus logeerde in Joppe bij Simon de leerlooier. Wat deed een leerlooier?",
             antwoorden: ["Hij maakte huiden van geslachte dieren tot leer", "Hij verkocht wol op de markt", "Hij maakte schoenen voor de soldaten", "Hij verzorgde de dieren die geofferd werden"],
             correct: "Hij maakte huiden van geslachte dieren tot leer",
             bijbelplaats: "Handelingen 9:43",
-            uitleg: "Leerlooien was zwaar werk en het stonk enorm — men gebruikte onder meer kalk en urine om het haar van de huid te krijgen. Daarom stond het huis van een leerlooier meestal buiten het dorp, dicht bij zee. Bovendien werkte hij dagelijks met huiden van dode dieren, en wie een dood dier aanraakte, was volgens de wet onrein. Dat Petrus bij zo iemand logeerde, is dus een detail dat Lucas niet toevallig noemt: vlak daarna krijgt Petrus het visioen over rein en onrein."
+            uitleg: "Leerlooien was zwaar werk en het stonk enorm — men gebruikte onder meer kalk en urine om het haar van de huid te krijgen. Daarom lag een leerlooierij meestal aan de rand van de bebouwing, en het huis van Simon stond aan zee (Handelingen 10:6). Een leerlooier kreeg ook huiden van dieren die vanzelf gestorven waren, en wie zo'n dood dier aanraakte, was volgens de wet onrein. Veel uitleggers vinden het daarom geen toeval dat Lucas dit noemt: vlak daarna krijgt Petrus het visioen over rein en onrein."
         },
         {
             vraag: "Tijdens de storm lieten de zeelieden een peillood zakken. Waarvoor diende dat?",
@@ -3153,9 +3153,10 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "Voordat christenen \"christenen\" heetten, sprak men over mensen die bij \"de Weg\" hoorden. Wat werd daarmee bedoeld?",
-            antwoorden: ["Een vroege naam voor de volgelingen van Jezus", "De pelgrimsroute naar Jeruzalem", "De hoofdstraat waar de gelovigen samenkwamen", "De reis die Paulus naar Damascus maakte"],
-            correct: "Een vroege naam voor de volgelingen van Jezus",
-            bijbelplaats: "Handelingen 9:2"
+            antwoorden: ["Een vroege naam voor het geloof van de volgelingen van Jezus", "De pelgrimsroute naar Jeruzalem", "De hoofdstraat waar de gelovigen samenkwamen", "De reis die Paulus naar Damascus maakte"],
+            correct: "Een vroege naam voor het geloof van de volgelingen van Jezus",
+            bijbelplaats: "Handelingen 9:2; 19:9, 23; 24:14, 22",
+            uitleg: "Lucas gebruikt die naam een paar keer, onder meer als hij vertelt hoe Saulus de volgelingen van Jezus vervolgde. Waar de naam vandaan komt, vertelt hij niet. Hij past wel bij wat Jezus over Zichzelf zei: 'Ik ben de weg, de waarheid en het leven' (Johannes 14:6)."
         },
         {
             vraag: "Barnabas verkocht een stuk land en bracht het geld naar de apostelen. Wat betekent de bijnaam Barnabas, die de apostelen hem gaven?",
