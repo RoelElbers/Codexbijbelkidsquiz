@@ -2315,7 +2315,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 1:1-7"
         },
         {
-            vraag: "Paulus schrijft dat álle mensen iets met elkaar gemeen hebben. Wat geldt er volgens hem voor iedereen?",
+            vraag: "Paulus schrijft dat álle mensen iets met elkaar gemeen hebben. Wat geldt er voor iedereen?",
             antwoorden: ["Ze zijn allemaal goed genoeg voor God", "Ze hebben allemaal gezondigd", "Ze hebben God niet nodig", "Ze maken nooit fouten"],
             correct: "Ze hebben allemaal gezondigd",
             bijbelplaats: "Romeinen 3:23"
@@ -2338,23 +2338,23 @@ vragenData["Romeinen"] = {
             antwoorden: ["Zegen hen en wens hun het goede toe", "Pak ze flink terug", "Negeer ze voorgoed", "Vertel iedereen hoe slecht ze zijn"],
             correct: "Zegen hen en wens hun het goede toe",
             bijbelplaats: "Romeinen 12:14; 13:3-4 · Handelingen 16:22-23, 37 · 1 Korintiërs 4:12 · 2 Korintiërs 11:25",
-            uitleg: "Zegenen betekent niet dat je alles maar goed moet vinden. In het volgende hoofdstuk schrijft Paulus dat een overheid er hoort te zijn om het kwaad te bestrijden. Zelf merkte hij daar niet altijd veel van: drie keer werd hij met stokken geslagen, een straf die Romeinse bestuurders gaven, en in Filippi zetten ze hem zonder proces gevangen. Daar zei hij hun ook dat dit onrecht was. Toch sloeg hij niet terug: als hij werd uitgescholden, schreef hij, dan zegende hij, en als hij werd vervolgd, verdroeg hij het.\n\nLiefde en rechtvaardigheid horen bij elkaar: iemand het goede toewensen en tegelijk zeggen dat wat hij doet niet deugt, is geen tegenspraak. Het verschil zit tussen de persoon en zijn gedrag. Wie het gedrag niet durft te benoemen is niet liefdevol, maar onverschillig."
+            uitleg: "Zegenen betekent niet dat je alles maar goed moet vinden. In het volgende hoofdstuk schrijft Paulus dat een overheid er hoort te zijn om het kwaad te bestrijden. Zelf merkte hij daar niet altijd veel van: drie keer werd hij met stokken geslagen, een straf die Romeinse bestuurders gaven, en in Filippi zetten ze hem zonder proces gevangen. Daar zei hij hun ook dat dit onrecht was. Toch sloeg hij niet terug: als hij werd uitgescholden, schreef hij, dan zegende hij, en als hij werd vervolgd, verdroeg hij het.\n\nLiefde en rechtvaardigheid horen bij elkaar: iemand het goede toewensen en tegelijk zeggen dat wat hij doet niet deugt, is geen tegenspraak. Het verschil zit tussen de persoon en zijn gedrag. Wie het gedrag niet durft te benoemen, is niet liefdevol, maar onverschillig."
         },
         {
-            vraag: "Wat raadt Paulus de christenen aan over hoe ze met elkaar omgaan?",
+            vraag: "Wat schrijft Paulus aan de christenen in Rome over hoe ze met elkaar moeten omgaan?",
             antwoorden: ["Blijf bij elkaar uit de buurt", "Heb elkaar oprecht lief", "Wees streng voor elkaar", "Praat niet met elkaar"],
             correct: "Heb elkaar oprecht lief",
             bijbelplaats: "Romeinen 12:9-10",
             uitleg: "Paulus schrijft dit niet zomaar. In de gemeente van Rome zat van alles door elkaar: geboren Joden en mensen uit allerlei andere volken, slaven en vrije mensen, rijk en arm. Ze aten anders, vierden andere feesten en hadden andere gewoonten, en verderop in de brief blijkt dat ze daar flink ruzie over maakten. \"Heb elkaar oprecht lief\" is dus geen mooie zin over mensen die het toch al met elkaar eens waren, maar een opdracht aan mensen die dat juist niet waren.\n\nDat is nog steeds zo: in veel kerken zitten mensen uit heel verschillende landen bij elkaar, en elkaar oprecht liefhebben kost daar soms moeite — precies waar Paulus het over heeft."
         },
         {
-            vraag: "Voor wie is het goede nieuws (het evangelie) volgens Paulus?",
+            vraag: "Paulus schrijft over het goede nieuws, het evangelie. Voor wie is dat goede nieuws?",
             antwoorden: ["Alleen Joodse mensen", "Alleen Romeinse mensen", "Iedereen die gelooft", "Wie zich aan alle regels houdt"],
             correct: "Iedereen die gelooft",
             bijbelplaats: "Romeinen 1:16"
         },
         {
-            vraag: "Paulus schrijft dat je iets van God kunt herkennen in de wereld om je heen. Waarin kun je volgens hem iets van God zien?",
+            vraag: "Paulus schrijft dat je iets van God kunt herkennen in de wereld om je heen. Waarin kun je iets van God zien?",
             antwoorden: ["In alles wat er geschapen is", "In de gebouwen van de stad", "In de boeken van geleerden", "In de wetten van de keizer"],
             correct: "In alles wat er geschapen is",
             bijbelplaats: "Romeinen 1:20"
@@ -2366,7 +2366,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 5:1"
         },
         {
-            vraag: "Paulus schrijft iets bemoedigends voor de mensen die van God houden. Wat doet God volgens hem met alles wat er in hun leven gebeurt?",
+            vraag: "Paulus schrijft iets bemoedigends voor de mensen die van God houden. Wat doet God met alles wat er in hun leven gebeurt?",
             antwoorden: ["Hij laat het meewerken tot iets goeds", "Hij laat het zomaar gebeuren", "God is een straffende God, dus af en toe straft Hij omdat Hij daar zin in heeft", "Hij houdt Zich erbuiten"],
             correct: "Hij laat het meewerken tot iets goeds",
             bijbelplaats: "Romeinen 8:28"
@@ -2390,13 +2390,13 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 10:13 · Joël 3:5"
         },
         {
-            vraag: "Hoe ontstaat geloof volgens Paulus?",
+            vraag: "Paulus legt uit hoe iemand tot geloof komt. Hoe gebeurt dat?",
             antwoorden: ["Door te luisteren naar de boodschap over Christus", "Door hard te werken", "Door veel te reizen en veel van de wereld te zien", "Door zoveel mogelijk goede daden te verzamelen"],
             correct: "Door te luisteren naar de boodschap over Christus",
             bijbelplaats: "Romeinen 10:17"
         },
         {
-            vraag: "Paulus schrijft: 'Wees blij met wie blij zijn en wees begaan met wie verdriet hebben.' Wat bedoelt hij?",
+            vraag: "Paulus schrijft: 'Wees blij met wie blij is en wees begaan met wie verdriet heeft.' Wat bedoelt hij?",
             antwoorden: ["Leef echt met anderen mee, of ze nu blij of verdrietig zijn", "Bemoei je liever helemaal niet met het verdriet van anderen", "Zeg tegen hen dat het wel meevalt", "Laat hen liever even alleen"],
             correct: "Leef echt met anderen mee, of ze nu blij of verdrietig zijn",
             bijbelplaats: "Romeinen 12:15"
@@ -2414,31 +2414,31 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 13:9 · Leviticus 19:18"
         },
         {
-            vraag: "Tegen het eind van zijn brief wenst Paulus de gelovigen vreugde en vrede toe, en noemt God daarbij met een mooie naam. Welke naam geeft hij God?",
+            vraag: "Tegen het eind van zijn brief wenst Paulus de gelovigen vreugde en vrede toe. Hij geeft God daarbij een mooie naam. Welke naam is dat?",
             antwoorden: ["De God van de hoop", "De God van de feesten", "De God van de regels", "De God van de stilte"],
             correct: "De God van de hoop",
             bijbelplaats: "Romeinen 15:13"
         },
         {
-            vraag: "Paulus geeft praktische raad: deel met mensen die iets nodig hebben. En wat moet je doen met mensen die bij je aankloppen?",
+            vraag: "Paulus geeft praktische raad: deel met mensen die iets nodig hebben. En wat moet je doen als er mensen bij je aankloppen?",
             antwoorden: ["Ontvang hen hartelijk in je huis", "Wacht tot zij jou eerst uitnodigen", "Help alleen mensen die je goed kent", "Geef pas als je genoeg overhoudt"],
             correct: "Ontvang hen hartelijk in je huis",
             bijbelplaats: "Romeinen 12:13"
         },
         {
-            vraag: "Paulus zegt: doe niet zomaar mee met alles wat de mensen om je heen doen. Wat moet je volgens hem in plaats daarvan doen?",
-            antwoorden: ["Je van binnen laten vernieuwen door God", "Precies blijven zoals je altijd was", "Gewoon doen wat de meeste mensen doen", "Je nergens iets van aantrekken"],
-            correct: "Je van binnen laten vernieuwen door God",
+            vraag: "Paulus zegt: doe niet zomaar mee met alles wat de mensen om je heen doen. Wat moet je in plaats daarvan doen?",
+            antwoorden: ["Je vanbinnen laten vernieuwen door God", "Precies blijven zoals je altijd was", "Gewoon doen wat de meeste mensen doen", "Je nergens iets van aantrekken"],
+            correct: "Je vanbinnen laten vernieuwen door God",
             bijbelplaats: "Romeinen 12:2"
         },
         {
-            vraag: "Paulus schrijft over mensen die zich door Gods Geest laten leiden. Wat zijn zij volgens hem?",
-            antwoorden: ["Kinderen van God", "Dienaren van God", "Soldaten van God", "Gasten van God"],
+            vraag: "Paulus schrijft over mensen die zich door Gods Geest laten leiden. Hoe noemt hij hen?",
+            antwoorden: ["Kinderen van God", "Ambtenaren van God", "Soldaten van God", "Gasten van God"],
             correct: "Kinderen van God",
             bijbelplaats: "Romeinen 8:14"
         },
         {
-            vraag: "Aan wie schreef Paulus deze brief?",
+            vraag: "Aan wie schreef Paulus de brief aan de Romeinen?",
             antwoorden: ["De christenen in Rome", "De christenen in Korinte", "De keizer van Rome", "De leiders van de tempel in Jeruzalem"],
             correct: "De christenen in Rome",
             bijbelplaats: "Romeinen 1:7",
