@@ -2661,19 +2661,19 @@ vragenData["Handelingen"] = {
             vraag: "Wat gebeurde er met Jezus aan het begin van Handelingen?",
             antwoorden: ["Hij werd geboren in Betlehem", "Hij werd gedoopt in de Jordaan", "Hij ging omhoog naar de hemel", "Hij liep over het water"],
             correct: "Hij ging omhoog naar de hemel",
-            bijbelplaats: "Handelingen 1:9"
+            bijbelplaats: "Handelingen 1:9 · Lucas 24:50-51"
         },
         {
-            vraag: "Op de Pinksterdag kregen de leerlingen iets bijzonders, waar Jezus hen op had laten wachten. Wat kregen zij die dag?",
+            vraag: "Op de Pinksterdag kregen de leerlingen iets bijzonders. Jezus had gezegd dat ze daar in Jeruzalem op moesten wachten. Wat kregen zij die dag?",
             antwoorden: ["De Heilige Geest", "Een nieuwe boot om mee te vissen", "Een mooie mantel", "Een boekrol met alle woorden van Jezus"],
             correct: "De Heilige Geest",
-            bijbelplaats: "Handelingen 2:1-4"
+            bijbelplaats: "Handelingen 1:4-5; 2:1-4"
         },
         {
-            vraag: "Paulus was eerst fel tégen de christenen. Wat gebeurde er onderweg naar Damascus?",
-            antwoorden: ["Hij verdwaalde in de woestijn", "Hij viel in een diepe slaap", "Hij ontmoette Jezus in een fel licht en veranderde", "Hij werd door rovers overvallen en beroofd"],
-            correct: "Hij ontmoette Jezus in een fel licht en veranderde",
-            bijbelplaats: "Handelingen 9:3-6"
+            vraag: "Saulus, de latere Paulus, was eerst fel tégen de christenen. Wat gebeurde er onderweg naar Damascus?",
+            antwoorden: ["Hij verdwaalde in de woestijn", "Hij viel in een diepe slaap", "Hij ontmoette Jezus in een licht uit de hemel en ging in Hem geloven", "Hij werd door rovers overvallen en beroofd"],
+            correct: "Hij ontmoette Jezus in een licht uit de hemel en ging in Hem geloven",
+            bijbelplaats: "Handelingen 9:3-6; 22:6-10; 26:12-18"
         },
         {
             vraag: "Na Zijn opstanding liet Jezus Zich nog een hele tijd aan Zijn leerlingen zien en sprak Hij met hen over het koninkrijk van God. Hoeveel dagen duurde dat?",
@@ -2689,31 +2689,32 @@ vragenData["Handelingen"] = {
         },
         {
             vraag: "In de dagen vóór Pinksteren kwamen de leerlingen steeds bij elkaar. Wat deden ze dan vaak samen?",
-            antwoorden: ["Ze gingen terug naar hun dorp in Galilea", "Ze kwamen bij elkaar om te bidden", "Ze gingen vaak met elkaar discussiëren", "Ze namen de tijd om uit te rusten"],
-            correct: "Ze kwamen bij elkaar om te bidden",
+            antwoorden: ["Ze gingen terug naar hun dorp in Galilea", "Ze bleven eensgezind bidden", "Ze gingen vaak met elkaar discussiëren", "Ze namen de tijd om uit te rusten"],
+            correct: "Ze bleven eensgezind bidden",
             bijbelplaats: "Handelingen 1:14"
         },
         {
             vraag: "Petrus kreeg een bijzonder visioen van een groot laken vol allerlei dieren. Wat leerde God hem daarmee?",
-            antwoorden: ["Dat hij beter voor zichzelf moest zorgen en meer moest eten", "Dat hij ook bij mensen die geen Jood waren mocht binnengaan en met hen mocht eten", "Dat hij zelf voedsel moest gaan verbouwen", "Dat hij alleen nog groenten mocht eten"],
-            correct: "Dat hij ook bij mensen die geen Jood waren mocht binnengaan en met hen mocht eten",
+            antwoorden: ["Dat hij beter voor zichzelf moest zorgen en meer moest eten", "Dat hij ook bij mensen die geen Jood waren, mocht binnengaan en met hen eten", "Dat hij zelf voedsel moest gaan verbouwen", "Dat hij alleen nog groenten mocht eten"],
+            correct: "Dat hij ook bij mensen die geen Jood waren, mocht binnengaan en met hen eten",
             bijbelplaats: "Handelingen 10:9-15, 28; 11:3",
             uitleg: "Volgens de wet van Mozes mocht een Jood sommige dieren niet eten. Joden hielden zich daar trouw aan, en omdat het eten bij niet-Joden niet volgens die regels was, gingen ze niet bij hen aan tafel. In het visioen zei God dat Petrus die dieren nu wél mocht eten. Kort daarna werd Petrus uitgenodigd door Cornelius, een Romeinse officier. Hij ging bij hem binnen, vertelde hem over Jezus en bleef er nog een paar dagen. Zo begreep Petrus dat het goede nieuws ook bedoeld was voor mensen die geen Jood waren."
         },
         {
-            vraag: "In Samaria vertelde Filippus over Jezus en genas hij zieke mensen. Hoe reageerde de stad?",
+            vraag: "In een stad in Samaria vertelde Filippus over Jezus en genas hij zieke mensen. Hoe reageerde die stad?",
             antwoorden: ["De mensen werden boos", "Niemand luisterde naar hem", "Er was grote blijdschap", "Ze stuurden hem weg"],
             correct: "Er was grote blijdschap",
-            bijbelplaats: "Handelingen 8:5-8"
+            bijbelplaats: "Handelingen 8:5-8",
+            uitleg: "Deze Filippus is niet de apostel, maar een van de zeven mannen die gekozen werden om het eten eerlijk te verdelen, net als Stefanus."
         },
         {
-            vraag: "Toen Paulus was uitgesproken, reageerde koning Agrippa met een bekende zin. Wat zei hij?",
+            vraag: "Paulus verdedigde zich als gevangene tegenover koning Agrippa en vertelde hem over Jezus. Agrippa reageerde met een bekende zin. Wat zei hij?",
             antwoorden: ["Straks overtuig je me nog om christen te worden", "Ik heb nog nooit zo'n goede verdediging gehoord", "Breng hem terug naar zijn cel", "Ik geloof er geen woord van"],
             correct: "Straks overtuig je me nog om christen te worden",
             bijbelplaats: "Handelingen 26:28"
         },
         {
-            vraag: "In de stad Lydda genas Petrus een man, Eneas, die al acht jaar verlamd op bed lag. Wat zei Petrus tegen hem?",
+            vraag: "In de stad Lydda trof Petrus een man aan, Eneas, die al acht jaar verlamd op bed lag. Wat zei Petrus tegen hem?",
             antwoorden: ["Kom morgen maar terug", "Jezus Christus geneest je, sta op", "Ik kan niets voor je doen", "Roep eerst een dokter"],
             correct: "Jezus Christus geneest je, sta op",
             bijbelplaats: "Handelingen 9:33-34"
@@ -2731,9 +2732,9 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 13:2-4"
         },
         {
-            vraag: "De leerlingen waren op de Pinksterdag bij elkaar in één huis. Opeens was er iets te horen én iets te zien. Wat gebeurde er toen?",
-            antwoorden: ["Regen en onweer", "Muziek en gezang", "Een geluid als van een harde wind, en tongen als van vuur", "Een aardbeving die het hele huis flink deed schudden"],
-            correct: "Een geluid als van een harde wind, en tongen als van vuur",
+            vraag: "De leerlingen waren op de Pinksterdag bij elkaar in één huis. Opeens was er iets te horen én iets te zien. Wat was dat?",
+            antwoorden: ["Regen en onweer", "Muziek en gezang", "Een geluid als van een harde wind en tongen als van vuur", "Een aardbeving die het hele huis flink deed schudden"],
+            correct: "Een geluid als van een harde wind en tongen als van vuur",
             bijbelplaats: "Handelingen 2:2-3"
         },
         {
@@ -2743,14 +2744,14 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 28:30-31"
         },
         {
-            vraag: "De eerste christenen kozen zeven mensen uit om te helpen, zodat het eten eerlijk werd verdeeld onder arme mensen. Wie was een van hen?",
+            vraag: "De eerste christenen kozen zeven mannen uit om te helpen, zodat het eten eerlijk werd verdeeld onder de weduwen. Wie was een van hen?",
             antwoorden: ["Marcus", "Paulus", "Stefanus", "Lucas"],
             correct: "Stefanus",
-            bijbelplaats: "Handelingen 6:5"
+            bijbelplaats: "Handelingen 6:1-5"
         },
         {
-            vraag: "Op zijn reizen nam Paulus een jonge helper mee die in Jezus geloofde. Hoe heette deze jonge man?",
-            antwoorden: ["Tomas", "Timoteüs", "Judas", "Marcus"],
+            vraag: "Op zijn reizen nam Paulus een jonge helper mee die in Jezus geloofde. Hoe heette hij?",
+            antwoorden: ["Tomas", "Timoteüs", "Judas", "Zacheüs"],
             correct: "Timoteüs",
             bijbelplaats: "Handelingen 16:1-3"
         },
@@ -2758,7 +2759,7 @@ vragenData["Handelingen"] = {
             vraag: "Saulus, die later Paulus werd genoemd, moest vluchten uit Damascus. Hoe kwam hij de stad uit?",
             antwoorden: ["Door een poort die open stond", "Via een geheime tunnel onder de stadsmuur", "In een mand werd hij over de muur naar beneden gelaten", "Over een brug, waar hij ongezien kon ontsnappen"],
             correct: "In een mand werd hij over de muur naar beneden gelaten",
-            bijbelplaats: "Handelingen 9:23-25"
+            bijbelplaats: "Handelingen 9:23-25 · 2 Korintiërs 11:32-33"
         }
     ],
     advanced: [
