@@ -3365,7 +3365,7 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Paulus noemt Jezus de \"eersteling\" van wie gestorven zijn. Dat woord komt uit de landbouw. Wat is een eersteling?",
             antwoorden: ["De eerste vrucht van de oogst, het bewijs dat de rest eraan komt", "De grootste vrucht van de hele oogst", "De laatste schoof die van het veld werd gehaald", "Het zaad dat je apart houdt voor volgend jaar"],
             correct: "De eerste vrucht van de oogst, het bewijs dat de rest eraan komt",
-            bijbelplaats: "1 Korintiërs 15:20-23",
+            bijbelplaats: "1 Korintiërs 15:20-23 · Leviticus 23:10",
             uitleg: "In Israël brachten de boeren de eerste vruchten van de oogst naar God, als dank. Waren die eerste vruchten rijp, dan wist je dat de rest van de oogst eraan kwam. Zo is het ook met Jezus: Hij is als eerste opgestaan om nooit meer te sterven. Daarom weten christenen dat ook wie bij Hem hoort, eens zal opstaan."
         },
         {
