@@ -3179,13 +3179,13 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Wie schreef de brieven 1 en 2 Korintiërs?",
             antwoorden: ["Petrus", "Paulus", "Johannes", "Lucas"],
             correct: "Paulus",
-            bijbelplaats: "1 Korintiërs 1:1"
+            bijbelplaats: "1 Korintiërs 1:1 · 2 Korintiërs 1:1"
         },
         {
             vraag: "Aan welke stad schreef Paulus deze brieven?",
             antwoorden: ["Rome", "Efeze", "Korinte", "Athene"],
             correct: "Korinte",
-            bijbelplaats: "1 Korintiërs 1:2",
+            bijbelplaats: "1 Korintiërs 1:2 · 2 Korintiërs 1:1",
             kist: false
         },
         {
@@ -3195,49 +3195,49 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "1 Korintiërs 1:1 · 2 Korintiërs 1:1"
         },
         {
-            vraag: "In het dertiende hoofdstuk van 1 Korintiërs schrijft Paulus een beroemd stuk over de liefde. Wat zegt hij dat liefde is?",
+            vraag: "In het dertiende hoofdstuk van 1 Korintiërs staat een beroemd stuk over de liefde. Hoe beschrijft Paulus de liefde daar?",
             antwoorden: ["Geduldig en vriendelijk", "Sterk en dapper", "Streng maar rechtvaardig", "Vrolijk en grappig"],
             correct: "Geduldig en vriendelijk",
             bijbelplaats: "1 Korintiërs 13:4-5"
         },
         {
-            vraag: "Paulus zegt dat de gemeente samen één lichaam vormt, met veel verschillende delen. Wat wil hij daarmee zeggen?",
-            antwoorden: ["Elk deel is nodig, ook het deel dat klein of zwak lijkt", "Ieder deel moet vooral zijn eigen ding doen", "De belangrijkste delen zitten vanbinnen", "Een groot lichaam werkt beter dan een klein"],
+            vraag: "Paulus schrijft dat de gelovigen samen één lichaam vormen, met veel verschillende delen. Wat wil hij daarmee zeggen?",
+            antwoorden: ["Elk deel is nodig, ook het deel dat klein of zwak lijkt", "Alle delen moeten precies hetzelfde doen", "De belangrijkste delen zitten vanbinnen", "Een groot lichaam werkt beter dan een klein"],
             correct: "Elk deel is nodig, ook het deel dat klein of zwak lijkt",
             bijbelplaats: "1 Korintiërs 12:12, 22"
         },
         {
-            vraag: "Paulus plantte en iemand anders gaf water. Maar wie liet alles écht groeien?",
+            vraag: "Paulus vergelijkt de gemeente in Korinte met een akker. Hij plantte en iemand anders gaf water. Maar wie liet alles écht groeien?",
             antwoorden: ["Paulus zelf", "Apollos", "God", "Niemand"],
             correct: "God",
-            bijbelplaats: "1 Korintiërs 3:6"
+            bijbelplaats: "1 Korintiërs 3:6, 9"
         },
         {
-            vraag: "Hoe moeten christenen volgens Paulus alles doen?",
+            vraag: "Paulus schrijft de christenen in Korinte dat ze alles op één manier moeten doen. Op welke manier is dat?",
             antwoorden: ["Met liefde", "Zo snel mogelijk", "Helemaal in hun eentje", "Alleen als ze er zin in hebben"],
             correct: "Met liefde",
             bijbelplaats: "1 Korintiërs 16:14"
         },
         {
             vraag: "Paulus zegt dat wie bij Christus hoort, helemaal nieuw wordt. Hoe noemt hij dat?",
-            antwoorden: ["Een nieuwe schepping", "Een beter mens", "Een tweede kans", "Een groot wonder"],
+            antwoorden: ["Een nieuwe schepping", "Een beter mens", "Een nieuwe kans", "Een groot wonder"],
             correct: "Een nieuwe schepping",
             bijbelplaats: "2 Korintiërs 5:17"
         },
         {
             vraag: "Paulus schrijft over het geven van geld om anderen te helpen. Hoe kun je dat het beste doen?",
-            antwoorden: ["Met tegenzin", "Precies evenveel als een ander geeft", "Blij en van harte", "Alleen als anderen het zien"],
+            antwoorden: ["Met tegenzin", "Pas als een ander eerst iets geeft", "Blij en van harte", "Alleen als anderen het zien"],
             correct: "Blij en van harte",
             bijbelplaats: "2 Korintiërs 9:7"
         },
         {
-            vraag: "Paulus schrijft in 2 Korintiërs wat hij allemaal meemaakte om het goede nieuws over Jezus te brengen. Hoe was zijn leven in die jaren?",
+            vraag: "Paulus schrijft in 2 Korintiërs wat hij allemaal meemaakte toen hij het goede nieuws over Jezus bracht. Hoe was zijn leven in die jaren?",
             antwoorden: ["Hij leed schipbreuk en was vaak in gevaar", "Hij had altijd vakantie en geen werk", "Hij bleef veilig thuis bij zijn familie in Tarsus", "Hij mocht rustig in een mooi groot paleis wonen"],
             correct: "Hij leed schipbreuk en was vaak in gevaar",
             bijbelplaats: "2 Korintiërs 11:25-26"
         },
         {
-            vraag: "Paulus zegt dat je álles wat je doet voor iemand kunt doen — zelfs eten en drinken. Voor wie kun je het doen?",
+            vraag: "Paulus zegt dat je álles voor iemand kunt doen, zelfs eten en drinken. Voor wie kun je het doen?",
             antwoorden: ["Alleen voor jezelf", "Voor de keizer", "Voor God, om Hem eer te geven", "Voor de mensen die je aardig vinden"],
             correct: "Voor God, om Hem eer te geven",
             bijbelplaats: "1 Korintiërs 10:31"
@@ -3246,29 +3246,30 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Er zijn veel verschillende gaven in de gemeente. Wat zegt Paulus daarover?",
             antwoorden: ["Ze komen allemaal van dezelfde Geest", "Alleen Paulus heeft ze", "Ze zijn niet belangrijk", "Je krijgt ze pas als je heel oud bent geworden"],
             correct: "Ze komen allemaal van dezelfde Geest",
-            bijbelplaats: "1 Korintiërs 12:4"
+            bijbelplaats: "1 Korintiërs 12:4, 7-10",
+            uitleg: "Een gave is iets goeds dat je van God krijgt om er anderen mee te helpen. Paulus noemt er een heel aantal, zoals wijsheid, geloof en de gave om zieken te genezen."
         },
         {
             vraag: "De gemeenten in Macedonië waren zelf arm, maar deden toch iets bijzonders. Wat deden zij?",
-            antwoorden: ["Ze hielden alles voor zichzelf", "Ze gaven royaal om anderen te helpen", "Ze vroegen zelf om hulp", "Ze deden niets"],
+            antwoorden: ["Ze hielden alles voor zichzelf", "Ze gaven royaal om anderen te helpen", "Ze vroegen zelf om hulp", "Ze lieten een groot standbeeld van Paulus maken"],
             correct: "Ze gaven royaal om anderen te helpen",
             bijbelplaats: "2 Korintiërs 8:1-3"
         },
         {
-            vraag: "Paulus noemt de gelovigen \"gezanten\" (boodschappers) van Christus. Wat is hun taak?",
-            antwoorden: ["De mensen dwingen om voortaan in Jezus te geloven", "Op de markt luid roepen dat de wereld vergaat", "Namens Christus mensen oproepen om vrede met God te sluiten", "Vooral veel reizen, en belangrijke mensen bezoeken"],
+            vraag: "Paulus noemt zichzelf en zijn medewerkers \"gezanten\" (boodschappers) van Christus. Wat is hun taak?",
+            antwoorden: ["De mensen dwingen om voortaan in Jezus te geloven", "Op de markt luid roepen dat de wereld vergaat", "Namens Christus mensen oproepen om vrede met God te sluiten", "Vooral veel reizen en belangrijke mensen bezoeken"],
             correct: "Namens Christus mensen oproepen om vrede met God te sluiten",
             bijbelplaats: "2 Korintiërs 5:20"
         },
         {
             vraag: "Paulus geeft de gelovigen een opdracht over hun eigen geloof. Wat moeten ze doen?",
-            antwoorden: ["Zoveel mogelijk goede daden aan iedereen laten zien", "Zichzelf eerlijk onderzoeken in het geloof", "Nergens over nadenken en gewoon doorgaan", "Alleen aan zichzelf denken"],
-            correct: "Zichzelf eerlijk onderzoeken in het geloof",
+            antwoorden: ["Zoveel mogelijk goede daden aan iedereen laten zien", "Eerlijk bij zichzelf nagaan of ze echt geloven", "Nergens over nadenken en gewoon doorgaan", "Elke week een ander geloof uitproberen"],
+            correct: "Eerlijk bij zichzelf nagaan of ze echt geloven",
             bijbelplaats: "2 Korintiërs 13:5"
         },
         {
             vraag: "Paulus noemt zichzelf en Apollos \"medewerkers\". Met wie werken ze samen?",
-            antwoorden: ["Met de apostelen in Jeruzalem", "Met God", "Met de koning", "Met niemand"],
+            antwoorden: ["Met de filosofen van Athene", "Met God", "Met de koning", "Met niemand"],
             correct: "Met God",
             bijbelplaats: "1 Korintiërs 3:9"
         }
