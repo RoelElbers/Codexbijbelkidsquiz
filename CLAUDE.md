@@ -428,3 +428,17 @@ exitcode 1 zodra er een probleem is.
 Na inhoudelijke wijzigingen aan vragen ook `python maak-vragen-export.py`
 draaien. `vragen-export.md` is automatisch gegenereerd, staat in `.gitignore` en
 wordt nooit met de hand bewerkt — corrigeer altijd in `script.js`.
+
+### Rapport naar klembord en Kladblok
+
+Zet aan het eind van elke opdracht het volledige rapport (uitgevoerd,
+afwijkingen, gevraagde meldingen, opgevallen, commit-hash) in
+`tmp/rapport.md` en overschrijf het vorige. Zet het daarna op het klembord
+met:
+
+```
+powershell -NoProfile -Command "Get-Content -Raw -Encoding UTF8 tmp/rapport.md | Set-Clipboard"
+```
+
+en open het in Kladblok (`start notepad tmp/rapport.md`). Meld in één zin
+dat het rapport op het klembord staat. `tmp/` wordt niet gecommit.
