@@ -3288,26 +3288,26 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "1 Korintiërs 16:13"
         },
         {
-            vraag: "Paulus en de gelovigen spaarden geld op om iets goeds te doen. Waarvoor was dat geld bedoeld?",
-            antwoorden: ["Om een paleis te bouwen", "Voor zichzelf, om er zelf beter van te worden", "Om arme gelovigen in Jeruzalem te helpen", "Om een groot nieuw schip te kopen voor hun reizen"],
+            vraag: "Paulus vroeg de gelovigen in Korinte om elke week wat geld opzij te leggen. Waarvoor was dat geld bedoeld?",
+            antwoorden: ["Om een groot feest te geven voor de hele stad", "Voor zichzelf, om er zelf beter van te worden", "Om arme gelovigen in Jeruzalem te helpen", "Om een groot nieuw schip te kopen voor hun reizen"],
             correct: "Om arme gelovigen in Jeruzalem te helpen",
             bijbelplaats: "1 Korintiërs 16:1-3"
         },
         {
             vraag: "De mensen in Korinte kozen partij: \"ik ben van Paulus\", \"ik ben van Apollos\". Wat vond Paulus daarvan?",
-            antwoorden: ["Dat ze allemaal partij voor hem moesten kiezen", "Dat ze juist één moesten zijn, niet verdeeld", "Dat ze een preekwedstrijd moesten organiseren, om te kijken wie de beste was", "Dat het niet uitmaakte bij wie ze hoorden"],
+            antwoorden: ["Dat ze allemaal partij voor hem moesten kiezen", "Dat ze juist één moesten zijn, niet verdeeld", "Dat ze een preekwedstrijd moesten organiseren, om te kijken wie de beste was", "Dat de groep met de meeste mensen gelijk had"],
             correct: "Dat ze juist één moesten zijn, niet verdeeld",
             bijbelplaats: "1 Korintiërs 1:12-13"
         },
         {
-            vraag: "Paulus zegt dat je lichaam een heilige plek is, waarin Gods Geest woont. Wat betekent dat volgens hem?",
+            vraag: "Paulus zegt dat je lichaam een heilige plek is, waarin Gods Geest woont. Wat bedoelt hij daarmee?",
             antwoorden: ["Dat je met respect en zorg met je lichaam en je leven omgaat", "Dat je nooit meer iets mag aanraken wat vies is", "Dat je voortaan alleen nog zachtjes en heel rustig mag praten", "Dat je je lichaam nooit meer moe mag maken"],
             correct: "Dat je met respect en zorg met je lichaam en je leven omgaat",
             bijbelplaats: "1 Korintiërs 6:19",
             uitleg: "In Korinte zeiden sommigen: \"Alles is mij toegestaan\" (1 Korintiërs 6:12). Zij dachten dat het er niet toe deed wat je met je lichaam deed. Paulus keert dat om. Het lichaam is geen omhulsel dat je later afgooit, maar de plek waar Gods Geest woont, en daarom ga je er met eerbied mee om. Het hoort dus bij elkaar: hoe je vanbinnen leeft en hoe je met je lichaam omgaat. Datzelfde staat in de geloofsbelijdenis, waar christenen de opstanding van het lichaam belijden — niet alleen de ziel gaat verder."
         },
         {
-            vraag: "Stel dat iemand alles kan: profeteren, alles begrijpen, zelfs bergen verzetten. Wat is die persoon volgens Paulus als hij geen liefde heeft?",
+            vraag: "Stel dat iemand alles kan: profeteren, alles begrijpen, zelfs bergen verzetten, maar geen liefde heeft. Wat is die persoon dan, schrijft Paulus?",
             antwoorden: ["Niets", "Bijna volmaakt", "Toch knap bezig", "Al een heel eind"],
             correct: "Niets",
             bijbelplaats: "1 Korintiërs 13:2"
@@ -3319,8 +3319,8 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "1 Korintiërs 11:23-26"
         },
         {
-            vraag: "Paulus waarschuwt dat kennis je trots kan maken. Wat bouwt mensen volgens hem wél op?",
-            antwoorden: ["Liefde", "Kennis", "Macht", "Hard werken"],
+            vraag: "Paulus waarschuwt dat kennis je trots kan maken. Wat bouwt mensen dan wél op?",
+            antwoorden: ["Liefde", "Een diploma halen", "Macht", "Hard werken"],
             correct: "Liefde",
             bijbelplaats: "1 Korintiërs 8:1"
         },
@@ -3331,8 +3331,8 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "2 Korintiërs 5:7"
         },
         {
-            vraag: "God zei tegen Paulus toen hij het moeilijk had: \"Mijn genade is genoeg.\" Wanneer is Gods kracht juist sterk?",
-            antwoorden: ["Juist als wij zwak zijn", "Alleen als wij sterk zijn", "Alleen bij belangrijke mensen", "Alleen als wij eerst goed ons best doen"],
+            vraag: "God zei tegen Paulus toen hij het moeilijk had: \"Mijn genade is genoeg.\" Wanneer is Gods kracht op zijn sterkst?",
+            antwoorden: ["Juist als wij zwak zijn", "Als wij zelf ook sterk zijn", "Alleen bij belangrijke mensen", "Pas als wij eerst goed ons best doen"],
             correct: "Juist als wij zwak zijn",
             bijbelplaats: "2 Korintiërs 12:9"
         },
@@ -3343,13 +3343,13 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "2 Korintiërs 10:17"
         },
         {
-            vraag: "Paulus zegt dat ieder de gaven van de Geest op zijn eigen manier merkt. Waar zijn die gaven voor bedoeld?",
+            vraag: "Paulus schrijft dat iedere gelovige een eigen gave van de Geest krijgt. Waarvoor zijn die gaven bedoeld?",
             antwoorden: ["Voor het goede van iedereen samen", "Alleen voor jezelf", "Om mee op te scheppen", "Om anderen jaloers te maken"],
             correct: "Voor het goede van iedereen samen",
-            bijbelplaats: "1 Korintiërs 12:7"
+            bijbelplaats: "1 Korintiërs 12:7, 11"
         },
         {
-            vraag: "Wat zegt Paulus over de delen van het lichaam die het zwakst lijken?",
+            vraag: "Paulus vergelijkt de gemeente met een lichaam. Wat zegt hij over de delen van het lichaam die het zwakst lijken?",
             antwoorden: ["Ze krijgen minder eer dan de andere delen", "Ze mogen gerust worden weggelaten uit het lichaam", "Ze zijn juist heel belangrijk en nodig", "Ze moeten zo sterk mogelijk worden gemaakt"],
             correct: "Ze zijn juist heel belangrijk en nodig",
             bijbelplaats: "1 Korintiërs 12:22"
@@ -3365,7 +3365,8 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Paulus noemt Jezus de \"eersteling\" van wie gestorven zijn. Dat woord komt uit de landbouw. Wat is een eersteling?",
             antwoorden: ["De eerste vrucht van de oogst, het bewijs dat de rest eraan komt", "De grootste vrucht van de hele oogst", "De laatste schoof die van het veld werd gehaald", "Het zaad dat je apart houdt voor volgend jaar"],
             correct: "De eerste vrucht van de oogst, het bewijs dat de rest eraan komt",
-            bijbelplaats: "1 Korintiërs 15:20"
+            bijbelplaats: "1 Korintiërs 15:20-23",
+            uitleg: "In Israël brachten de boeren de eerste vruchten van de oogst naar God, als dank. Waren die eerste vruchten rijp, dan wist je dat de rest van de oogst eraan kwam. Zo is het ook met Jezus: Hij is als eerste opgestaan om nooit meer te sterven. Daarom weten christenen dat ook wie bij Hem hoort, eens zal opstaan."
         },
         {
             vraag: "Hoeveel keer leed Paulus schipbreuk, schrijft hij in 2 Korintiërs?",
