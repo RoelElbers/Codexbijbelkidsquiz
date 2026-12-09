@@ -3387,7 +3387,8 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Paulus zegt dat we nu nog niet alles begrijpen, maar later wel. Waarmee vergelijkt hij dat?",
             antwoorden: ["Met een boek in een taal die je nog niet kent", "Met kijken in een wazige spiegel", "Met een diepe slaap", "Met een lange reis"],
             correct: "Met kijken in een wazige spiegel",
-            bijbelplaats: "1 Korintiërs 13:12"
+            bijbelplaats: "1 Korintiërs 13:12",
+            uitleg: "In de tijd van Paulus waren spiegels meestal van gepoetst metaal. Je zag jezelf daarin maar vaag. Zo kennen we God nu ook nog maar voor een deel. Later zien we Hem helemaal duidelijk, als iemand die recht voor je staat."
         },
         {
             vraag: "Geloof, hoop en liefde blijven, zegt Paulus. Wat zegt hij daarbij?",
@@ -3396,16 +3397,18 @@ vragenData["1 & 2 Korintiërs"] = {
             bijbelplaats: "1 Korintiërs 13:13"
         },
         {
-            vraag: "Paulus vergelijkt de schat van het goede nieuws met iets kostbaars in iets gewoons. Waarin zit die schat?",
+            vraag: "Paulus noemt het goede nieuws een kostbare schat. Hij schrijft dat hij die schat met zich meedraagt in iets heel gewoons. Waarin draagt hij die schat?",
             antwoorden: ["In een gouden kist", "In een groot kasteel", "In kruiken van klei", "In een diepe put"],
             correct: "In kruiken van klei",
-            bijbelplaats: "2 Korintiërs 4:7"
+            bijbelplaats: "2 Korintiërs 4:7",
+            uitleg: "Kruiken van klei waren heel gewoon en braken snel. Daarmee bedoelt Paulus zichzelf: een gewoon en kwetsbaar mens. Zo wordt duidelijk dat de grote kracht van het goede nieuws niet van hem komt, maar van God."
         },
         {
             vraag: "Paulus eindigt 2 Korintiërs met een zegen. Wat wenst hij de gelovigen toe?",
             antwoorden: ["De genade van Jezus, de liefde van God en de verbondenheid van de Geest", "Een goede oogst en mooi weer", "Een lang leven vol roem", "Zoveel wijsheid dat ze slimmer worden dan alle andere gelovigen"],
             correct: "De genade van Jezus, de liefde van God en de verbondenheid van de Geest",
-            bijbelplaats: "2 Korintiërs 13:13"
+            bijbelplaats: "2 Korintiërs 13:13",
+            uitleg: "In deze zegen noemt Paulus Jezus, God de Vader en de Heilige Geest vlak na elkaar. Daarom is het een van de bekendste teksten over de Drie-eenheid. In veel kerken klinkt deze zegen nog steeds tijdens de viering."
         },
         {
             vraag: "Voor sommige mensen is de boodschap van het kruis onzin, schrijft Paulus. Maar wat is die boodschap voor wie erin gelooft?",
@@ -3415,21 +3418,22 @@ vragenData["1 & 2 Korintiërs"] = {
         },
         {
             vraag: "Omdat Jezus is opgestaan, hoeft wie bij Hem hoort niet bang te zijn voor de dood. Wat roept Paulus de dood toe?",
-            antwoorden: ["Dood, waar is je overwinning? Je hebt verloren!", "Dood, jij bent de sterkste van allemaal", "Dood, jij wint het altijd", "Dood, niemand kan jou verslaan"],
-            correct: "Dood, waar is je overwinning? Je hebt verloren!",
+            antwoorden: ["Dood, waar is je overwinning?", "Dood, jij bent de sterkste van allemaal", "Dood, jij wint het altijd", "Dood, niemand kan jou verslaan"],
+            correct: "Dood, waar is je overwinning?",
             bijbelplaats: "1 Korintiërs 15:55-57"
         },
         {
-            vraag: "Paulus schrijft dat ons lichaam met de jaren zwakker wordt, maar dat er van binnen iets anders gebeurt. Wat gebeurt er volgens hem van binnen?",
-            antwoorden: ["Van binnen worden we elke dag vernieuwd", "Van binnen worden we ook zwakker", "Er verandert niets", "Van binnen gaan we ons steeds meer zorgen maken"],
-            correct: "Van binnen worden we elke dag vernieuwd",
+            vraag: "Paulus schrijft dat ons lichaam met de jaren zwakker wordt, maar dat er vanbinnen iets anders gebeurt. Wat gebeurt er dan vanbinnen?",
+            antwoorden: ["Vanbinnen worden we elke dag vernieuwd", "Vanbinnen worden we ook zwakker", "Er verandert niets", "Vanbinnen gaan we ons steeds meer zorgen maken"],
+            correct: "Vanbinnen worden we elke dag vernieuwd",
             bijbelplaats: "2 Korintiërs 4:16"
         },
         {
             vraag: "Paulus had een \"doorn in zijn vlees\", iets moeilijks dat bleef. Wat vroeg hij God?",
             antwoorden: ["Of het nog moeilijker mocht worden", "Of God het wilde weghalen", "Of iemand anders het mocht krijgen", "Of hij het voor altijd mocht houden"],
             correct: "Of God het wilde weghalen",
-            bijbelplaats: "2 Korintiërs 12:8"
+            bijbelplaats: "2 Korintiërs 12:7-9",
+            uitleg: "Wat die doorn precies was, vertelt Paulus niet. Sommigen denken aan een ziekte, anderen aan mensen die hem steeds tegenwerkten. Paulus vroeg God drie keer om het weg te halen. Maar God antwoordde: \"Mijn genade is genoeg voor je.\""
         },
         {
             vraag: "Paulus schrijft dat de gelovigen zelf een soort \"brief\" zijn. Waarmee is die geschreven?",
@@ -3448,14 +3452,14 @@ vragenData["1 & 2 Korintiërs"] = {
             antwoorden: ["Apart gezet voor God; Paulus noemt zo alle gelovigen", "Mensen die nog nooit iets verkeerds hadden gedaan", "De leiders die het bestuur van de gemeente vormden", "Gelovigen die al gestorven en begraven waren"],
             correct: "Apart gezet voor God; Paulus noemt zo alle gelovigen",
             bijbelplaats: "1 Korintiërs 1:2",
-            uitleg: "Het woord heilig zegt in de eerste plaats niet hoe braaf iemand is, maar bij wie hij hoort: apart gezet voor God. Daarom kan Paulus de gemeente in Korinte zo aanspreken en meteen daarna schrijven wat er allemaal misgaat. Het is dus een begin en geen eindstand — hij roept hen in dezelfde brief op om ook echt zo te gaan leven."
+            uitleg: "Het woord heilig zegt in de eerste plaats niet hoe braaf iemand is, maar bij wie hij hoort: apart gezet voor God. Daarom kan Paulus de gemeente in Korinte zo aanspreken en meteen daarna schrijven wat er allemaal misgaat. Het is dus een begin en geen eindstand — hij roept hen in dezelfde brief op om ook echt zo te gaan leven. Later ging de kerk het woord ook gebruiken voor bijzondere gelovigen uit het verleden, zoals de heilige Franciscus. Maar in deze brief bedoelt Paulus alle gelovigen in Korinte."
         },
         {
             vraag: "In Korinte vroegen gelovigen zich af of ze vlees mochten eten \"dat aan afgoden geofferd was\". Hoe kwam dat vlees bij hen op tafel?",
             antwoorden: ["Wat van de tempeloffers overbleef, ging naar de markt", "De priesters deelden het gratis uit aan de armen van de stad", "Elke slager moest zijn vee laten wijden", "Dat gebeurde niet, het werd alleen in de tempel zelf gegeten"],
             correct: "Wat van de tempeloffers overbleef, ging naar de markt",
             bijbelplaats: "1 Korintiërs 8:1; 10:25-28",
-            uitleg: "In een Griekse stad als Korinte werden veel dieren geslacht als offer voor een god. Een deel werd op het altaar verbrand, een deel was voor de priesters, en wat overbleef werd opgediend in de eetzalen bij de tempel of ging naar de vleesmarkt. Daar lag het naast vlees dat nooit geofferd was, dus wie vlees kocht, wist vaak niet waar het vandaan kwam. Voor de eerste christenen was dit geen theorie maar een dagelijkse vraag: kun je op de markt kopen, en kun je bij iemand gaan eten die je uitnodigt?"
+            uitleg: "In een stad als Korinte werden veel dieren geslacht als offer voor een god. Een deel werd op het altaar verbrand, een deel was voor de priesters, en wat overbleef werd opgediend in de eetzalen bij de tempel of ging naar de vleesmarkt. Daar lag het naast vlees dat nooit geofferd was, dus wie vlees kocht, wist vaak niet waar het vandaan kwam. Voor de eerste christenen was dit geen theorie maar een dagelijkse vraag: kun je op de markt kopen, en kun je bij iemand gaan eten die je uitnodigt?"
         },
         {
             vraag: "Aan het slot van zijn brief schrijft Paulus één woord in het Aramees: \"Maranata\". Wat betekent het?",
@@ -3465,10 +3469,11 @@ vragenData["1 & 2 Korintiërs"] = {
             uitleg: "Je kunt dit Aramese woord op twee manieren opdelen: marana tha, \"Kom, Heer!\", of maran atha, \"Onze Heer komt\". De meeste vertalingen kiezen \"Kom, Heer!\", omdat aan het eind van Openbaring hetzelfde gebed in het Grieks staat: \"Kom, Heer Jezus!\" (Openbaring 22:20). De eerste christenen baden het al bij hun samenkomsten."
         },
         {
-            vraag: "Paulus schrijft dat God de Geest als onderpand heeft gegeven. Wat is een onderpand?",
+            vraag: "Paulus schrijft dat God de Geest als onderpand heeft gegeven. Wat bedoelt Paulus met dat woord?",
             antwoorden: ["Een eerste deel dat je alvast krijgt, als zekerheid dat de rest volgt", "Een geschenk dat je terug moet geven als je het niet goed gebruikt", "Een boek waarin alle beloften zijn opgeschreven", "Een bewijs dat een schuld helemaal is afbetaald"],
             correct: "Een eerste deel dat je alvast krijgt, als zekerheid dat de rest volgt",
-            bijbelplaats: "2 Korintiërs 1:22"
+            bijbelplaats: "2 Korintiërs 1:22; 5:5",
+            uitleg: "In gewoon Nederlands is een onderpand iets wat je afgeeft als zekerheid en later weer terugkrijgt. Het Griekse woord dat Paulus gebruikt, betekent iets anders: een eerste betaling, als belofte dat de rest nog komt. Zo is de Geest die christenen nu al krijgen een voorproefje van alles wat God nog gaat geven."
         },
         {
             vraag: "In de eerste brief aan de Korintiërs geeft Paulus vooral antwoord op vragen en problemen van de gemeente. Welk onderwerp neemt in de tweede brief aan de Korintiërs veel meer ruimte in?",
@@ -3480,7 +3485,8 @@ vragenData["1 & 2 Korintiërs"] = {
             vraag: "Paulus schreef de gemeente in Korinte meer brieven dan de twee die in de Bijbel staan. Hoe weten we dat?",
             antwoorden: ["Paulus noemt in zijn brieven zelf een eerdere brief die hij hun al had geschreven", "Lucas vertelt het in de Handelingen van de apostelen", "De derde brief aan de Korintiërs staat, als bijlage, achter in het boek Openbaring", "De gemeente in Korinte hing al zijn brieven op in de synagoge"],
             correct: "Paulus noemt in zijn brieven zelf een eerdere brief die hij hun al had geschreven",
-            bijbelplaats: "1 Korintiërs 5:9"
+            bijbelplaats: "1 Korintiërs 5:9",
+            uitleg: "In 1 Korintiërs 5:9 schrijft Paulus dat hij hun al eerder een brief had gestuurd. Die brief is niet bewaard gebleven."
         },
         {
             vraag: "Paulus schrijft in zijn tweede brief aan de Korintiërs dat hij vijf keer \"veertig slagen min één\" heeft gekregen. Waarom was het er één minder dan veertig?",
