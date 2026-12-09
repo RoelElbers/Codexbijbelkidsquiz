@@ -3452,7 +3452,7 @@ vragenData["1 & 2 Korintiërs"] = {
             antwoorden: ["Apart gezet voor God; Paulus noemt zo alle gelovigen", "Mensen die nog nooit iets verkeerds hadden gedaan", "De leiders die het bestuur van de gemeente vormden", "Gelovigen die al gestorven en begraven waren"],
             correct: "Apart gezet voor God; Paulus noemt zo alle gelovigen",
             bijbelplaats: "1 Korintiërs 1:2",
-            uitleg: "Het woord heilig zegt in de eerste plaats niet hoe braaf iemand is, maar bij wie hij hoort: apart gezet voor God. Daarom kan Paulus de gemeente in Korinte zo aanspreken en meteen daarna schrijven wat er allemaal misgaat. Het is dus een begin en geen eindstand — hij roept hen in dezelfde brief op om ook echt zo te gaan leven. Later ging de kerk het woord ook gebruiken voor bijzondere gelovigen uit het verleden, zoals de heilige Franciscus. Maar in deze brief bedoelt Paulus alle gelovigen in Korinte."
+            uitleg: "Het woord heilig zegt in de eerste plaats niet hoe braaf iemand is, maar bij wie hij hoort: apart gezet voor God. Daarom kan Paulus de gemeente in Korinte zo aanspreken en meteen daarna schrijven wat er allemaal misgaat. Het is dus een begin en geen eindstand — hij roept hen in dezelfde brief op om ook echt zo te gaan leven. Later gingen vooral de katholieke en de orthodoxe kerk het woord ook gebruiken voor bijzondere gelovigen uit het verleden, zoals de heilige Franciscus. Maar in deze brief bedoelt Paulus alle gelovigen in Korinte."
         },
         {
             vraag: "In Korinte vroegen gelovigen zich af of ze vlees mochten eten \"dat aan afgoden geofferd was\". Hoe kwam dat vlees bij hen op tafel?",
