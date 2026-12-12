@@ -3561,7 +3561,7 @@ vragenData["Galaten"] = {
         },
         {
             vraag: "Paulus schrijft dat we goed moeten doen zolang we daar de kans voor hebben. Voor wie moeten we dat doen?",
-            antwoorden: ["Alleen voor de sterkste mensen", "Alleen voor mensen die we niet kennen", "Voor iedereen, en zeker voor andere gelovigen", "Alleen voor onszelf en onze eigen familie"],
+            antwoorden: ["Voor wie ons eerst iets goeds heeft gedaan", "Alleen voor mensen die we niet kennen", "Voor iedereen, en zeker voor andere gelovigen", "Alleen voor onszelf en onze eigen familie"],
             correct: "Voor iedereen, en zeker voor andere gelovigen",
             bijbelplaats: "Galaten 6:10"
         },
