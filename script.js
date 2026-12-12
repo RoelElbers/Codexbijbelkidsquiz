@@ -3511,25 +3511,25 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 1:1"
         },
         {
-            vraag: "Paulus gebruikt het beeld van een zware last die iemand moet dragen. Wat moeten gelovigen volgens hem doen als een ander het moeilijk heeft?",
+            vraag: "Paulus gebruikt het beeld van een zware last die iemand moet dragen. Wat moeten gelovigen doen als een ander het moeilijk heeft?",
             antwoorden: ["Elkaars lasten dragen, en zo elkaar helpen", "Wachten tot hij het zelf oplost", "Hem eraan herinneren dat het zijn eigen schuld is", "Er maar niet over praten"],
             correct: "Elkaars lasten dragen, en zo elkaar helpen",
             bijbelplaats: "Galaten 6:2"
         },
         {
-            vraag: "Wat deed Paulus met de christenen voordat hij zelf in Jezus ging geloven?",
-            antwoorden: ["Hij vervolgde hen en deed hun veel kwaad", "Hij leerde juist alles van hen over Jezus", "Hij kende hen nog niet en wilde dat ook niet", "Hij nodigde hen uit"],
+            vraag: "Wat deed Paulus met de volgelingen van Jezus voordat hij zelf in Jezus ging geloven?",
+            antwoorden: ["Hij vervolgde hen en deed hun veel kwaad", "Hij leerde juist alles van hen over Jezus", "Hij kende hen nog niet en wilde dat ook niet", "Hij hielp hen om hun gemeente op te bouwen"],
             correct: "Hij vervolgde hen en deed hun veel kwaad",
             bijbelplaats: "Galaten 1:13"
         },
         {
-            vraag: "Wat is volgens Paulus het goede nieuws dat hij brengt?",
-            antwoorden: ["Dat je je precies aan alle oude regels van de wet moet houden", "Dat je bij God mág horen door op Jezus te vertrouwen", "Dat je ver moet reizen, want iedereen moet een keer naar Jeruzalem", "Dat je alles alleen moet doen, zonder hulp van anderen"],
+            vraag: "Wat is het goede nieuws dat Paulus brengt?",
+            antwoorden: ["Dat je je precies aan alle regels van de wet moet houden", "Dat je bij God mág horen door op Jezus te vertrouwen", "Dat je ver moet reizen, want iedereen moet een keer naar Jeruzalem", "Dat je alles alleen moet doen, zonder hulp van anderen"],
             correct: "Dat je bij God mág horen door op Jezus te vertrouwen",
             bijbelplaats: "Galaten 2:16"
         },
         {
-            vraag: "Paulus zegt dat alle gelovigen samen iets van God zijn. Wat zijn zij volgens hem?",
+            vraag: "Wat zijn alle gelovigen door hun geloof in Christus Jezus?",
             antwoorden: ["Vreemden", "Dienaren van de keizer", "Kinderen van God", "Gasten op bezoek"],
             correct: "Kinderen van God",
             bijbelplaats: "Galaten 3:26"
@@ -3541,9 +3541,9 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 3:28"
         },
         {
-            vraag: "Tot welke vrijheid heeft Christus ons volgens Paulus geroepen?",
-            antwoorden: ["Om vrij te leven en elkaar met liefde te dienen", "Om te doen waar je zelf zin in hebt, wat het ook is", "Om alleen voor jezelf te zorgen", "Om je niets van anderen aan te trekken"],
-            correct: "Om vrij te leven en elkaar met liefde te dienen",
+            vraag: "Paulus schrijft dat de gelovigen tot vrijheid geroepen zijn. Waarvoor moeten ze die vrijheid gebruiken?",
+            antwoorden: ["Om elkaar met liefde te dienen", "Om te doen waar je zelf zin in hebt, wat het ook is", "Om alleen voor jezelf te zorgen", "Om je niets van anderen aan te trekken"],
+            correct: "Om elkaar met liefde te dienen",
             bijbelplaats: "Galaten 5:13"
         },
         {
@@ -3551,7 +3551,7 @@ vragenData["Galaten"] = {
             antwoorden: ["De vrucht van de Geest", "De gaven van de apostelen", "De wet van Mozes", "De gaven van de Geest"],
             correct: "De vrucht van de Geest",
             bijbelplaats: "Galaten 5:22",
-            uitleg: "Paulus schrijft \"de vrucht\", niet \"de vruchten\". Vlak ervoor noemt hij de verkeerde dingen wél in het meervoud: de werken van het vlees. De negen eigenschappen horen bij elkaar als één vrucht die de Geest laat groeien, en ze versterken elkaar."
+            uitleg: "Paulus schrijft \"de vrucht\", niet \"de vruchten\". Vlak ervoor noemt hij de verkeerde dingen wél in het meervoud: de werken van het vlees, dus wat een mens doet als hij alleen zijn eigen verkeerde verlangens volgt. De negen eigenschappen horen bij elkaar als één vrucht die de Geest laat groeien, en ze versterken elkaar."
         },
         {
             vraag: "Hoe wist Paulus zo zeker dat zijn boodschap klopte?",
@@ -3560,20 +3560,20 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 1:11-12"
         },
         {
-            vraag: "Paulus schrijft dat we vooral goed moeten doen aan andere mensen. Voor wie in het bijzonder?",
+            vraag: "Paulus schrijft dat we goed moeten doen zolang we daar de kans voor hebben. Voor wie moeten we dat doen?",
             antwoorden: ["Alleen voor de sterkste mensen", "Alleen voor mensen die we niet kennen", "Voor iedereen, en zeker voor andere gelovigen", "Alleen voor onszelf en onze eigen familie"],
             correct: "Voor iedereen, en zeker voor andere gelovigen",
             bijbelplaats: "Galaten 6:10"
         },
         {
             vraag: "Aan het begin van zijn brief wenst Paulus de Galaten iets toe. Wat wenst hij hun toe?",
-            antwoorden: ["Genade en vrede van God", "Een lang en makkelijk leven", "Roem en aanzien", "Altijd je zin krijgen"],
+            antwoorden: ["Genade en vrede van God", "Een lang en makkelijk leven", "Een goede gezondheid", "Altijd je zin krijgen"],
             correct: "Genade en vrede van God",
             bijbelplaats: "Galaten 1:3"
         },
         {
-            vraag: "Paulus schrijft meteen aan het begin van zijn brief aan de Galaten dat Jezus Zichzelf heeft gegeven. Waarvoor deed Hij dat, volgens Paulus?",
-            antwoorden: ["Om ons te bevrijden uit de macht van het kwaad", "Om de Romeinen uit het land te verjagen", "Om de mensen zich weer strikt aan de wet van Mozes te laten houden", "Om een eind te maken aan de honger in het land"],
+            vraag: "Paulus schrijft meteen aan het begin van zijn brief aan de Galaten dat Jezus Zichzelf heeft gegeven. Waarvoor deed Hij dat?",
+            antwoorden: ["Om ons te bevrijden uit de macht van het kwaad", "Om de Romeinen uit het land te verjagen", "Om ervoor te zorgen dat iedereen zich weer streng aan de wet van Mozes hield", "Om een eind te maken aan de honger in het land"],
             correct: "Om ons te bevrijden uit de macht van het kwaad",
             bijbelplaats: "Galaten 1:4"
         }
