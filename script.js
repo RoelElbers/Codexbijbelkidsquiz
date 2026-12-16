@@ -4466,7 +4466,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 4:14-16"
         },
         {
-            vraag: "Paulus schrijft dat hij de Tessalonicenzen over één ding niets hoeft te leren, omdat God het hun zelf al heeft geleerd. Wat is dat?",
+            vraag: "Paulus schrijft dat hij de Tessalonicenzen over één ding niet hoeft te schrijven, omdat God het hun zelf al heeft geleerd. Wat is dat?",
             antwoorden: ["Elkaar liefhebben", "Bidden", "Zingen voor God", "Lezen en schrijven"],
             correct: "Elkaar liefhebben",
             bijbelplaats: "1 Tessalonicenzen 4:9"
@@ -4492,13 +4492,14 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 1:2"
         },
         {
-            vraag: "Wat belooft Paulus dat er ooit gaat gebeuren, tot troost van de gelovigen?",
-            antwoorden: ["Jezus komt terug", "De tempel wordt herbouwd", "Paulus komt op bezoek", "De keizer wordt gelovig"],
-            correct: "Jezus komt terug",
-            bijbelplaats: "1 Tessalonicenzen 4:16"
+            vraag: "In zijn tweede brief schrijft Paulus dat de gelovigen zich niet in de war moeten laten brengen. Wat dachten sommigen van hen?",
+            antwoorden: ["Dat de dag van de Heer al gekomen was", "Dat Paulus gestorven was", "Dat Jezus nooit zou terugkomen", "Dat ze allemaal naar Jeruzalem moesten verhuizen"],
+            correct: "Dat de dag van de Heer al gekomen was",
+            bijbelplaats: "2 Tessalonicenzen 2:1-2; 3:17",
+            uitleg: "Paulus schrijft dat ze zich niet van streek moeten laten maken, ook niet door een brief die van hem lijkt te komen. Aan het eind van deze brief schrijft hij de groet met zijn eigen hand. Zo kunnen ze zien welke brief echt van hem is."
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus doen, wat er ook gebeurt?",
+            vraag: "Paulus schrijft wat de gelovigen moeten blijven doen, wat er ook gebeurt. Wat is dat?",
             antwoorden: ["God blijven danken", "Flink en dapper blijven", "Zelf een oplossing bedenken", "Anderen om raad vragen"],
             correct: "God blijven danken",
             bijbelplaats: "1 Tessalonicenzen 5:18"
@@ -4529,7 +4530,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 5:15"
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus met alles doen voordat ze het aannemen?",
+            vraag: "Paulus schrijft wat de gelovigen moeten doen voordat ze iets aannemen. Wat is dat?",
             antwoorden: ["Alles onderzoeken en het goede vasthouden", "Alles meteen geloven wat iemand vertelt", "Alles wat nieuw of vreemd is meteen verwerpen", "Alles vergeten wat ze gehoord hebben"],
             correct: "Alles onderzoeken en het goede vasthouden",
             bijbelplaats: "1 Tessalonicenzen 5:21"
@@ -4550,23 +4551,24 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             vraag: "In welk land ligt de stad Tessalonica tegenwoordig?",
             antwoorden: ["Griekenland", "Italië", "Turkije", "Israël"],
             correct: "Griekenland",
-            bijbelplaats: "Handelingen 17:1"
+            bijbelplaats: "Handelingen 17:1",
+            uitleg: "Tessalonica heet nu Thessaloniki. Anders dan Filippi is het nog steeds een levende stad: na Athene de grootste stad van Griekenland."
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus blijven doen, ook als ze het moeilijk hebben?",
+            vraag: "Paulus schrijft wat de gelovigen moeten blijven doen, ook als ze het moeilijk hebben. Wat is dat?",
             antwoorden: ["Niet moe worden om goed te doen", "Even pauze nemen tot het makkelijker wordt", "Alleen goed doen voor wie het verdient", "Wachten tot iemand anders begint"],
             correct: "Niet moe worden om goed te doen",
             bijbelplaats: "2 Tessalonicenzen 3:13"
         },
         {
-            vraag: "Bij de komst van Jezus worden de levende gelovigen volgens Paulus \"opgenomen\". Waarheen gaan zij dan?",
+            vraag: "Paulus schrijft dat bij de komst van Jezus de gelovigen die dan nog leven, \"opgenomen\" worden. Waarheen gaan zij dan?",
             antwoorden: ["De wolken in, de Heer tegemoet", "Naar de tempel in Jeruzalem", "Naar de allerhoogste top van de heilige berg Sion", "Naar de haven van Tessalonica"],
             correct: "De wolken in, de Heer tegemoet",
             bijbelplaats: "1 Tessalonicenzen 4:17"
         },
         {
             vraag: "Paulus schrijft dat hij dag en nacht werkte toen hij bij de Tessalonicenzen was. Waarom deed hij dat?",
-            antwoorden: ["Om niemand tot last te zijn", "Om rijk te worden", "Om beroemd te worden", "Om de keizer te plezieren"],
+            antwoorden: ["Om niemand tot last te zijn", "Omdat hij liever werkte dan dat hij over Jezus vertelde", "Omdat het verboden was om geld aan te nemen", "Omdat hij 's nachts toch niet kon slapen"],
             correct: "Om niemand tot last te zijn",
             bijbelplaats: "1 Tessalonicenzen 2:9"
         },
