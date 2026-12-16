@@ -2459,7 +2459,7 @@ vragenData["Romeinen"] = {
         },
         {
             vraag: "Paulus wil het goede doen, maar merkt dat het hem niet altijd lukt. Hij roept: 'Wie zal mij redden?' Welk antwoord geeft hij zelf?",
-            antwoorden: ["Hijzelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "Zich helemaal toewijden aan de wet van Mozes"],
+            antwoorden: ["Paulus zelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "Zich helemaal toewijden aan de wet van Mozes"],
             correct: "Jezus Christus, onze Heer",
             bijbelplaats: "Romeinen 7:24-25"
         },
@@ -3512,7 +3512,7 @@ vragenData["Galaten"] = {
         },
         {
             vraag: "Paulus gebruikt het beeld van een zware last die iemand moet dragen. Wat moeten gelovigen doen als een ander het moeilijk heeft?",
-            antwoorden: ["Elkaars lasten dragen, en zo elkaar helpen", "Wachten tot hij het zelf oplost", "Hem eraan herinneren dat het zijn eigen schuld is", "Er maar niet over praten"],
+            antwoorden: ["Elkaars lasten dragen, en zo elkaar helpen", "Wachten tot hij het zelf oplost", "De ander eraan herinneren dat het zijn eigen schuld is", "Er maar niet over praten"],
             correct: "Elkaars lasten dragen, en zo elkaar helpen",
             bijbelplaats: "Galaten 6:2"
         },
@@ -4155,7 +4155,7 @@ vragenData["Filippenzen"] = {
         },
         {
             vraag: "Paulus schrijft dat hij met alles kan omgaan, of hij nu veel heeft of weinig, omdat iemand hem de kracht geeft. Wie geeft hem die kracht?",
-            antwoorden: ["Christus", "Paulus zelf, met zijn eigen wilskracht", "Zijn vrienden in Filippi", "De engelen"],
+            antwoorden: ["Christus", "Paulus zelf, met zijn eigen wilskracht", "Paulus' vrienden in Filippi", "De engelen"],
             correct: "Christus",
             bijbelplaats: "Filippenzen 4:12-13",
             uitleg: "Paulus zit gevangen als hij dit schrijft. Hij weet wat het is om honger te hebben, en ook wat het is om meer dan genoeg te hebben. Door Christus kan hij het allemaal aan en blijft hij tevreden. Het gaat dus niet om alles kunnen wat je wilt, maar om sterk blijven in alles wat er gebeurt."
@@ -4598,8 +4598,8 @@ vragenData["1 & 2 Tessalonicenzen"] = {
         },
         {
             vraag: "Hoe noemt Paulus de Tessalonicenzen, als beeld van hoe trots hij op hen is bij de komst van Jezus?",
-            antwoorden: ["Zijn kroon om trots op te zijn", "Zijn leerlingen", "Zijn trouwste soldaten in de strijd", "Zijn schapen"],
-            correct: "Zijn kroon om trots op te zijn",
+            antwoorden: ["Als zijn kroon om trots op te zijn", "Als zijn leerlingen", "Als zijn trouwste soldaten in de strijd", "Als zijn schapen"],
+            correct: "Als zijn kroon om trots op te zijn",
             bijbelplaats: "1 Tessalonicenzen 2:19"
         },
         {
@@ -4754,8 +4754,8 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "Titus 3:2"
         },
         {
-            vraag: "Timoteüs moet het goede bewaren dat hem is toevertrouwd. Wie helpt hem daarbij volgens Paulus?",
-            antwoorden: ["De Heilige Geest", "De keizer", "Zijn eigen kracht", "De soldaten van Rome"],
+            vraag: "Timoteüs moet het goede bewaren dat hem is toevertrouwd. Wie of wat helpt hem daarbij?",
+            antwoorden: ["De Heilige Geest", "De keizer", "Timoteüs' eigen kracht", "De soldaten van Rome"],
             correct: "De Heilige Geest",
             bijbelplaats: "2 Timoteüs 1:14"
         },
@@ -5514,7 +5514,7 @@ vragenData["Hebreeën"] = {
         },
         {
             vraag: "Mozes koos er volgens Hebreeën voor om slecht behandeld te worden samen met Gods volk. Wat vond hij belangrijker dan alle schatten van Egypte?",
-            antwoorden: ["Bij Gods volk horen, ook al werd hij daarom vernederd", "Zijn eigen leven in veiligheid brengen", "Een goede opleiding krijgen aan het hof", "Later zelf koning van Egypte worden"],
+            antwoorden: ["Bij Gods volk horen, ook al werd hij daarom vernederd", "Zelf veilig blijven, ver van alle gevaar", "Een goede opleiding krijgen aan het hof", "Later zelf koning van Egypte worden"],
             correct: "Bij Gods volk horen, ook al werd hij daarom vernederd",
             bijbelplaats: "Hebreeën 11:25-26"
         },
@@ -6389,8 +6389,8 @@ vragenData["Brieven van Johannes"] = {
     expert: [
         {
             vraag: "Johannes begint zijn eerste brief niet met zijn naam, maar met een verrassende bewering. Hij wil duidelijk maken dat hij zijn verhaal niet van horen zeggen heeft. Wat zegt hij over het Woord van het leven?",
-            antwoorden: ["Hij heeft Hem zelf gehoord, gezien en zelfs aangeraakt", "Hij heeft het in een visioen van een engel te horen gekregen", "Hij heeft het van Petrus gehoord", "Hij heeft het bij de profeten gelezen"],
-            correct: "Hij heeft Hem zelf gehoord, gezien en zelfs aangeraakt",
+            antwoorden: ["Johannes heeft Hem zelf gehoord, gezien en zelfs aangeraakt", "Johannes heeft het in een visioen van een engel te horen gekregen", "Johannes heeft het van Petrus gehoord", "Johannes heeft het bij de profeten gelezen"],
+            correct: "Johannes heeft Hem zelf gehoord, gezien en zelfs aangeraakt",
             bijbelplaats: "1 Johannes 1:1"
         },
         {
