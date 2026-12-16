@@ -3981,14 +3981,15 @@ vragenData["Efeziërs"] = {
             vraag: "In welke situatie bevond Paulus zich toen hij de brief aan de Efeziërs schreef?",
             antwoorden: ["Hij was op reis met een schip", "Hij zat gevangen", "Hij verbleef in een paleis", "Hij reisde door de woestijn"],
             correct: "Hij zat gevangen",
-            bijbelplaats: "Efeziërs 3:1; 4:1; 6:20",
-            uitleg: "Paulus noemt zichzelf in deze brief een gevangene en een gezant in ketenen. Ook de brieven aan de Filippenzen, de Kolossenzen en Filemon schreef hij als gevangene. Waar hij toen gevangenzat, schrijft hij niet. Volgens de overlevering was dat in Rome."
+            bijbelplaats: "Efeziërs 3:1; 4:1; 6:20 · Handelingen 24:27; 28:30",
+            uitleg: "Paulus noemt zichzelf in deze brief een gevangene en een gezant in ketenen. Ook de brieven aan de Filippenzen, de Kolossenzen en Filemon schreef hij als gevangene. Waar hij toen gevangenzat, schrijft hij niet. Handelingen vertelt dat hij twee jaar in Caesarea en daarna twee jaar in Rome gevangen zat. Volgens de overlevering schreef hij deze brieven in Rome."
         },
         {
             vraag: "Paulus schrijft aan de gelovigen die geen Jood waren dat zij geen vreemdelingen meer zijn. Wat zijn ze nu wel?",
             antwoorden: ["Huisgenoten van God, die er helemaal bij horen", "Gasten die af en toe op bezoek mogen komen", "Knechten die de Joodse gelovigen moeten helpen", "Burgers van het Romeinse Rijk"],
             correct: "Huisgenoten van God, die er helemaal bij horen",
-            bijbelplaats: "Efeziërs 2:19"
+            bijbelplaats: "Efeziërs 2:19 · Handelingen 22:28",
+            uitleg: "Paulus schrijft: jullie zijn medeburgers van Gods volk en huisgenoten van God. Ze horen er dus helemaal bij, bij Gods volk én bij Zijn familie. Dat is iets anders dan Romeins burger zijn. Dat was Paulus zelf ook, maar daarmee hoorde je bij het rijk van de keizer."
         },
         {
             vraag: "Paulus schrijft ook aan slaven en hun meesters. Wat zegt hij tegen de meesters?",
