@@ -4492,7 +4492,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 1:2"
         },
         {
-            vraag: "In zijn tweede brief schrijft Paulus dat de gelovigen zich niet in de war moeten laten brengen. Wat dachten sommigen van hen?",
+            vraag: "In zijn tweede brief aan de Tessalonicenzen schrijft Paulus dat de gelovigen zich niet in de war moeten laten brengen. Wat dachten sommigen van hen?",
             antwoorden: ["Dat de dag van de Heer al gekomen was", "Dat Paulus gestorven was", "Dat Jezus nooit zou terugkomen", "Dat ze allemaal naar Jeruzalem moesten verhuizen"],
             correct: "Dat de dag van de Heer al gekomen was",
             bijbelplaats: "2 Tessalonicenzen 2:1-2; 3:17",
@@ -4591,13 +4591,15 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             vraag: "Waarmee vergelijkt Paulus zijn zorg voor de Tessalonicenzen?",
             antwoorden: ["Met een moeder die haar kinderen koestert", "Met een herder bij zijn schapen", "Met een tuinman bij zijn planten", "Met een leraar bij zijn leerlingen"],
             correct: "Met een moeder die haar kinderen koestert",
-            bijbelplaats: "1 Tessalonicenzen 2:7"
+            bijbelplaats: "1 Tessalonicenzen 2:7, 11",
+            uitleg: "Paulus vergelijkt zich hier met een moeder die haar kinderen voedt en koestert. Een paar verzen verder vergelijkt hij zich ook met een vader, die zijn kinderen bemoedigt. Hij gebruikt dus allebei de beelden."
         },
         {
             vraag: "Paulus zegt dat de dag van de Heer komt als iets onverwachts. Waarmee vergelijkt hij dat?",
             antwoorden: ["Met een dief in de nacht", "Met een storm op zee", "Met een bazuin in de morgen", "Met een ster aan de hemel"],
             correct: "Met een dief in de nacht",
-            bijbelplaats: "1 Tessalonicenzen 5:2"
+            bijbelplaats: "1 Tessalonicenzen 5:2 · Matteüs 24:43",
+            uitleg: "Jezus gebruikte zelf hetzelfde beeld. Een dief laat niet van tevoren weten wanneer hij komt. Zo onverwacht komt ook de dag van de Heer."
         },
         {
             vraag: "Hoe noemt Paulus de Tessalonicenzen, als beeld van hoe trots hij op hen is bij de komst van Jezus?",
@@ -4609,7 +4611,8 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             vraag: "Paulus prijst de Tessalonicenzen om drie dingen die bij elkaar horen: hun geloof, hun liefde en nog iets. Wat is dat derde?",
             antwoorden: ["Hun hoop", "Hun wijsheid", "Hun kennis", "Hun eerlijkheid"],
             correct: "Hun hoop",
-            bijbelplaats: "1 Tessalonicenzen 1:3"
+            bijbelplaats: "1 Tessalonicenzen 1:3 · 1 Korintiërs 13:13",
+            uitleg: "Geloof, hoop en liefde horen bij elkaar. Paulus noemt ze ook samen in zijn beroemde stuk over de liefde, en daar zegt hij: de grootste is de liefde."
         },
         {
             vraag: "Toen Paulus niet zelf naar Tessalonica kon komen, stuurde hij iemand anders om de gelovigen daar te bemoedigen. Wie stuurde hij?",
@@ -4630,7 +4633,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "2 Tessalonicenzen 3:17"
         },
         {
-            vraag: "Paulus beschrijft hoe de Heer zelf uit de hemel zal neerdalen. Welk geluid hoort daar volgens hem bij?",
+            vraag: "Paulus beschrijft hoe de Heer zelf uit de hemel zal neerdalen. Welk geluid hoort daarbij?",
             antwoorden: ["Een bevel, de stem van een aartsengel en een trompet van God", "Het gezang van duizenden engelen", "Een donderslag uit een heldere hemel", "Het geluid van machtige watervallen en bruisende zeeën"],
             correct: "Een bevel, de stem van een aartsengel en een trompet van God",
             bijbelplaats: "1 Tessalonicenzen 4:16"
@@ -4642,16 +4645,17 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "2 Tessalonicenzen 2:3-4"
         },
         {
-            vraag: "Paulus bemoedigt de gelovigen: de Heer is trouw. Wat zal de Heer volgens Paulus voor hen doen?",
+            vraag: "Paulus bemoedigt de gelovigen: de Heer is trouw. Wat zal de Heer voor hen doen?",
             antwoorden: ["Hij zal hen sterk maken en beschermen tegen de boze", "Hij zal hen meteen naar de hemel brengen", "Hij zal hun vijanden onmiddellijk straffen", "Hij zal hun een teken aan de hemel geven"],
             correct: "Hij zal hen sterk maken en beschermen tegen de boze",
             bijbelplaats: "2 Tessalonicenzen 3:3"
         },
         {
-            vraag: "In 2 Tessalonicenzen spreekt Paulus mensen aan die niet willen werken. Wat doen deze mensen volgens hem juist wél?",
-            antwoorden: ["Ze bemoeien zich met andermans zaken", "Ze slapen de hele dag", "Ze reizen van stad naar stad", "Ze houden lange toespraken"],
-            correct: "Ze bemoeien zich met andermans zaken",
-            bijbelplaats: "2 Tessalonicenzen 3:11"
+            vraag: "Paulus wilde graag terug naar Tessalonica, maar hij werd steeds tegengehouden. Wie of wat noemt hij daarvoor?",
+            antwoorden: ["Gods tegenstander", "De Romeinse soldaten", "Een zware storm op zee", "Een ziekte waardoor hij niet kon reizen"],
+            correct: "Gods tegenstander",
+            bijbelplaats: "1 Tessalonicenzen 2:17-18 · 2 Tessalonicenzen 3:3 · Handelingen 17:5-10",
+            uitleg: "Paulus noemt hier de satan. Dat woord betekent \"tegenstander\": iemand die het goede werk van God wil tegenhouden. Wat er precies gebeurde, schrijft Paulus niet, maar Handelingen vertelt dat hij in Tessalonica fel werd tegengewerkt en 's nachts de stad uit moest vluchten. Paulus weet ook: God is sterker. Hij schrijft dat de Heer trouw is en de gelovigen beschermt tegen de boze."
         },
         {
             vraag: "Voor de terugkomst van Jezus gebruikt Paulus het Griekse woord parousia, dat \"komst\" of \"aanwezigheid\" betekent. Voor welke bijzondere gebeurtenis kon dat woord ook gebruikt worden?",
