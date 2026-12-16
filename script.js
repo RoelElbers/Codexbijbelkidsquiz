@@ -4209,13 +4209,13 @@ vragenData["Filippenzen"] = {
             vraag: "Paulus geeft een korte regel voor alles wat de gelovigen doen. Op welke manier moeten ze alles doen?",
             antwoorden: ["Zonder mopperen en ruzie", "Zonder op de anderen te wachten, zodat je als eerste klaar bent", "Zonder erover na te denken", "Zonder het aan iemand te vragen"],
             correct: "Zonder mopperen en ruzie",
-            bijbelplaats: "Filippenzen 2:14 · Numeri 14:2",
+            bijbelplaats: "Filippenzen 2:14 · Numeri 14:2, 27",
             uitleg: "Met het woord mopperen denkt Paulus terug aan het volk Israël in de woestijn. Dat mopperde steeds tegen Mozes en tegen God. Paulus wil dat de gelovigen het anders doen."
         },
         {
             vraag: "Paulus schrijft: maak je nergens zorgen over, maar vertel God in je gebed wat je nodig hebt. Wat moet je daar ook bij doen?",
-            antwoorden: ["God ook danken", "Je gebed elke dag precies herhalen", "Eerst zelf alles proberen op te lossen", "Hardop bidden, zodat iedereen het hoort"],
-            correct: "God ook danken",
+            antwoorden: ["God danken", "Je gebed elke dag precies herhalen", "Eerst zelf alles proberen op te lossen", "Hardop bidden, zodat iedereen het hoort"],
+            correct: "God danken",
             bijbelplaats: "Filippenzen 4:6"
         },
         {
@@ -4229,7 +4229,7 @@ vragenData["Filippenzen"] = {
             vraag: "Paulus stuurt iemand terug naar Filippi die bijna was gestorven toen hij Paulus kwam helpen. Wie was dat?",
             antwoorden: ["Epafroditus", "Timoteüs", "Silas", "Lucas"],
             correct: "Epafroditus",
-            bijbelplaats: "Filippenzen 2:25-30",
+            bijbelplaats: "Filippenzen 2:19-30",
             uitleg: "Epafroditus had namens de gelovigen in Filippi een gift naar Paulus gebracht. Daarna werd hij zo ziek dat hij bijna stierf. Paulus stuurt hem terug en vraagt de Filippenzen om hem met blijdschap te ontvangen. Timoteüs wil Paulus pas later sturen."
         },
         {
@@ -4294,16 +4294,17 @@ vragenData["Filippenzen"] = {
             vraag: "In welk land liggen de resten van de stad Filippi tegenwoordig?",
             antwoorden: ["Griekenland", "Italië", "Turkije", "Israël"],
             correct: "Griekenland",
-            bijbelplaats: "Handelingen 16:12"
+            bijbelplaats: "Handelingen 16:12-15",
+            uitleg: "Filippi lag in Macedonië, in het noorden van het huidige Griekenland. Het was de eerste stad in Europa waar Paulus over Jezus vertelde. De resten van de stad zijn opgegraven, en je kunt er nog steeds rondlopen."
         },
         {
-            vraag: "Paulus schrijft over zijn eigen leven: voor hem is leven Christus. En wat is sterven dan volgens hem?",
+            vraag: "Paulus schrijft over zijn eigen leven: voor hem is leven Christus. En wat is sterven dan voor hem?",
             antwoorden: ["Winst", "Verlies", "Iets om bang voor te zijn", "Het einde"],
             correct: "Winst",
             bijbelplaats: "Filippenzen 1:21"
         },
         {
-            vraag: "In zijn brief aan de Filippenzen schrijft Paulus dat uiteindelijk iedereen iets zal doen. Wat zal iedereen doen?",
+            vraag: "Paulus schrijft dat uiteindelijk iedereen iets zal doen. Wat zal iedereen doen?",
             antwoorden: ["Knielen en belijden dat Jezus Heer is", "Vluchten en zich ergens gaan verbergen", "Zwijgen van angst", "Een offer brengen"],
             correct: "Knielen en belijden dat Jezus Heer is",
             bijbelplaats: "Filippenzen 2:10-11"
@@ -4336,7 +4337,8 @@ vragenData["Filippenzen"] = {
             vraag: "Paulus zegt dat alles wat hij vroeger belangrijk vond nu \"verlies\" is. Waarmee vergelijkt hij die oude dingen zelfs?",
             antwoorden: ["Met afval", "Met stof", "Met rook", "Met zand"],
             correct: "Met afval",
-            bijbelplaats: "Filippenzen 3:8"
+            bijbelplaats: "Filippenzen 3:8",
+            uitleg: "Paulus kiest hier een heel grof woord: iets wat je weggooit en nooit meer terug wilt hebben. In sommige bijbels staat zelfs \"drek\". Zo laat hij zien hoeveel meer Christus kennen voor hem waard is."
         },
         {
             vraag: "Paulus schrijft dat zijn gevangenschap juist hielp om het goede nieuws bekend te maken. Bij wie was inmiddels bekend dat hij vanwege Christus gevangen zat?",
@@ -4374,7 +4376,8 @@ vragenData["Filippenzen"] = {
             vraag: "Paulus vergelijkt het geloof met een hardloopwedstrijd en spreekt over de prijs. Wat kreeg de winnaar bij de grote wedstrijden in die tijd?",
             antwoorden: ["Een krans van gevlochten bladeren", "Een gouden beker gevuld met wijn", "Een zilveren munt uit de stadskas", "Een nieuw stel kleren van de stadsbestuurders"],
             correct: "Een krans van gevlochten bladeren",
-            bijbelplaats: "Filippenzen 3:14 · 1 Korintiërs 9:25"
+            bijbelplaats: "Filippenzen 3:14 · 1 Korintiërs 9:25",
+            uitleg: "Bij de grote wedstrijden in die tijd, zoals de Spelen in Olympia, kreeg de winnaar geen beker of geld, maar een krans van bladeren, bijvoorbeeld van olijftakken. Zo'n krans verwelkte snel. Paulus schrijft dat wij een prijs krijgen die nooit vergaat."
         }
     ]
 };
