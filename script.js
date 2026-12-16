@@ -2459,7 +2459,7 @@ vragenData["Romeinen"] = {
         },
         {
             vraag: "Paulus wil het goede doen, maar merkt dat het hem niet altijd lukt. Hij roept: 'Wie zal mij redden?' Welk antwoord geeft hij zelf?",
-            antwoorden: ["Paulus zelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "Zich helemaal toewijden aan de wet van Mozes"],
+            antwoorden: ["Paulus zelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "De wet van Mozes, als hij die nog strenger volgt"],
             correct: "Jezus Christus, onze Heer",
             bijbelplaats: "Romeinen 7:24-25"
         },
@@ -4408,7 +4408,8 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             vraag: "Welke drie personen worden aan het begin van de brieven aan de Tessalonicenzen als afzenders genoemd?",
             antwoorden: ["Paulus, Silvanus en Timoteüs", "Paulus, Petrus en Johannes", "Paulus, Barnabas en Marcus", "Paulus, Lucas en Titus"],
             correct: "Paulus, Silvanus en Timoteüs",
-            bijbelplaats: "1 Tessalonicenzen 1:1 · 2 Tessalonicenzen 1:1"
+            bijbelplaats: "1 Tessalonicenzen 1:1 · 2 Tessalonicenzen 1:1 · Handelingen 17:4",
+            uitleg: "Silvanus is dezelfde als Silas uit het boek Handelingen: het zijn twee vormen van dezelfde naam. Hij was samen met Paulus in Tessalonica toen daar de eerste mensen in Jezus gingen geloven."
         },
         {
             vraag: "Wat voor soort teksten zijn 1 en 2 Tessalonicenzen?",
@@ -4423,20 +4424,20 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 5:16"
         },
         {
-            vraag: "Hoe moeten de gelovigen elkaar volgens Paulus behandelen?",
+            vraag: "Paulus schrijft hoe de gelovigen met elkaar om moeten gaan. Wat vraagt hij?",
             antwoorden: ["Elkaar bemoedigen en opbouwen", "Elkaar met rust laten", "Elkaar streng straffen", "Elkaar ontwijken"],
             correct: "Elkaar bemoedigen en opbouwen",
             bijbelplaats: "1 Tessalonicenzen 5:11"
         },
         {
             vraag: "In de tweede brief vraagt Paulus de Tessalonicenzen ergens voor te bidden. Waarvoor moeten zij bidden?",
-            antwoorden: ["Dat het woord van de Heer zich snel verspreidt", "Dat ze met rust gelaten worden", "Dat Paulus veilig door al zijn vele reizen komt", "Dat Paulus beroemd wordt"],
+            antwoorden: ["Dat het woord van de Heer zich snel verspreidt", "Dat ze met rust gelaten worden", "Dat Paulus snel weer een nieuwe brief kan schrijven", "Dat Paulus veel geld krijgt voor zijn werk"],
             correct: "Dat het woord van de Heer zich snel verspreidt",
             bijbelplaats: "2 Tessalonicenzen 3:1"
         },
         {
             vraag: "Wat wenst Paulus de Tessalonicenzen toe aan het begin van zijn brieven?",
-            antwoorden: ["Genade en vrede", "Geluk en gezondheid", "Kracht en roem", "Rust en stilte"],
+            antwoorden: ["Genade en vrede", "Geluk en gezondheid", "Moed en geduld", "Rust en stilte"],
             correct: "Genade en vrede",
             bijbelplaats: "1 Tessalonicenzen 1:1 · 2 Tessalonicenzen 1:2"
         },
@@ -4447,7 +4448,7 @@ vragenData["1 & 2 Tessalonicenzen"] = {
             bijbelplaats: "1 Tessalonicenzen 1:4"
         },
         {
-            vraag: "Paulus zegt: leef rustig en doe je eigen werk. Hoe moeten de gelovigen volgens hem zelf voor hun levensonderhoud zorgen?",
+            vraag: "Paulus zegt: leef rustig en doe je eigen werk. Hoe moeten de gelovigen zelf voor hun levensonderhoud zorgen?",
             antwoorden: ["Door met hun eigen handen te werken", "Door te bedelen", "Door geld te lenen", "Door niets te doen"],
             correct: "Door met hun eigen handen te werken",
             bijbelplaats: "1 Tessalonicenzen 4:11"
@@ -4460,15 +4461,15 @@ vragenData["1 & 2 Tessalonicenzen"] = {
         },
         {
             vraag: "Paulus schrijft dat gelovigen die gestorven zijn, niet voor altijd weg zijn. Wat gebeurt er met hen wanneer Jezus terugkomt?",
-            antwoorden: ["Ze zullen weer opstaan en leven", "Ze blijven voor altijd slapen", "Ze worden sterren aan de hemel", "Er gebeurt verder niets"],
+            antwoorden: ["Ze zullen weer opstaan en leven", "Ze blijven voor altijd slapen", "Ze worden engelen in de hemel", "Er gebeurt verder niets"],
             correct: "Ze zullen weer opstaan en leven",
             bijbelplaats: "1 Tessalonicenzen 4:14-16"
         },
         {
-            vraag: "Hoe noemt Paulus de gelovigen, omdat ze niet bij het donker maar bij het licht horen?",
-            antwoorden: ["Kinderen van het licht", "Kinderen van de nacht", "Kinderen van de tempel", "Kinderen van de keizer"],
-            correct: "Kinderen van het licht",
-            bijbelplaats: "1 Tessalonicenzen 5:5"
+            vraag: "Paulus schrijft dat hij de Tessalonicenzen over één ding niets hoeft te leren, omdat God het hun zelf al heeft geleerd. Wat is dat?",
+            antwoorden: ["Elkaar liefhebben", "Bidden", "Zingen voor God", "Lezen en schrijven"],
+            correct: "Elkaar liefhebben",
+            bijbelplaats: "1 Tessalonicenzen 4:9"
         },
         {
             vraag: "Aan het slot van zijn tweede brief spreekt Paulus een zegen uit over de Tessalonicenzen. Hoe noemt hij de Heer daarbij?",
