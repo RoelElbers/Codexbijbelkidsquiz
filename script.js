@@ -4144,7 +4144,7 @@ vragenData["Filippenzen"] = {
             vraag: "Als je bidt in plaats van je zorgen te maken, wat waakt er dan over je hart en je gedachten?",
             antwoorden: ["De vrede van God", "Een sterke muur", "Goede vrienden", "Veel geluk"],
             correct: "De vrede van God",
-            bijbelplaats: "Filippenzen 4:6-7",
+            bijbelplaats: "Filippenzen 4:6-7 · Handelingen 16:12",
             uitleg: "Paulus gebruikt hier een woord uit het leger: de vrede van God houdt de wacht bij je hart, zoals soldaten een stad bewaken. In Filippi woonden veel oud-soldaten van het Romeinse leger, dus dat beeld kenden de lezers goed."
         },
         {
@@ -4155,7 +4155,7 @@ vragenData["Filippenzen"] = {
         },
         {
             vraag: "Paulus schrijft dat hij met alles kan omgaan, of hij nu veel heeft of weinig, omdat iemand hem de kracht geeft. Wie geeft hem die kracht?",
-            antwoorden: ["Christus", "Hijzelf, met zijn eigen wilskracht", "Zijn vrienden in Filippi", "De engelen"],
+            antwoorden: ["Christus", "Paulus zelf, met zijn eigen wilskracht", "Zijn vrienden in Filippi", "De engelen"],
             correct: "Christus",
             bijbelplaats: "Filippenzen 4:12-13",
             uitleg: "Paulus zit gevangen als hij dit schrijft. Hij weet wat het is om honger te hebben, en ook wat het is om meer dan genoeg te hebben. Door Christus kan hij het allemaal aan en blijft hij tevreden. Het gaat dus niet om alles kunnen wat je wilt, maar om sterk blijven in alles wat er gebeurt."
@@ -4206,15 +4206,16 @@ vragenData["Filippenzen"] = {
             bijbelplaats: "Filippenzen 1:13"
         },
         {
-            vraag: "In zijn brief aan de Filippenzen geeft Paulus een korte regel voor alles wat de gelovigen doen. Op welke manier moeten ze alles doen?",
+            vraag: "Paulus geeft een korte regel voor alles wat de gelovigen doen. Op welke manier moeten ze alles doen?",
             antwoorden: ["Zonder mopperen en ruzie", "Zonder op de anderen te wachten, zodat je als eerste klaar bent", "Zonder erover na te denken", "Zonder het aan iemand te vragen"],
             correct: "Zonder mopperen en ruzie",
-            bijbelplaats: "Filippenzen 2:14"
+            bijbelplaats: "Filippenzen 2:14 · Numeri 14:2",
+            uitleg: "Met het woord mopperen denkt Paulus terug aan het volk Israël in de woestijn. Dat mopperde steeds tegen Mozes en tegen God. Paulus wil dat de gelovigen het anders doen."
         },
         {
-            vraag: "Wat moet je volgens Paulus doen in plaats van je zorgen maken?",
-            antwoorden: ["Bidden en je zorgen aan God vertellen", "Wachten tot het overgaat", "Zo snel mogelijk vluchten voor het probleem", "Erover blijven piekeren tot je een oplossing vindt"],
-            correct: "Bidden en je zorgen aan God vertellen",
+            vraag: "Paulus schrijft: maak je nergens zorgen over, maar vertel God in je gebed wat je nodig hebt. Wat moet je daar ook bij doen?",
+            antwoorden: ["God ook danken", "Je gebed elke dag precies herhalen", "Eerst zelf alles proberen op te lossen", "Hardop bidden, zodat iedereen het hoort"],
+            correct: "God ook danken",
             bijbelplaats: "Filippenzen 4:6"
         },
         {
@@ -4225,10 +4226,11 @@ vragenData["Filippenzen"] = {
             uitleg: "Filippenzen 2:6-11 wordt vaak een lied genoemd. De regels lopen ritmisch, en het lijkt erop dat Paulus hier iets aanhaalt wat de eerste christenen al samen zongen of opzegden. Het gaat eerst omlaag: Jezus laat Zijn hoge plaats los, wordt mens en kiest de laagste plek van allemaal. Daarna keert het om, en juist daarom geeft God Hem de hoogste naam."
         },
         {
-            vraag: "Welke jonge medewerker prijst Paulus omdat die echt om de gemeente geeft?",
-            antwoorden: ["Timoteüs", "Petrus", "Barnabas", "Stefanus"],
-            correct: "Timoteüs",
-            bijbelplaats: "Filippenzen 2:20-22"
+            vraag: "Paulus stuurt iemand terug naar Filippi die bijna was gestorven toen hij Paulus kwam helpen. Wie was dat?",
+            antwoorden: ["Epafroditus", "Timoteüs", "Silas", "Lucas"],
+            correct: "Epafroditus",
+            bijbelplaats: "Filippenzen 2:25-30",
+            uitleg: "Epafroditus had namens de gelovigen in Filippi een gift naar Paulus gebracht. Daarna werd hij zo ziek dat hij bijna stierf. Paulus stuurt hem terug en vraagt de Filippenzen om hem met blijdschap te ontvangen. Timoteüs wil Paulus pas later sturen."
         },
         {
             vraag: "Paulus schrijft dat hij een geheim heeft geleerd voor tijden waarin hij veel heeft en tijden waarin hij weinig heeft. Wat is dat geheim?",
@@ -4249,10 +4251,11 @@ vragenData["Filippenzen"] = {
             bijbelplaats: "Filippenzen 3:20"
         },
         {
-            vraag: "De Filippenzen hadden Paulus geld en andere hulp gestuurd. Hoe reageert hij daarop?",
-            antwoorden: ["Hij bedankt hen hartelijk", "Hij stuurt het terug", "Hij weigert het", "Hij vraagt om meer"],
-            correct: "Hij bedankt hen hartelijk",
-            bijbelplaats: "Filippenzen 4:14-18"
+            vraag: "De Filippenzen hadden Paulus geld en andere hulp gestuurd. Waarmee vergelijkt hij hun gift?",
+            antwoorden: ["Met een offer met een heerlijke geur, waar God blij mee is", "Met loon dat hij voor zijn werk verdiend had", "Met een lening die hij later zou terugbetalen", "Met een cadeau voor zijn verjaardag"],
+            correct: "Met een offer met een heerlijke geur, waar God blij mee is",
+            bijbelplaats: "Filippenzen 4:18",
+            uitleg: "Paulus bedankt de Filippenzen hartelijk. Maar hij zegt ook: jullie gift is niet alleen voor mij. Het is ook een geschenk aan God."
         },
         {
             vraag: "Paulus is ervan overtuigd dat God iets zal afmaken bij de gelovigen in Filippi. Wat zal God afmaken?",
@@ -4262,12 +4265,12 @@ vragenData["Filippenzen"] = {
         },
         {
             vraag: "Toen Paulus in de gevangenis zat, gebeurde er iets onverwachts met het goede nieuws. Wat gebeurde er?",
-            antwoorden: ["Het werd juist méér bekend", "Het werd verboden", "Niemand hoorde er nog van", "Het werd vergeten"],
+            antwoorden: ["Het werd juist méér bekend", "Het werd verboden", "Niemand hoorde er nog van", "Paulus moest ermee stoppen"],
             correct: "Het werd juist méér bekend",
             bijbelplaats: "Filippenzen 1:12"
         },
         {
-            vraag: "In zijn brief aan de Filippenzen schrijft Paulus dat God Jezus iets gaf wat boven alles uitgaat. Wat gaf God Hem?",
+            vraag: "Paulus schrijft dat God Jezus iets gaf wat boven alles uitgaat. Wat gaf God Hem?",
             antwoorden: ["De hoogste naam, boven alle namen", "Een groot landgoed in Galilea", "Een schatkist vol goud en zilver", "Een prachtig paleis in Jeruzalem"],
             correct: "De hoogste naam, boven alle namen",
             bijbelplaats: "Filippenzen 2:9",
