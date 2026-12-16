@@ -3798,8 +3798,8 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus schrijft iets aan de kinderen en iets aan hun ouders. Wat vraagt hij van hen?",
-            antwoorden: ["Kinderen luisteren naar hun ouders, en ouders zorgen liefdevol voor hen", "Kinderen mogen altijd zelf bepalen wat ze doen", "Ouders moeten hun kinderen vooral streng straffen", "Ouders bepalen echt alles en kinderen mogen nooit iets zelf beslissen"],
-            correct: "Kinderen luisteren naar hun ouders, en ouders zorgen liefdevol voor hen",
+            antwoorden: ["Kinderen luisteren naar hun ouders, en vaders voeden hun kinderen goed op", "Kinderen mogen altijd zelf bepalen wat ze doen", "Ouders moeten hun kinderen vooral streng straffen", "Ouders bepalen echt alles en kinderen mogen nooit iets zelf beslissen"],
+            correct: "Kinderen luisteren naar hun ouders, en vaders voeden hun kinderen goed op",
             bijbelplaats: "Efeziërs 6:1-4",
             uitleg: "Paulus spreekt de kinderen hier zelf aan. Zijn brief werd voorgelezen als de gemeente bij elkaar kwam, en de kinderen waren daar gewoon bij. Hij vraagt de kinderen om hun vader en moeder te eren. En hij vraagt de vaders om hun kinderen goed op te voeden en hun te leren wie de Heer is. Zo hebben ze allebei een taak tegenover elkaar."
         },
@@ -3848,9 +3848,9 @@ vragenData["Efeziërs"] = {
             bijbelplaats: "Efeziërs 1:13"
         },
         {
-            vraag: "Hoe moet je volgens Paulus met elkaar práten?",
-            antwoorden: ["Met woorden die opbouwen en goeddoen", "Je mag alleen met elkaar praten als het over God gaat", "Alleen als je zeker weet dat je gelijk hebt", "Precies zoals je denkt, ook als het heel bot voor een ander overkomt"],
-            correct: "Met woorden die opbouwen en goeddoen",
+            vraag: "Paulus schrijft hoe gelovigen met elkaar moeten praten. Wat voor woorden moeten dat zijn?",
+            antwoorden: ["Woorden die de ander opbouwen en goeddoen", "Woorden die alleen over God gaan", "Woorden waarmee je laat zien dat je gelijk hebt", "Woorden die grappig zijn, ook als ze een ander kwetsen"],
+            correct: "Woorden die de ander opbouwen en goeddoen",
             bijbelplaats: "Efeziërs 4:29"
         },
         {
@@ -3878,10 +3878,11 @@ vragenData["Efeziërs"] = {
             bijbelplaats: "Efeziërs 5:1-2"
         },
         {
-            vraag: "Paulus schrijft dat Christus verschillende mensen in de gemeente bijzondere taken en gaven geeft. Waarvoor zijn die bedoeld?",
-            antwoorden: ["Om de gemeente samen op te bouwen", "Om over op te scheppen", "Om alleen zelf beter te worden", "Om anderen jaloers te maken"],
-            correct: "Om de gemeente samen op te bouwen",
-            bijbelplaats: "Efeziërs 4:11-12"
+            vraag: "Paulus schrijft dat Christus verschillende gelovigen bijzondere taken en gaven geeft. Waarvoor zijn die bedoeld?",
+            antwoorden: ["Om alle gelovigen samen te laten groeien", "Om over op te scheppen", "Om alleen zelf beter te worden", "Zodat de andere gelovigen niets meer hoeven te doen"],
+            correct: "Om alle gelovigen samen te laten groeien",
+            bijbelplaats: "Efeziërs 4:11-12, 16",
+            uitleg: "Paulus noemt apostelen, profeten, evangelisten, herders en leraars. Christus heeft hen gegeven om de gelovigen te leiden en te onderwijzen. Maar ook alle anderen helpen mee. Paulus vergelijkt de gelovigen met een lichaam waarin elk deel zijn eigen werk doet, zodat het hele lichaam groeit (Efeziërs 4:16)."
         },
         {
             vraag: "Paulus bidt dat de gelovigen leren begrijpen hoe breed, lang, hoog en diep iets is. Waar heeft hij het over?",
@@ -3914,8 +3915,8 @@ vragenData["Efeziërs"] = {
             bijbelplaats: "Efeziërs 2:8-10"
         },
         {
-            vraag: "Paulus vergelijkt de gemeente — alle gelovigen samen, de kerk — met een gebouw. De hoeksteen is de allerbelangrijkste steen, waar het hele gebouw op rust en stevig blijft staan. Wie is die hoeksteen?",
-            antwoorden: ["Abraham", "Jezus Christus", "Mozes", "De koning"],
+            vraag: "Paulus vergelijkt de gemeente — alle gelovigen samen, de kerk — met een gebouw. De hoeksteen is de eerste en belangrijkste steen van het fundament: alle andere stenen worden ernaar gericht. Wie is die hoeksteen?",
+            antwoorden: ["Abraham", "Jezus Christus", "Mozes", "De apostelen en profeten"],
             correct: "Jezus Christus",
             bijbelplaats: "Efeziërs 2:20"
         },
@@ -3945,7 +3946,7 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus zegt: laat je niet meeslepen door elke nieuwe leer, als een bootje op de golven. Wat moet je in plaats daarvan doen?",
-            antwoorden: ["Met alles meedoen", "Bij de waarheid blijven", "Steeds van mening veranderen", "Niemand geloven"],
+            antwoorden: ["Elke nieuwe leer een eerlijke kans geven", "Bij de waarheid blijven", "Kiezen voor wat het spannendst klinkt", "Helemaal niemand meer geloven"],
             correct: "Bij de waarheid blijven",
             bijbelplaats: "Efeziërs 4:14"
         },
