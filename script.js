@@ -3614,7 +3614,7 @@ vragenData["Galaten"] = {
             vraag: "Paulus had de Galaten geleerd dat je door geloof in Jezus bij God mag horen. Maar daarna kwamen er leraren die zeiden dat geloven in Jezus niet genoeg was: je moest je óók aan de Joodse wet houden. Hoe reageerde Paulus daarop?",
             antwoorden: ["Hij was er fel op tegen: er is maar één echt evangelie", "Hij vond het prima; iedereen mocht daar zelf over beslissen", "Hij wist niet zeker welke boodschap de juiste was", "Hij vond dat de Galaten beide manieren maar moesten proberen"],
             correct: "Hij was er fel op tegen: er is maar één echt evangelie",
-            bijbelplaats: "Galaten 1:6-7 · Galaten 2:21",
+            bijbelplaats: "Galaten 1:6-7; 2:21",
             uitleg: "Er waren leraren naar Galatië gekomen die zeiden: geloven in Jezus is mooi, maar niet genoeg. Wie geen Jood was, moest zich ook laten besnijden en volgens de wet van Mozes gaan leven om echt bij God te horen. Paulus noemt dat een ander evangelie en wijst het scherp af. Als dat nodig zou zijn, dan zou wat Jezus heeft gedaan niet genoeg zijn."
         },
         {
@@ -3639,8 +3639,8 @@ vragenData["Galaten"] = {
         },
         {
             vraag: "Paulus schrijft wat helpt om niet toe te geven aan je eigen verkeerde verlangens. Wat raadt hij aan?",
-            antwoorden: ["Doe extra je best om alle geboden van Mozes te houden", "Laat je leiden door de Geest", "Ga zo weinig mogelijk met andere mensen om", "Probeer er gewoon niet meer aan te denken"],
-            correct: "Laat je leiden door de Geest",
+            antwoorden: ["Doe extra je best om alle geboden van Mozes te houden", "Laat je hele leven leiden door de Geest van God", "Ga zo weinig mogelijk met andere mensen om", "Probeer er gewoon niet meer aan te denken"],
+            correct: "Laat je hele leven leiden door de Geest van God",
             bijbelplaats: "Galaten 5:16"
         },
         {
@@ -3660,7 +3660,7 @@ vragenData["Galaten"] = {
     expert: [
         {
             vraag: "Paulus zegt dat hij niet probeert om bij mensen in de smaak te vallen. Bij wie wil hij het juist goed doen?",
-            antwoorden: ["Bij de koning", "Bij God", "Bij de mensen die het hardst roepen", "Bij de apostelen in Jeruzalem"],
+            antwoorden: ["Bij de nieuwe leraren in Galatië", "Bij God", "Bij de mensen die het hardst roepen", "Bij de apostelen in Jeruzalem"],
             correct: "Bij God",
             bijbelplaats: "Galaten 1:10"
         },
@@ -3672,25 +3672,27 @@ vragenData["Galaten"] = {
             uitleg: "Paulus vertelde het goede nieuws aan iedereen, maar zijn grote opdracht lag buiten Israël. In Galaten 1:16 schrijft hij dat God hem riep om Jezus bekend te maken bij de volken die geen Joden waren. In zijn brief aan de Romeinen noemt hij zichzelf daarom een apostel voor de niet-Joodse volken (Romeinen 11:13). Toch ging hij in elke nieuwe stad eerst naar de synagoge, naar de Joden (Handelingen 17:2)."
         },
         {
-            vraag: "In Antiochië sprak Paulus Petrus openlijk tegen. Wat was er gebeurd?",
-            antwoorden: ["Petrus at eerst gewoon mee met niet-Joodse gelovigen, maar trok zich later uit angst terug", "Petrus wilde het goede nieuws alleen nog aan Joden vertellen", "Petrus stuurde de niet-Joodse gelovigen weg uit de gemeente", "Petrus weigerde nog langer samen met Paulus te reizen"],
-            correct: "Petrus at eerst gewoon mee met niet-Joodse gelovigen, maar trok zich later uit angst terug",
-            bijbelplaats: "Galaten 2:11-14"
+            vraag: "In Antiochië trok Petrus zich terug van de maaltijden met niet-Joodse gelovigen, en de andere Joodse gelovigen deden mee. Paulus schrijft dat zelfs zijn eigen reisgenoot zich liet meeslepen. Wie was dat?",
+            antwoorden: ["Barnabas", "Titus", "Timoteüs", "Silas"],
+            correct: "Barnabas",
+            bijbelplaats: "Galaten 2:11-13 · Handelingen 13:2; 15:40",
+            uitleg: "Barnabas was de eerste reisgenoot van Paulus. Samen hadden ze het goede nieuws juist aan niet-Joden gebracht (Handelingen 13–14). Dat uitgerekend Barnabas nu niet meer met hen at, had Paulus niet verwacht. Daarom schrijft hij: zelfs Barnabas liet zich meeslepen. Silas en Timoteüs reisden pas later met Paulus mee."
         },
         {
             vraag: "Paulus vraagt verbaasd: \"Wie heeft jullie betoverd?\" Waarom is hij zo verbaasd?",
-            antwoorden: ["Christus was hun duidelijk verkondigd, en tóch lieten ze hun redding van de wet afhangen", "Ze waren teruggekeerd naar het vereren van afgoden", "Ze hadden een eerdere brief van Paulus kwijtgemaakt", "Ze dachten ineens dat Paulus nooit een echte apostel was geweest"],
+            antwoorden: ["Christus was hun duidelijk verkondigd, en tóch lieten ze hun redding van de wet afhangen", "Ze waren teruggekeerd naar het vereren van afgoden", "Ze hadden een eerdere brief van Paulus kwijtgemaakt", "Ze waren naar tovenaars en waarzeggers gaan luisteren"],
             correct: "Christus was hun duidelijk verkondigd, en tóch lieten ze hun redding van de wet afhangen",
             bijbelplaats: "Galaten 3:1-3"
         },
         {
             vraag: "Paulus gebruikt Abraham als voorbeeld van hoe je bij God hoort. Wat maakt Abraham juist tot dat voorbeeld?",
-            antwoorden: ["Hij geloofde God, en dat geloof werd hem als gerechtigheid toegerekend", "Hij hield zich al precies aan de hele wet van Mozes", "Hij was heel rijk en machtig en had veel bezit", "Hij bouwde met zijn eigen handen de allereerste tempel voor God in Jeruzalem"],
+            antwoorden: ["Hij geloofde God, en dat geloof werd hem als gerechtigheid toegerekend", "Hij hield zich al trouw aan de Tien Geboden", "Hij liet zich besnijden, en daarom nam God hem aan", "Hij bouwde met zijn eigen handen de allereerste tempel voor God in Jeruzalem"],
             correct: "Hij geloofde God, en dat geloof werd hem als gerechtigheid toegerekend",
-            bijbelplaats: "Galaten 3:6-7"
+            bijbelplaats: "Galaten 3:6-7, 17 · Genesis 15:6",
+            uitleg: "Paulus haalt hier Genesis 15:6 aan. Abraham kon zich nog niet aan de wet van Mozes houden: die kwam pas 430 jaar later (Galaten 3:17). Toch hoorde hij al bij God, omdat hij God geloofde."
         },
         {
-            vraag: "In het derde hoofdstuk van zijn brief aan de Galaten haalt Paulus de profeet Habakuk aan om te laten zien dat je niet door de wet bij God gaat horen. Wat zegt dat citaat?",
+            vraag: "Paulus haalt de profeet Habakuk aan om te laten zien dat je niet door de wet bij God gaat horen. Wat zegt dat citaat?",
             antwoorden: ["Wie rechtvaardig is, zal leven door geloof", "Wie de wet kent, zal leven door de wet", "Wie zich aan de geboden houdt, zal lang leven", "Wie volhoudt tot het einde, zal gered worden"],
             correct: "Wie rechtvaardig is, zal leven door geloof",
             bijbelplaats: "Galaten 3:11 · Habakuk 2:4"
@@ -3699,17 +3701,19 @@ vragenData["Galaten"] = {
             vraag: "Paulus zegt dat de wet vroeger een taak had, zoals een oppasser die op je let tot je groot genoeg bent. Wat gebeurde er toen Christus kwam?",
             antwoorden: ["Nu Christus er was, had de wet zijn taak als oppasser vervuld", "De wet werd juist nog veel strenger dan daarvoor", "De wet verdween, en niemand hoefde meer iets goeds te doen", "De wet ging voortaan alleen nog over eten en drinken"],
             correct: "Nu Christus er was, had de wet zijn taak als oppasser vervuld",
-            bijbelplaats: "Galaten 3:24-25"
+            bijbelplaats: "Galaten 3:24-25",
+            uitleg: "Paulus gebruikt het woord 'paidagogos'. Zo heette in die tijd een vertrouwde slaaf, vaak een ontwikkelde man, die op de zoons van een rijke familie lette. Hij bracht ze naar school en hield hun gedrag in de gaten, tot ze volwassen waren. Ons woord 'pedagoog' komt ervan. Zo heeft de wet de mensen begeleid, tot Christus kwam."
         },
         {
-            vraag: "God zond de Geest van Zijn Zoon in ons hart. Wat roept die Geest volgens Paulus?",
+            vraag: "God zond de Geest van Zijn Zoon in ons hart. Wat roept die Geest?",
             antwoorden: ["Abba, Vader!", "Heer, ontferm U!", "Halleluja!", "Vrede zij met u!"],
             correct: "Abba, Vader!",
-            bijbelplaats: "Galaten 4:6"
+            bijbelplaats: "Galaten 4:6 · Marcus 14:36",
+            uitleg: "Abba is Aramees, de taal die Jezus sprak, en betekent 'vader'. Het was een vertrouwd woord waarmee kinderen hun vader aanspraken, ook als ze al volwassen waren. Jezus bad zelf zo in de hof van Getsemane (Marcus 14:36). Door de Geest mogen wij God net zo aanspreken."
         },
         {
-            vraag: "Paulus zegt dat je geen slaaf meer bent, maar een kind van God. Wat hoort daar volgens hem ook bij?",
-            antwoorden: ["Je bent erfgenaam: wat God aan Zijn kinderen belooft, is ook voor jou", "Je bent nu de baas over anderen", "Je hoeft niets meer te doen", "Je staat nu een stuk hoger dan de mensen die de wet nog volgen"],
+            vraag: "Paulus zegt dat je geen slaaf meer bent, maar een kind van God. Wat hoort daar ook bij?",
+            antwoorden: ["Je bent erfgenaam: wat God aan Zijn kinderen belooft, is ook voor jou", "Je mag voortaan zelf kiezen welke regels je volgt", "Je hoeft nooit meer iets voor een ander te doen", "Je staat nu een stuk hoger dan de mensen die de wet nog volgen"],
             correct: "Je bent erfgenaam: wat God aan Zijn kinderen belooft, is ook voor jou",
             bijbelplaats: "Galaten 4:7"
         },
@@ -3720,7 +3724,7 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 5:9"
         },
         {
-            vraag: "Paulus noemt negen mooie dingen die groeien als de Geest je leidt: de \"vrucht van de Geest\". Welke noemt Paulus als eerste?",
+            vraag: "Paulus noemt negen mooie dingen die groeien als de Geest je leidt: de \"vrucht van de Geest\". Welke noemt hij als eerste?",
             antwoorden: ["Liefde", "Vreugde", "Vrede", "Geduld"],
             correct: "Liefde",
             bijbelplaats: "Galaten 5:22"
@@ -3732,10 +3736,11 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 6:7-8"
         },
         {
-            vraag: "Paulus schrijft over de besnijdenis, een belangrijk Joods teken van het verbond met God. Uiteindelijk zegt hij dat besneden of onbesneden zijn niet het belangrijkste is. Wat telt volgens hem wél?",
+            vraag: "Paulus schrijft over de besnijdenis, een belangrijk Joods teken van het verbond met God. Hij zegt dat besneden of onbesneden zijn niet het belangrijkste is. Wat telt wél?",
             antwoorden: ["Hoe oud je bent en hoe lang je al gelooft", "Dat je een nieuwe schepping bent", "Of je Grieks of Hebreeuws spreekt", "Hoe vaak je naar de tempel bent geweest"],
             correct: "Dat je een nieuwe schepping bent",
-            bijbelplaats: "Galaten 6:15"
+            bijbelplaats: "Galaten 6:15 · 2 Korintiërs 5:17",
+            uitleg: "Met een nieuwe schepping bedoelt Paulus: wie bij Christus hoort, krijgt van God een nieuw begin. God maakt hem van binnen nieuw (2 Korintiërs 5:17)."
         },
         {
             vraag: "Paulus sluit zijn brief af: \"ik draag de merktekens van Jezus in mijn lichaam\". Waaraan deed dat toen denken?",
