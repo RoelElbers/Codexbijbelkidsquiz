@@ -3918,7 +3918,8 @@ vragenData["Efeziërs"] = {
             vraag: "Paulus vergelijkt de gemeente — alle gelovigen samen, de kerk — met een gebouw. De hoeksteen is de eerste en belangrijkste steen van het fundament: alle andere stenen worden ernaar gericht. Wie is die hoeksteen?",
             antwoorden: ["Abraham", "Jezus Christus", "Mozes", "De apostelen en profeten"],
             correct: "Jezus Christus",
-            bijbelplaats: "Efeziërs 2:20"
+            bijbelplaats: "Efeziërs 2:20",
+            uitleg: "Paulus noemt de apostelen en profeten het fundament van het gebouw. Maar de hoeksteen, de steen waar alles naar gericht wordt, is Christus Jezus zelf."
         },
         {
             vraag: "De gelovigen groeien samen uit tot één bijzonder gebouw. Wat voor gebouw worden ze, zegt Paulus?",
@@ -3971,8 +3972,8 @@ vragenData["Efeziërs"] = {
             bijbelplaats: "Efeziërs 6:16"
         },
         {
-            vraag: "Wat is het \"zwaard\" in de wapenrusting van God?",
-            antwoorden: ["Een echt zwaard", "Het woord van God", "Een stok", "Een schild"],
+            vraag: "Waar staat het \"zwaard\" in de wapenrusting van God voor?",
+            antwoorden: ["Het gebed", "Het woord van God", "Het geloof", "De waarheid"],
             correct: "Het woord van God",
             bijbelplaats: "Efeziërs 6:17"
         },
@@ -3980,13 +3981,14 @@ vragenData["Efeziërs"] = {
             vraag: "In welke situatie bevond Paulus zich toen hij de brief aan de Efeziërs schreef?",
             antwoorden: ["Hij was op reis met een schip", "Hij zat gevangen", "Hij verbleef in een paleis", "Hij reisde door de woestijn"],
             correct: "Hij zat gevangen",
-            bijbelplaats: "Efeziërs 3:1; 4:1; 6:20"
+            bijbelplaats: "Efeziërs 3:1; 4:1; 6:20",
+            uitleg: "Paulus noemt zichzelf in deze brief een gevangene en een gezant in ketenen. Ook de brieven aan de Filippenzen, de Kolossenzen en Filemon schreef hij als gevangene. Waar hij toen gevangenzat, schrijft hij niet. Volgens de overlevering was dat in Rome."
         },
         {
-            vraag: "Joden en niet-Joden waren vroeger gescheiden. Wat is er door Christus gebeurd?",
-            antwoorden: ["De muur tussen hen is afgebroken; ze horen nu samen bij elkaar", "De muur tussen hen werd juist nog een heel stuk hoger gebouwd", "Ze mochten alleen op vaste dagen bij elkaar komen", "Ze bleven twee aparte groepen naast elkaar"],
-            correct: "De muur tussen hen is afgebroken; ze horen nu samen bij elkaar",
-            bijbelplaats: "Efeziërs 2:14"
+            vraag: "Paulus schrijft aan de gelovigen die geen Jood waren dat zij geen vreemdelingen meer zijn. Wat zijn ze nu wel?",
+            antwoorden: ["Huisgenoten van God, die er helemaal bij horen", "Gasten die af en toe op bezoek mogen komen", "Knechten die de Joodse gelovigen moeten helpen", "Burgers van het Romeinse Rijk"],
+            correct: "Huisgenoten van God, die er helemaal bij horen",
+            bijbelplaats: "Efeziërs 2:19"
         },
         {
             vraag: "Paulus schrijft ook aan slaven en hun meesters. Wat zegt hij tegen de meesters?",
@@ -4003,7 +4005,7 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Waar staat de \"helm\" in de wapenrusting van God voor?",
-            antwoorden: ["De kracht", "De redding", "De roem", "De macht"],
+            antwoorden: ["De waarheid", "De redding", "Het geloof", "De vrede"],
             correct: "De redding",
             bijbelplaats: "Efeziërs 6:17"
         },
@@ -4015,13 +4017,13 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus schrijft aan gelovigen die geen Jood waren dat zij vroeger \"ver weg\" waren. Wat is er veranderd?",
-            antwoorden: ["Ze zijn dichtbij gekomen, door het bloed van Christus", "Ze moesten zelf de lange weg terug afleggen", "Ze kwamen pas dichtbij na veel goede daden", "Ze waren verdwaald en vonden de weg niet terug"],
-            correct: "Ze zijn dichtbij gekomen, door het bloed van Christus",
+            antwoorden: ["Ze zijn dichtbij gekomen, doordat Christus Zijn leven gaf", "Ze moesten zelf de lange weg terug afleggen", "Ze kwamen pas dichtbij na veel goede daden", "Ze waren verdwaald en vonden de weg niet terug"],
+            correct: "Ze zijn dichtbij gekomen, doordat Christus Zijn leven gaf",
             bijbelplaats: "Efeziërs 2:13"
         },
         {
             vraag: "Paulus beschrijft eerst hoe ver de mensen van God af stonden. Dan draait hij de zin om met twee woorden: \"Maar God…\" Wat zegt hij daarna over Hem?",
-            antwoorden: ["Dat Hij rijk is aan erbarmen en ons met een grote liefde heeft liefgehad", "Dat Hij streng is en alleen tevreden over sterke mensen", "Dat Hij ver weg is en moeilijk te bereiken", "Dat Hij vriendelijk is voor wie het verdient"],
+            antwoorden: ["Dat Hij rijk is aan erbarmen en ons met een grote liefde heeft liefgehad", "Dat Hij streng is en alleen tevreden over wie alle regels houdt", "Dat Hij ver weg is en moeilijk te bereiken", "Dat Hij vriendelijk is voor wie het verdient"],
             correct: "Dat Hij rijk is aan erbarmen en ons met een grote liefde heeft liefgehad",
             bijbelplaats: "Efeziërs 2:4"
         },
@@ -4034,12 +4036,12 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Waar staat het \"borstpantser\" (harnas) van de wapenrusting voor?",
-            antwoorden: ["De gerechtigheid", "De macht", "De slimheid", "Het harde werken"],
+            antwoorden: ["De gerechtigheid", "De waarheid", "De redding", "De vrede"],
             correct: "De gerechtigheid",
             bijbelplaats: "Efeziërs 6:14"
         },
         {
-            vraag: "Paulus zegt dat gelovigen in een echte strijd staan. Tegen wie of wat gaat die strijd volgens hem eigenlijk?",
+            vraag: "Paulus zegt dat gelovigen in een echte strijd staan. Tegen wie of wat gaat die strijd eigenlijk?",
             antwoorden: ["Niet tegen mensen van vlees en bloed, maar tegen de machten van het kwaad", "Tegen valse profeten die het volk overal probeerden te misleiden", "Tegen wilde dieren en gevaren in de natuur", "Tegen mensen die er anders uitzien of anders geloven"],
             correct: "Niet tegen mensen van vlees en bloed, maar tegen de machten van het kwaad",
             bijbelplaats: "Efeziërs 6:12"
