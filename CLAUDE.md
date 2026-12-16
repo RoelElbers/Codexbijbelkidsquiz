@@ -377,6 +377,9 @@ Meervoud of exemplaar van het boek: bijbels (kleine letter), bijv.
   `Marcus 9:2; 14:33`
 - **Ander bijbelboek of bron buiten de Bijbel**: ` · ` met volledige boeknaam:
   `1 Timoteüs 1:2 · Titus 1:4`
+- Een bereik van verzen of hoofdstukken schrijf je met een gewoon streepje (-),
+  niet met een lang streepje (–). Dat geldt zowel in bijbelplaatsen als in
+  uitlegteksten. Voorbeelden: Galaten 2:11-13, Handelingen 13-14.
 - **Geen toelichting tussen haakjes**; wat het verhaal is, staat in de vraag of
   de uitleg.
 - Vragen over de Bijbel als geheel: `algemeen`.

@@ -3675,8 +3675,8 @@ vragenData["Galaten"] = {
             vraag: "In Antiochië trok Petrus zich terug van de maaltijden met niet-Joodse gelovigen, en de andere Joodse gelovigen deden mee. Paulus schrijft dat zelfs zijn eigen reisgenoot zich liet meeslepen. Wie was dat?",
             antwoorden: ["Barnabas", "Titus", "Timoteüs", "Silas"],
             correct: "Barnabas",
-            bijbelplaats: "Galaten 2:3, 11-13 · Handelingen 13-14; 15:40; 16:1-3",
-            uitleg: "Barnabas was de eerste reisgenoot van Paulus. Samen hadden ze het goede nieuws juist aan niet-Joden gebracht (Handelingen 13–14). Dat uitgerekend Barnabas nu niet meer met hen at, had Paulus niet verwacht. Daarom schrijft hij: zelfs Barnabas liet zich meeslepen. Silas en Timoteüs reisden pas later met Paulus mee. Titus reisde toen wel al met hem mee, maar hij was zelf geen Jood (Galaten 2:3). Voor hem was er dus geen reden om zich af te zonderen."
+            bijbelplaats: "Galaten 2:1-3, 11-13 · Handelingen 13-14; 15:40; 16:1-3",
+            uitleg: "Barnabas was de eerste reisgenoot van Paulus. Samen hadden ze het goede nieuws juist aan niet-Joden gebracht (Handelingen 13-14). Dat uitgerekend Barnabas nu niet meer met hen at, had Paulus niet verwacht. Daarom schrijft hij: zelfs Barnabas liet zich meeslepen. Silas en Timoteüs reisden pas later met Paulus mee. Titus was al eerder met hem meegereisd naar Jeruzalem, maar hij was zelf geen Jood (Galaten 2:1-3). Voor hem was er dus geen reden om zich af te zonderen."
         },
         {
             vraag: "Paulus vraagt verbaasd: \"Wie heeft jullie betoverd?\" Waarom is hij zo verbaasd?",
