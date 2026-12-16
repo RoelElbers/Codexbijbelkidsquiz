@@ -380,6 +380,8 @@ Meervoud of exemplaar van het boek: bijbels (kleine letter), bijv.
 - Een bereik van verzen of hoofdstukken schrijf je met een gewoon streepje (-),
   niet met een lang streepje (–). Dat geldt zowel in bijbelplaatsen als in
   uitlegteksten. Voorbeelden: Galaten 2:11-13, Handelingen 13-14.
+- Jaartallen en tijden houden het lange streepje met spaties: 41 – 44 n.Chr.,
+  18.00 – 21.00 uur.
 - **Geen toelichting tussen haakjes**; wat het verhaal is, staat in de vraag of
   de uitleg.
 - Vragen over de Bijbel als geheel: `algemeen`.

@@ -3773,19 +3773,19 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus schrijft hoe gelovigen met elkaar om moeten gaan. Hij noemt drie dingen: goed zijn voor elkaar, met elkaar meeleven, en nog iets. Wat is dat derde?",
-            antwoorden: ["Elkaar vergeven, zoals God jou vergeven heeft", "Elkaar overtreffen in zoveel mogelijk goede daden", "Elkaar verbeteren", "Elkaar met rust laten"],
+            antwoorden: ["Elkaar vergeven, zoals God jou vergeven heeft", "Elkaar overtreffen in zoveel mogelijk goede daden", "Elkaar steeds wijzen op wat ze fout doen", "Elkaar zoveel mogelijk met rust laten"],
             correct: "Elkaar vergeven, zoals God jou vergeven heeft",
             bijbelplaats: "Efeziërs 4:32"
         },
         {
-            vraag: "Door wie krijgen we volgens Paulus vergeving van onze fouten?",
-            antwoorden: ["Door de keizer", "Door Jezus", "Door onszelf", "Door niemand"],
+            vraag: "Door wie krijgen we vergeving van onze zonden?",
+            antwoorden: ["Door Mozes", "Door Jezus", "Door Abraham", "Door de engelen"],
             correct: "Door Jezus",
             bijbelplaats: "Efeziërs 1:7"
         },
         {
             vraag: "Waarom koos God ons uit, schrijft Paulus?",
-            antwoorden: ["Omdat we het verdienden", "Omdat we sterk waren", "Omdat Hij ons liefheeft", "Omdat we er zelf om vroegen"],
+            antwoorden: ["Omdat we het verdienden", "Omdat we beter waren dan anderen", "Omdat Hij ons liefheeft", "Omdat we er zelf om vroegen"],
             correct: "Omdat Hij ons liefheeft",
             bijbelplaats: "Efeziërs 1:4-5"
         },
@@ -3793,13 +3793,15 @@ vragenData["Efeziërs"] = {
             vraag: "Wat raadt Paulus aan over boos zijn?",
             antwoorden: ["Doe niets verkeerds als je boos bent, en blijf niet boos tot de zon ondergaat", "Blijf net zo lang boos tot de ander toegeeft", "Doe gewoon iets vervelends terug", "Krop je boosheid op en hou je net zo lang in totdat je ontploft"],
             correct: "Doe niets verkeerds als je boos bent, en blijf niet boos tot de zon ondergaat",
-            bijbelplaats: "Efeziërs 4:26"
+            bijbelplaats: "Efeziërs 4:26 · Marcus 3:5",
+            uitleg: "Boos worden is niet altijd verkeerd: ook Jezus werd soms boos (Marcus 3:5). Maar laat je boosheid je niet tot iets slechts brengen, en maak het goed voordat de dag voorbij is."
         },
         {
-            vraag: "Wat zegt Paulus dat kinderen en hun ouders voor elkaar betekenen?",
+            vraag: "Paulus schrijft iets aan de kinderen en iets aan hun ouders. Wat vraagt hij van hen?",
             antwoorden: ["Kinderen luisteren naar hun ouders, en ouders zorgen liefdevol voor hen", "Kinderen mogen altijd zelf bepalen wat ze doen", "Ouders moeten hun kinderen vooral streng straffen", "Ouders bepalen echt alles en kinderen mogen nooit iets zelf beslissen"],
             correct: "Kinderen luisteren naar hun ouders, en ouders zorgen liefdevol voor hen",
-            bijbelplaats: "Efeziërs 6:1-4"
+            bijbelplaats: "Efeziërs 6:1-4",
+            uitleg: "Paulus spreekt de kinderen hier zelf aan. Zijn brief werd voorgelezen als de gemeente bij elkaar kwam, en de kinderen waren daar gewoon bij. Hij vraagt de kinderen om hun vader en moeder te eren. En hij vraagt de vaders om hun kinderen goed op te voeden en hun te leren wie de Heer is. Zo hebben ze allebei een taak tegenover elkaar."
         },
         {
             vraag: "Paulus schrijft dat gelovigen elkaar geen leugens moeten vertellen. Wat moet je in plaats daarvan doen?",
@@ -3809,19 +3811,19 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus zegt: leg je oude, verkeerde gewoonten af, net als oude kleren. Wat trek je daarvoor in de plaats aan?",
-            antwoorden: ["Een nieuw leven, zoals God het bedoeld heeft", "Precies dezelfde oude gewoonten weer", "Je trekt hele mooie nieuwe kleren aan", "Een kostuum om je te verkleden en je anders voor te doen"],
+            antwoorden: ["Een nieuw leven, zoals God het bedoeld heeft", "Precies dezelfde oude gewoonten weer", "Hele mooie nieuwe kleren", "Een kostuum om je te verkleden en je anders voor te doen"],
             correct: "Een nieuw leven, zoals God het bedoeld heeft",
             bijbelplaats: "Efeziërs 4:22-24"
         },
         {
-            vraag: "Wat raadt Paulus de gelovigen aan om samen te doen, vol dankbaarheid voor God?",
-            antwoorden: ["Samen zingen en God danken", "Samen mopperen en klagen", "Alleen aan onszelf denken", "Stil blijven en niets doen"],
-            correct: "Samen zingen en God danken",
-            bijbelplaats: "Efeziërs 5:19-20"
+            vraag: "Paulus schrijft dat de gelovigen vol mogen zijn van Gods Geest. Wat mogen ze dan samen doen?",
+            antwoorden: ["Samen zingen voor God, met psalmen en liederen", "Samen mopperen en klagen", "Samen ruzie maken over wie er gelijk heeft", "Samen stil zitten en niets doen"],
+            correct: "Samen zingen voor God, met psalmen en liederen",
+            bijbelplaats: "Efeziërs 5:18-19"
         },
         {
-            vraag: "Paulus zegt dat gelovigen samen moeten opgroeien naar het voorbeeld van één iemand. Naar wiens voorbeeld?",
-            antwoorden: ["De koning", "Christus", "Paulus zelf", "De sterkste mens"],
+            vraag: "Paulus zegt dat gelovigen samen moeten opgroeien naar het voorbeeld van één iemand. Wie is dat?",
+            antwoorden: ["Johannes de Doper", "Christus", "Paulus zelf", "Koning David"],
             correct: "Christus",
             bijbelplaats: "Efeziërs 4:13"
         },
@@ -3833,7 +3835,7 @@ vragenData["Efeziërs"] = {
         },
         {
             vraag: "Paulus schrijft dat we gered zijn \"uit genade\". Wat betekent dat?",
-            antwoorden: ["Het is een geschenk van God; je kunt het niet zelf verdienen", "Je moet er je hele leven lang heel erg hard voor blijven werken", "Alleen heel sterke mensen worden gered", "Je moet er veel geld voor betalen"],
+            antwoorden: ["Het is een geschenk van God; je kunt het niet zelf verdienen", "Je moet er je hele leven lang heel erg hard voor blijven werken", "Alleen wie nooit iets fout doet, wordt gered", "Je moet er veel geld voor betalen"],
             correct: "Het is een geschenk van God; je kunt het niet zelf verdienen",
             bijbelplaats: "Efeziërs 2:8-9"
         }
