@@ -3580,19 +3580,19 @@ vragenData["Galaten"] = {
     ],
     advanced: [
         {
-            vraag: "Paulus vat de hele wet samen in één gebod. Welk gebod is dat volgens hem?",
+            vraag: "Paulus vat de hele wet samen in één gebod. Welk gebod is dat?",
             antwoorden: ["Heb je naaste lief als jezelf", "Houd je precies aan alle regels en feesten", "Breng elke dag een offer", "Ken de hele wet uit je hoofd"],
             correct: "Heb je naaste lief als jezelf",
             bijbelplaats: "Galaten 5:14"
         },
         {
             vraag: "Paulus schrijft iets opvallends over zijn eigen leven: hij zegt dat hij eigenlijk niet meer zelf leeft. Wat bedoelt hij daarmee?",
-            antwoorden: ["Christus leeft in hem; zijn oude leven ging met Christus mee het kruis op", "Hij bedoelt dat hij zich sindsdien precies aan alle regels van de wet houdt", "Hij is oud geworden en denkt dat hij niet lang meer te leven heeft", "Hij leeft alleen nog voor zijn werk en heeft weinig tijd meer voor iets anders"],
+            antwoorden: ["Christus leeft in hem; zijn oude leven ging met Christus mee het kruis op", "Hij woont niet meer op zichzelf, maar trekt rond en logeert bij andere gelovigen", "Hij is oud geworden en denkt dat hij niet lang meer te leven heeft", "Hij leeft alleen nog voor zijn werk en heeft weinig tijd meer voor iets anders"],
             correct: "Christus leeft in hem; zijn oude leven ging met Christus mee het kruis op",
             bijbelplaats: "Galaten 2:20"
         },
         {
-            vraag: "Paulus gebruikt het beeld van zaaien en oogsten. Wat bedoelt hij ongeveer?",
+            vraag: "Paulus gebruikt het beeld van zaaien en oogsten. Wat bedoelt hij daarmee?",
             antwoorden: ["Wat je doet, heeft gevolgen; doe daarom het goede", "Je moet vooral in het juiste seizoen zaaien en oogsten", "Als je veel oogst, kun je veel eten", "Iedere gelovige moet een eigen moestuin hebben"],
             correct: "Wat je doet, heeft gevolgen; doe daarom het goede",
             bijbelplaats: "Galaten 6:7-9"
@@ -3604,54 +3604,57 @@ vragenData["Galaten"] = {
             bijbelplaats: "Galaten 6:9"
         },
         {
-            vraag: "In Antiochië at Petrus eerst gewoon samen met niet-Joodse gelovigen. Toen er andere Joodse gelovigen kwamen, trok hij zich terug en at hij niet meer met hen. Wat deed Paulus toen?",
+            vraag: "In Antiochië at Petrus eerst gewoon samen met niet-Joodse gelovigen. Toen er Joodse gelovigen uit Jeruzalem kwamen, trok hij zich terug en at hij niet meer met de niet-Joden. Wat deed Paulus toen?",
             antwoorden: ["Hij sprak Petrus er openlijk op aan", "Hij zei niets, omdat Petrus eerder apostel was geworden dan hij", "Hij besloot voortaan zelf ook niet meer met niet-Joden te eten", "Hij vertrok uit Antiochië om verdere ruzie te voorkomen"],
             correct: "Hij sprak Petrus er openlijk op aan",
-            bijbelplaats: "Galaten 2:11-14"
+            bijbelplaats: "Galaten 2:11-14 · Handelingen 10:28",
+            uitleg: "Veel Joden aten niet samen met niet-Joden, omdat die zich niet hielden aan de Joodse regels over eten. Petrus wist al dat God geen onderscheid maakt tussen mensen (Handelingen 10:28). Toch trok hij zich terug, omdat hij bang was voor mensen die vonden dat een Jood niet met niet-Joden mocht eten. Zo leek het alsof de niet-Joodse gelovigen er niet echt bij hoorden. Daarom sprak Paulus hem erop aan, waar iedereen bij was."
         },
         {
             vraag: "Paulus had de Galaten geleerd dat je door geloof in Jezus bij God mag horen. Maar daarna kwamen er leraren die zeiden dat geloven in Jezus niet genoeg was: je moest je óók aan de Joodse wet houden. Hoe reageerde Paulus daarop?",
-            antwoorden: ["Hij was er streng op tegen: er is maar één echt evangelie", "Hij vond het prima; iedereen mocht daar zelf over beslissen", "Hij wist niet zeker welke boodschap de juiste was", "Hij vond dat de Galaten beide manieren maar moesten proberen"],
-            correct: "Hij was er streng op tegen: er is maar één echt evangelie",
-            bijbelplaats: "Galaten 1:6-7",
+            antwoorden: ["Hij was er fel op tegen: er is maar één echt evangelie", "Hij vond het prima; iedereen mocht daar zelf over beslissen", "Hij wist niet zeker welke boodschap de juiste was", "Hij vond dat de Galaten beide manieren maar moesten proberen"],
+            correct: "Hij was er fel op tegen: er is maar één echt evangelie",
+            bijbelplaats: "Galaten 1:6-7 · Galaten 2:21",
             uitleg: "Er waren leraren naar Galatië gekomen die zeiden: geloven in Jezus is mooi, maar niet genoeg. Wie geen Jood was, moest zich ook laten besnijden en volgens de wet van Mozes gaan leven om echt bij God te horen. Paulus noemt dat een ander evangelie en wijst het scherp af. Als dat nodig zou zijn, dan zou wat Jezus heeft gedaan niet genoeg zijn."
         },
         {
             vraag: "Abraham vertrouwde op God, en daarom zag God hem als rechtvaardig. Wat leert Paulus daaruit?",
-            antwoorden: ["Wie gelooft zoals Abraham, is een kind van God", "Wie bij God wil horen, moet eerst van huis weggaan, net als Abraham", "Vooral de nakomelingen van Abraham zijn kinderen van God", "God zag Abraham als rechtvaardig omdat hij nooit iets verkeerd deed"],
-            correct: "Wie gelooft zoals Abraham, is een kind van God",
-            bijbelplaats: "Galaten 3:6-7, 26"
+            antwoorden: ["Wie gelooft zoals Abraham, is een echt kind van Abraham", "Wie bij God wil horen, moet eerst van huis weggaan, net als Abraham", "Alleen wie van Abraham afstamt, is een echt kind van Abraham", "God zag Abraham als rechtvaardig omdat hij nooit iets verkeerd deed"],
+            correct: "Wie gelooft zoals Abraham, is een echt kind van Abraham",
+            bijbelplaats: "Galaten 3:6-9",
+            uitleg: "Paulus bedoelt: wie gelooft, hoort bij de familie van Abraham, ook als hij geen Jood is. God had Abraham beloofd dat alle volken door hem gezegend zouden worden (Galaten 3:8). Die belofte geldt dus voor iedereen die gelooft."
         },
         {
-            vraag: "Paulus schrijft dat God Zijn Zoon stuurde toen de tijd er rijp voor was. Hoe kwam Gods Zoon volgens hem in de wereld?",
+            vraag: "Paulus schrijft dat God Zijn Zoon stuurde toen de tijd er rijp voor was. Hoe kwam Gods Zoon in de wereld?",
             antwoorden: ["Geboren uit een vrouw en onder de wet, zoals ieder Joods kind", "Geboren in het paleis van de koning, met alle eer die daarbij hoort", "Als een profeet die pas als volwassene voor het eerst optrad", "Als een engel die vanuit de hemel neerdaalde"],
             correct: "Geboren uit een vrouw en onder de wet, zoals ieder Joods kind",
             bijbelplaats: "Galaten 4:4"
         },
         {
-            vraag: "Wat is belangrijker dan alle regels, zegt Paulus — waar draait het echt om?",
-            antwoorden: ["Geloof dat zich laat zien in liefde", "Hoeveel kennis je verzamelt", "Hoe sterk en machtig je bent", "Uit welk land of volk je komt"],
+            vraag: "Voor wie bij Christus Jezus hoort, is één ding echt belangrijk, schrijft Paulus. Wat is dat?",
+            antwoorden: ["Geloof dat zich laat zien in liefde", "Hoeveel kennis je verzamelt", "Wat andere mensen van je vinden", "Uit welk land of volk je komt"],
             correct: "Geloof dat zich laat zien in liefde",
             bijbelplaats: "Galaten 5:6",
             uitleg: "Paulus schrijft dit over de vraag of niet-Joodse gelovigen besneden moesten worden. De besnijdenis was het teken waarmee Joodse jongens bij het verbond van God met Abraham gingen horen (Genesis 17). Paulus zegt: daar gaat het niet om. Het gaat om geloof dat zich laat zien in liefde."
         },
         {
-            vraag: "Paulus zegt dat je je kunt laten leiden door de Geest, óf door je eigen verkeerde verlangens. Wat raadt hij aan?",
-            antwoorden: ["Doe altijd wat je zelf wilt", "Laat je leiden door de Geest", "Doe gewoon wat iedereen ook doet", "Denk nergens over na"],
+            vraag: "Paulus schrijft wat helpt om niet toe te geven aan je eigen verkeerde verlangens. Wat raadt hij aan?",
+            antwoorden: ["Doe extra je best om alle geboden van Mozes te houden", "Laat je leiden door de Geest", "Ga zo weinig mogelijk met andere mensen om", "Probeer er gewoon niet meer aan te denken"],
             correct: "Laat je leiden door de Geest",
             bijbelplaats: "Galaten 5:16"
         },
         {
-            vraag: "Als iemand een fout maakt, hoe moet je hem volgens Paulus weer op weg helpen?",
-            antwoorden: ["Hard en streng", "Vriendelijk en zachtmoedig", "Door hem uit te lachen", "Door hem te negeren"],
-            correct: "Vriendelijk en zachtmoedig",
+            vraag: "Als iemand een fout maakt, hoe moet je hem dan weer op weg helpen?",
+            antwoorden: ["Door hem flink toe te spreken, zodat hij het niet nog eens doet", "Door hem met vriendelijkheid en zachtmoedigheid te helpen", "Door hem een tijdje links te laten liggen, tot hij spijt krijgt", "Door het meteen aan iedereen in de gemeente te vertellen"],
+            correct: "Door hem met vriendelijkheid en zachtmoedigheid te helpen",
             bijbelplaats: "Galaten 6:1"
         },
         {
-            vraag: "Wat zegt Paulus over opscheppen — waar mag je volgens hem alleen trots op zijn?",
-            antwoorden: ["Op je eigen kracht", "Op je eigen slimheid", "Op wat Jezus voor ons heeft gedaan", "Op alle goede daden die je zelf hebt gedaan"],
-            correct: "Op wat Jezus voor ons heeft gedaan",
-            bijbelplaats: "Galaten 6:14"
+            vraag: "Paulus wil nergens over opscheppen, op één ding na. Waar wil hij wél trots op zijn?",
+            antwoorden: ["Op zijn eigen kracht", "Op zijn eigen slimheid", "Op het kruis van Jezus", "Op alle goede daden die hij zelf had gedaan"],
+            correct: "Op het kruis van Jezus",
+            bijbelplaats: "Galaten 6:14",
+            uitleg: "Een kruis was in die tijd iets om je diep voor te schamen: zo strafte Rome misdadigers en opstandelingen. Toch wil Paulus alleen op het kruis van Jezus trots zijn, omdat Jezus daar Zijn leven gaf om de mensen te redden."
         }
     ],
     expert: [
