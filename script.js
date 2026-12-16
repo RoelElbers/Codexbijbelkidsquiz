@@ -4092,7 +4092,7 @@ vragenData["Efeziërs"] = {
 vragenData["Filippenzen"] = {
     beginner: [
         {
-            vraag: "Paulus geeft raad over waar je je gedachten mee vult. Waar moet je volgens hem aan blijven denken?",
+            vraag: "Paulus geeft raad over waar je je gedachten mee vult. Waar moet je aan blijven denken?",
             antwoorden: ["Aan alles wat waar, mooi en goed is", "Alleen aan je eigen problemen", "Alleen aan wat er morgen gebeurt", "Aan alles wat je zelf nog graag wilt hebben"],
             correct: "Aan alles wat waar, mooi en goed is",
             bijbelplaats: "Filippenzen 4:8"
@@ -4104,19 +4104,20 @@ vragenData["Filippenzen"] = {
             bijbelplaats: "Filippenzen 1:1"
         },
         {
-            vraag: "Met welk gevoel bidt Paulus telkens voor de gemeente in Filippi?",
-            antwoorden: ["Met blijdschap", "Met verdriet", "Met haast", "Met angst"],
-            correct: "Met blijdschap",
-            bijbelplaats: "Filippenzen 1:4"
+            vraag: "Paulus schrijft iets wat hij zo belangrijk vindt dat hij het meteen nog een keer zegt. Wat is dat?",
+            antwoorden: ["Wees altijd blij in de Heer", "Vergeet nooit te bidden", "Wees niet bang voor de toekomst", "Deel alles wat je hebt met elkaar"],
+            correct: "Wees altijd blij in de Heer",
+            bijbelplaats: "Filippenzen 4:4",
+            uitleg: "Paulus zit gevangen als hij dit schrijft. Toch loopt blijdschap als een rode draad door deze brief: de woorden blij en blijdschap komen er steeds in terug."
         },
         {
-            vraag: "Twee vrouwen in Filippi hadden onenigheid. Wat vraagt Paulus aan ze om te doen?",
+            vraag: "Twee vrouwen in Filippi hadden onenigheid. Wat vraagt Paulus hun?",
             antwoorden: ["Om het weer eens te worden", "Om de gemeente te verlaten", "Om voortaan niets meer tegen elkaar te zeggen", "Om te kiezen wie gelijk heeft"],
             correct: "Om het weer eens te worden",
             bijbelplaats: "Filippenzen 4:2"
         },
         {
-            vraag: "Paulus zegt dat de gelovigen mogen schijnen \"als lichten\". Waar doen zij dat volgens hem?",
+            vraag: "Paulus zegt dat de gelovigen mogen schijnen \"als lichten\". Waar doen zij dat?",
             antwoorden: ["In de wereld om hen heen", "Alleen in de kerk", "Alleen thuis, bij hun eigen familie", "Alleen op zondag"],
             correct: "In de wereld om hen heen",
             bijbelplaats: "Filippenzen 2:15"
@@ -4128,47 +4129,49 @@ vragenData["Filippenzen"] = {
             bijbelplaats: "Filippenzen 2:2"
         },
         {
-            vraag: "Hoe kun je volgens Paulus het beste naar een ander kijken?",
+            vraag: "Paulus schrijft hoe je naar een ander kunt kijken. Wat raadt hij aan?",
             antwoorden: ["De ander belangrijker vinden dan jezelf", "Jezelf altijd voorop zetten", "Vooral letten op de fouten van anderen", "Een ander zoveel mogelijk ontwijken"],
             correct: "De ander belangrijker vinden dan jezelf",
             bijbelplaats: "Filippenzen 2:3"
         },
         {
             vraag: "Wat belooft Paulus dat God zal doen voor de gelovigen?",
-            antwoorden: ["Geven wat je echt nodig hebt", "Al je wensen vervullen", "Je beroemd maken", "Je nooit laten werken"],
+            antwoorden: ["Geven wat je echt nodig hebt", "Al je wensen vervullen", "Je voor alle problemen behoeden", "Je nooit laten werken"],
             correct: "Geven wat je echt nodig hebt",
             bijbelplaats: "Filippenzen 4:19"
         },
         {
-            vraag: "Als je bidt in plaats van je zorgen te maken, wat waakt er dan volgens Paulus over je hart en je gedachten?",
+            vraag: "Als je bidt in plaats van je zorgen te maken, wat waakt er dan over je hart en je gedachten?",
             antwoorden: ["De vrede van God", "Een sterke muur", "Goede vrienden", "Veel geluk"],
             correct: "De vrede van God",
-            bijbelplaats: "Filippenzen 4:6-7"
+            bijbelplaats: "Filippenzen 4:6-7",
+            uitleg: "Paulus gebruikt hier een woord uit het leger: de vrede van God houdt de wacht bij je hart, zoals soldaten een stad bewaken. In Filippi woonden veel oud-soldaten van het Romeinse leger, dus dat beeld kenden de lezers goed."
         },
         {
-            vraag: "Paulus schrijft in zijn brief aan de Filippenzen dat élke knie voor Jezus zal buigen. Op welke plaatsen gebeurt dat volgens hem?",
+            vraag: "Paulus schrijft dat élke knie voor Jezus zal buigen. Op welke plaatsen gebeurt dat?",
             antwoorden: ["In de hemel, op de aarde én onder de aarde", "In Israël en Rome", "In alle grote steden van het Romeinse Rijk", "In Jeruzalem en Filippi"],
             correct: "In de hemel, op de aarde én onder de aarde",
             bijbelplaats: "Filippenzen 2:10"
         },
         {
             vraag: "Paulus schrijft dat hij met alles kan omgaan, of hij nu veel heeft of weinig, omdat iemand hem de kracht geeft. Wie geeft hem die kracht?",
-            antwoorden: ["Christus", "De keizer", "Zijn vrienden in Filippi", "De engelen"],
+            antwoorden: ["Christus", "Hijzelf, met zijn eigen wilskracht", "Zijn vrienden in Filippi", "De engelen"],
             correct: "Christus",
             bijbelplaats: "Filippenzen 4:12-13",
             uitleg: "Paulus zit gevangen als hij dit schrijft. Hij weet wat het is om honger te hebben, en ook wat het is om meer dan genoeg te hebben. Door Christus kan hij het allemaal aan en blijft hij tevreden. Het gaat dus niet om alles kunnen wat je wilt, maar om sterk blijven in alles wat er gebeurt."
         },
         {
             vraag: "Hoe wil Paulus dat de gelovigen bekendstaan bij alle mensen om hen heen?",
-            antwoorden: ["Als vriendelijke mensen", "Als machtige mensen", "Als sterke mensen", "Als slimme mensen"],
+            antwoorden: ["Als vriendelijke mensen", "Als mensen die altijd gelijk willen hebben", "Als mensen die heel streng leven", "Als mensen die alles beter weten"],
             correct: "Als vriendelijke mensen",
             bijbelplaats: "Filippenzen 4:5"
         },
         {
-            vraag: "Paulus schrijft over de medewerkers die hem geholpen hebben. Waar staan hun namen volgens hem opgeschreven?",
+            vraag: "Paulus schrijft over de medewerkers die hem geholpen hebben. Waar staan hun namen opgeschreven?",
             antwoorden: ["In het boek van het leven", "Op een gedenksteen in de tempel", "In de brief aan de Romeinen", "Op de poort van de stad"],
             correct: "In het boek van het leven",
-            bijbelplaats: "Filippenzen 4:3"
+            bijbelplaats: "Filippenzen 4:3 · Openbaring 3:5",
+            uitleg: "Het boek van het leven is een beeld voor Gods lijst van iedereen die bij Hem hoort. Het komt ook voor in het boek Openbaring. Paulus zegt dus: deze mensen horen bij God."
         },
         {
             vraag: "Paulus vertelt waar hij voor bidt: hij hoopt dat één ding bij de gelovigen steeds groter wordt. Wat hoopt hij dat er groeit?",
@@ -4177,7 +4180,7 @@ vragenData["Filippenzen"] = {
             bijbelplaats: "Filippenzen 1:9"
         },
         {
-            vraag: "Paulus schrijft in zijn brief aan de Filippenzen een korte, bemoedigende zin over waar de Heer is. Wat schrijft hij?",
+            vraag: "Paulus schrijft een korte, bemoedigende zin over waar de Heer is. Wat schrijft hij?",
             antwoorden: ["De Heer is dichtbij", "De Heer is ver weg", "De Heer is alleen in de tempel", "De Heer woont in Jeruzalem"],
             correct: "De Heer is dichtbij",
             bijbelplaats: "Filippenzen 4:5"
