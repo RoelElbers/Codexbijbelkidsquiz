@@ -4311,12 +4311,12 @@ vragenData["Filippenzen"] = {
         },
         {
             vraag: "Paulus twijfelt tussen twee dingen die allebei goed zijn. Tussen welke twee dingen twijfelt hij?",
-            antwoorden: ["Blijven leven om te helpen, óf bij Christus zijn", "Naar Rome of naar Jeruzalem", "De gemeente bezoeken óf in de gevangenis blijven", "Werken of rusten"],
-            correct: "Blijven leven om te helpen, óf bij Christus zijn",
+            antwoorden: ["Blijven leven om te helpen, of bij Christus zijn", "Naar Rome of naar Jeruzalem", "De gemeente bezoeken of in de gevangenis blijven", "Werken of rusten"],
+            correct: "Blijven leven om te helpen, of bij Christus zijn",
             bijbelplaats: "Filippenzen 1:23-24"
         },
         {
-            vraag: "Wie noemt Paulus aan het begin van de brief aan de Filippenzen als mede-afzender?",
+            vraag: "Wie noemt Paulus aan het begin van de brief aan de Filippenzen als medeafzender?",
             antwoorden: ["Timoteüs", "Petrus", "Lucas", "Marcus"],
             correct: "Timoteüs",
             bijbelplaats: "Filippenzen 1:1"
@@ -4348,8 +4348,8 @@ vragenData["Filippenzen"] = {
         },
         {
             vraag: "Hoe noemt Paulus de Filippenzen liefkozend, als beeld van hoe trots en blij hij met hen is?",
-            antwoorden: ["Zijn blijdschap en erekrans", "Zijn leerlingen", "Zijn allerkostbaarste bezit op deze aarde", "Zijn schapen"],
-            correct: "Zijn blijdschap en erekrans",
+            antwoorden: ["Als zijn blijdschap en erekrans", "Als zijn leerlingen", "Als zijn allerkostbaarste bezit op deze aarde", "Als zijn schapen"],
+            correct: "Als zijn blijdschap en erekrans",
             bijbelplaats: "Filippenzen 4:1"
         },
         {
