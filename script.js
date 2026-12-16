@@ -3675,8 +3675,8 @@ vragenData["Galaten"] = {
             vraag: "In Antiochië trok Petrus zich terug van de maaltijden met niet-Joodse gelovigen, en de andere Joodse gelovigen deden mee. Paulus schrijft dat zelfs zijn eigen reisgenoot zich liet meeslepen. Wie was dat?",
             antwoorden: ["Barnabas", "Titus", "Timoteüs", "Silas"],
             correct: "Barnabas",
-            bijbelplaats: "Galaten 2:11-13 · Handelingen 13:2; 15:40",
-            uitleg: "Barnabas was de eerste reisgenoot van Paulus. Samen hadden ze het goede nieuws juist aan niet-Joden gebracht (Handelingen 13–14). Dat uitgerekend Barnabas nu niet meer met hen at, had Paulus niet verwacht. Daarom schrijft hij: zelfs Barnabas liet zich meeslepen. Silas en Timoteüs reisden pas later met Paulus mee."
+            bijbelplaats: "Galaten 2:3, 11-13 · Handelingen 13-14; 15:40; 16:1-3",
+            uitleg: "Barnabas was de eerste reisgenoot van Paulus. Samen hadden ze het goede nieuws juist aan niet-Joden gebracht (Handelingen 13–14). Dat uitgerekend Barnabas nu niet meer met hen at, had Paulus niet verwacht. Daarom schrijft hij: zelfs Barnabas liet zich meeslepen. Silas en Timoteüs reisden pas later met Paulus mee. Titus reisde toen wel al met hem mee, maar hij was zelf geen Jood (Galaten 2:3). Voor hem was er dus geen reden om zich af te zonderen."
         },
         {
             vraag: "Paulus vraagt verbaasd: \"Wie heeft jullie betoverd?\" Waarom is hij zo verbaasd?",
@@ -3702,7 +3702,7 @@ vragenData["Galaten"] = {
             antwoorden: ["Nu Christus er was, had de wet zijn taak als oppasser vervuld", "De wet werd juist nog veel strenger dan daarvoor", "De wet verdween, en niemand hoefde meer iets goeds te doen", "De wet ging voortaan alleen nog over eten en drinken"],
             correct: "Nu Christus er was, had de wet zijn taak als oppasser vervuld",
             bijbelplaats: "Galaten 3:24-25",
-            uitleg: "Paulus gebruikt het woord 'paidagogos'. Zo heette in die tijd een vertrouwde slaaf, vaak een ontwikkelde man, die op de zoons van een rijke familie lette. Hij bracht ze naar school en hield hun gedrag in de gaten, tot ze volwassen waren. Ons woord 'pedagoog' komt ervan. Zo heeft de wet de mensen begeleid, tot Christus kwam."
+            uitleg: "Paulus gebruikt het woord 'paidagōgos'. Zo heette in die tijd een vertrouwde slaaf, vaak een ontwikkelde man, die op de zoons van een rijke familie lette. Hij bracht ze naar school en hield hun gedrag in de gaten, tot ze volwassen waren. Ons woord 'pedagoog' komt ervan. Zo heeft de wet de mensen begeleid, tot Christus kwam."
         },
         {
             vraag: "God zond de Geest van Zijn Zoon in ons hart. Wat roept die Geest?",
