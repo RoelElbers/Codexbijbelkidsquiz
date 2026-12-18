@@ -4710,7 +4710,7 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "Wat schrijft 2 Timoteüs over de Schrift?",
             antwoorden: ["Ze is door God geïnspireerd en nuttig om van te leren", "Ze is door wijze mensen bedacht en mooi om te lezen", "Ze is door engelen geschreven en moeilijk te snappen", "Ze is door koningen bewaard en alleen voor priesters"],
             correct: "Ze is door God geïnspireerd en nuttig om van te leren",
-            bijbelplaats: "2 Timoteüs 3:16",
+            bijbelplaats: "2 Timoteüs 3:15-16",
             uitleg: "Het woord dat hier met \"geïnspireerd\" vertaald wordt, betekent letterlijk: door God ingeademd. Paulus bedoelt hier de heilige boeken die Timoteüs al van kinds af aan kende, wat wij nu het Oude Testament noemen."
         },
         {
@@ -4804,13 +4804,13 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "1 Timoteüs 1:1-2 · 2 Timoteüs 1:1-2 · Titus 1:1-4"
         },
         {
-            vraag: "Waaraan moet Timoteüs volgens Paulus vasthouden, wat hij van jongs af aan kent?",
+            vraag: "Timoteüs kent iets al van jongs af aan, en Paulus schrijft dat hij eraan moet vasthouden. Wat is dat?",
             antwoorden: ["De heilige Schrift", "De wetten van Rome", "De verhalen van zijn vrienden", "De liederen van de tempel"],
             correct: "De heilige Schrift",
             bijbelplaats: "2 Timoteüs 3:14-15"
         },
         {
-            vraag: "Hoe moet Titus volgens Paulus de mensen het goede leren?",
+            vraag: "Hoe moet Titus de mensen het goede leren?",
             antwoorden: ["Door zelf het goede voorbeeld te geven", "Door hun strenge regels op te leggen", "Door veel te preken over de wet", "Door alleen de besten les te geven"],
             correct: "Door zelf het goede voorbeeld te geven",
             bijbelplaats: "Titus 2:7"
@@ -4822,13 +4822,13 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "1 Timoteüs 6:12"
         },
         {
-            vraag: "Waarop moeten rijke mensen volgens Paulus hun hoop stellen?",
+            vraag: "Paulus schrijft waarop rijke mensen hun hoop moeten stellen. Waarop is dat?",
             antwoorden: ["Op God", "Op hun rijkdom", "Op hun eigen verstand", "Op invloedrijke mensen"],
             correct: "Op God",
             bijbelplaats: "1 Timoteüs 6:17"
         },
         {
-            vraag: "Hoe moet een leider van de gemeente volgens Paulus zijn?",
+            vraag: "Paulus schrijft hoe een leider van de gemeente moet zijn. Hoe is dat?",
             antwoorden: ["Gastvrij, beheerst en vriendelijk", "Streng en gevreesd, zodat niemand tegenspreekt", "Altijd vrolijk en grappig, zodat iedereen hem aardig vindt", "Slim en gehaaid, altijd op zijn voordeel uit"],
             correct: "Gastvrij, beheerst en vriendelijk",
             bijbelplaats: "1 Timoteüs 3:2-3"
@@ -4853,16 +4853,18 @@ vragenData["Timoteüs & Titus"] = {
             uitleg: "Bezonnen zijn betekent: rustig nadenken voordat je iets zegt of doet, en je niet laten meeslepen door angst of boosheid. Het Griekse woord dat Paulus gebruikt, heeft te maken met een helder en gezond verstand. In sommige vertalingen staat hier daarom \"zelfbeheersing\" of \"gematigdheid\". Paulus moedigt Timoteüs aan om zich niet door angst te laten tegenhouden: God geeft hem kracht, liefde en bezonnenheid om zijn taak te doen."
         },
         {
-            vraag: "Waarvoor moet Timoteüs zich volgens Paulus niet schamen?",
+            vraag: "Waarvoor moet Timoteüs zich niet schamen?",
             antwoorden: ["Voor het getuigenis over Jezus", "Voor zijn eenvoudige afkomst", "Voor zijn gebrek aan kennis", "Voor de spot van anderen"],
             correct: "Voor het getuigenis over Jezus",
-            bijbelplaats: "2 Timoteüs 1:8"
+            bijbelplaats: "2 Timoteüs 1:8",
+            uitleg: "Paulus voegt er meteen aan toe: schaam je ook niet voor mij. Paulus zat toen gevangen, en niet iedereen durfde nog bij hem te horen."
         },
         {
             vraag: "Welke \"betrouwbare uitspraak\" geeft Paulus door — waarvoor kwam Christus in de wereld?",
             antwoorden: ["Om zondaars te redden", "Om de Romeinen uit het land te verdrijven", "Om de tempel te bouwen", "Om regels te geven"],
             correct: "Om zondaars te redden",
-            bijbelplaats: "1 Timoteüs 1:15"
+            bijbelplaats: "1 Timoteüs 1:15",
+            uitleg: "Paulus voegt eraan toe: en de grootste van die zondaars ben ik. Hij vond zichzelf niet beter dan een ander. Juist daarom wist hij hoe groot Gods genade is."
         },
         {
             vraag: "Op welk eiland had Paulus Titus achtergelaten om de gemeenten te helpen?",
@@ -4877,7 +4879,7 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "Titus 3:5"
         },
         {
-            vraag: "Paulus schrijft dat hij in boeien zit, maar dat Gods woord niet geboeid is. Wat waren boeien?",
+            vraag: "Paulus schrijft aan Timoteüs dat hij in boeien zit. Wat waren boeien?",
             antwoorden: ["Kettingen of banden waarmee een gevangene werd vastgemaakt", "Dikke touwen waarmee schepen werden vastgelegd", "De houten balken van een cel", "De zegels waarmee een gevangenis werd afgesloten"],
             correct: "Kettingen of banden waarmee een gevangene werd vastgemaakt",
             bijbelplaats: "2 Timoteüs 2:9"
