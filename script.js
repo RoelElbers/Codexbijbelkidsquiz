@@ -5978,7 +5978,7 @@ vragenData["Petrus & Judas"] = {
             uitleg: "Deze Judas is niet Judas Iskariot, die Jezus verraadde. Aan het begin van zijn brief noemt hij zich \"een dienaar van Jezus Christus en een broer van Jakobus\"."
         },
         {
-            vraag: "Petrus noemt de gelovigen samen een huis van levende stenen. Wie is de belangrijkste steen, de hoeksteen?",
+            vraag: "Petrus vergelijkt de gelovigen samen met een huis van God. Wie is de belangrijkste steen, de hoeksteen?",
             antwoorden: ["Jezus", "Petrus", "Mozes", "Abraham"],
             correct: "Jezus",
             bijbelplaats: "1 Petrus 2:4-6 · Matteüs 16:18",
@@ -6031,7 +6031,7 @@ vragenData["Petrus & Judas"] = {
             antwoorden: ["Goud", "Zilver", "IJzer", "Edelstenen"],
             correct: "Goud",
             bijbelplaats: "1 Petrus 1:7",
-            uitleg: "Goud werd sterk verhit om het te zuiveren. Onzuiverheden konden daardoor worden verwijderd. Petrus gebruikt dat als beeld: moeilijke tijden kunnen laten zien hoe sterk en echt je geloof is. En volgens Petrus is geloof uiteindelijk zelfs kostbaarder dan goud."
+            uitleg: "Goud werd sterk verhit om het te zuiveren. Onzuiverheden konden daardoor worden verwijderd. Petrus gebruikt dat als beeld: moeilijke tijden kunnen laten zien hoe sterk en echt je geloof is. Petrus schrijft zelfs dat geloof kostbaarder is dan goud."
         },
         {
             vraag: "Petrus noemt de gelovigen \"vreemdelingen en bijwoners\". Wat is een bijwoner?",
@@ -6057,19 +6057,20 @@ vragenData["Petrus & Judas"] = {
             uitleg: "Een leeuw was een van de gevaarlijkste roofdieren die men in de wereld van Petrus kende. Zijn gebrul draagt onder gunstige omstandigheden zo'n acht kilometer ver: daarmee laat hij horen dat dit zijn gebied is, en wie het hoort schrikt. Petrus kiest dat dreigende beeld met opzet voor de duivel, maar hij laat het er niet bij. Blijf nuchter en waakzaam, schrijft hij, en bied weerstand: gebrul is nog geen sprong. Je hoeft het ook niet alleen te doen. Een paar zinnen verder belooft Petrus dat God zelf je sterk en standvastig zal maken. In zijn brief zegt Jakobus het nog korter: verzet je tegen de duivel, en hij vlucht van je weg."
         },
         {
-            vraag: "Waar kijken de gelovigen volgens Petrus naar uit, waar alles goed en eerlijk zal zijn?",
+            vraag: "In zijn tweede brief schrijft Petrus waar de gelovigen naar uitkijken: een plek waar alles goed en eerlijk zal zijn. Wat is dat?",
             antwoorden: ["Een nieuwe hemel en een nieuwe aarde", "Een sterke stad met hoge muren", "Een groot, vruchtbaar land", "Een rustig eiland in zee"],
             correct: "Een nieuwe hemel en een nieuwe aarde",
-            bijbelplaats: "2 Petrus 3:13"
+            bijbelplaats: "2 Petrus 3:13 · Jesaja 65:17 · Openbaring 21:1",
+            uitleg: "Petrus denkt hier aan een belofte uit de profeet Jesaja. Ook het laatste boek van de Bijbel, Openbaring, eindigt met een nieuwe hemel en een nieuwe aarde."
         },
         {
-            vraag: "Petrus schrijft dat God geduldig is met de mensen. Wat wil God volgens hem bereiken?",
+            vraag: "Petrus schrijft dat God geduldig is met de mensen. Wat wil God daarmee bereiken?",
             antwoorden: ["Dat niemand verloren gaat en iedereen tot inkeer komt", "Dat de dwaalleraars zichzelf verraden", "Dat de gelovigen leren wachten", "Dat de wereld nog een tijd rustig blijft"],
             correct: "Dat niemand verloren gaat en iedereen tot inkeer komt",
             bijbelplaats: "2 Petrus 3:9"
         },
         {
-            vraag: "Petrus zegt: heb elkaar vurig lief, want de liefde bedekt iets. Wat bedekt de liefde volgens hem?",
+            vraag: "Petrus zegt: heb elkaar vurig lief, want de liefde bedekt iets. Wat bedekt de liefde?",
             antwoorden: ["Veel zonden", "Helemaal niets", "Alleen kleine foutjes", "Alleen je eigen fouten"],
             correct: "Veel zonden",
             bijbelplaats: "1 Petrus 4:8",
@@ -6107,7 +6108,7 @@ vragenData["Petrus & Judas"] = {
             bijbelplaats: "1 Petrus 3:9"
         },
         {
-            vraag: "Petrus schrijft dat gelovigen niet met goud of zilver zijn vrijgekocht. Wat was volgens hem veel kostbaarder?",
+            vraag: "Petrus schrijft dat gelovigen niet met goud of zilver zijn vrijgekocht. Wat was veel kostbaarder?",
             antwoorden: ["Het kostbare bloed van Christus, als van een lam zonder gebrek", "De schatten van de tempel", "De wijsheid van de priesters", "De rijkdom van koningen"],
             correct: "Het kostbare bloed van Christus, als van een lam zonder gebrek",
             bijbelplaats: "1 Petrus 1:18-19 · Exodus 12:5",
@@ -6129,10 +6130,11 @@ vragenData["Petrus & Judas"] = {
             vraag: "Petrus zegt: verlang naar het zuivere woord van God, net zoals een pasgeboren baby ergens naar verlangt. Waar verlangt die baby naar?",
             antwoorden: ["Melk", "Speelgoed", "Slaap", "Muziek"],
             correct: "Melk",
-            bijbelplaats: "1 Petrus 2:2"
+            bijbelplaats: "1 Petrus 2:2",
+            uitleg: "Een baby kan niet zonder melk, en zo kun jij niet zonder Gods woord. In Hebreeën betekent melk juist dat je nog niet verder bent. Petrus gebruikt hetzelfde beeld dus op een heel andere manier."
         },
         {
-            vraag: "Judas vergelijkt mensen die mooie praatjes hebben maar niets goeds doen met bomen. Wat hebben die bomen volgens hem niet?",
+            vraag: "Judas vergelijkt mensen die mooie praatjes hebben maar niets goeds doen met bomen. Wat hebben die bomen niet?",
             antwoorden: ["Vruchten", "Bladeren", "Vogelnestjes", "Schaduw"],
             correct: "Vruchten",
             bijbelplaats: "Judas 12"
@@ -6153,7 +6155,8 @@ vragenData["Petrus & Judas"] = {
             vraag: "Petrus schrijft dat je een gave van God in bruikleen hebt, zoals een goede beheerder. Wat betekent dat?",
             antwoorden: ["Je gebruikt hem om anderen te dienen", "Je mag hem houden omdat je hem verdiend hebt", "Je bewaart hem tot je volwassen bent", "Je laat ermee zien dat je beter bent dan anderen"],
             correct: "Je gebruikt hem om anderen te dienen",
-            bijbelplaats: "1 Petrus 4:10"
+            bijbelplaats: "1 Petrus 4:10",
+            uitleg: "Een beheerder zorgde voor het bezit van iemand anders. Zo zijn ook je talenten niet alleen van jou: je krijgt ze van God, om er anderen mee te helpen."
         }
     ],
     expert: [
