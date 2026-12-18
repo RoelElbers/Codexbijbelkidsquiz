@@ -5454,7 +5454,7 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 10:36"
         },
         {
-            vraag: "Hebreeën noemt iets zonder wat het onmogelijk is God te behagen. Wat is dat?",
+            vraag: "Hebreeën noemt iets waarzonder het onmogelijk is God te behagen. Wat is dat?",
             antwoorden: ["Geloof", "Een goede afkomst", "Kracht", "Wijsheid"],
             correct: "Geloof",
             bijbelplaats: "Hebreeën 11:6"
@@ -5628,16 +5628,18 @@ vragenData["Hebreeën"] = {
             vraag: "Wat is bijzonder aan de brief aan de Hebreeën?",
             antwoorden: ["Hij noemt nergens wie hem geschreven heeft", "Hij is het kortste Bijbelboek", "Hij noemt Jezus nergens", "Het is de langste brief uit de Bijbel"],
             correct: "Hij noemt nergens wie hem geschreven heeft",
-            bijbelplaats: "algemeen"
+            bijbelplaats: "algemeen",
+            uitleg: "In veel oude bijbels heet hij \"de brief van Paulus aan de Hebreeën\". Toch stond dat al in de eerste eeuwen niet vast: sommigen dachten aan Barnabas of Apollos. De kerkvader Origenes schreef: wie de brief geschreven heeft, weet alleen God."
         },
         {
             vraag: "Waarmee vergelijkt Hebreeën de hoop die wij hebben, omdat die ons stevig vasthoudt zodat we niet wegdrijven?",
             antwoorden: ["Een anker", "Een ketting", "Een muur", "Een berg"],
             correct: "Een anker",
-            bijbelplaats: "Hebreeën 6:19"
+            bijbelplaats: "Hebreeën 6:19",
+            uitleg: "Een anker houdt een schip op zijn plaats, ook als het stormt. Voor de eerste christenen werd het anker daarom een geliefd teken van hoop. Je vindt het nog op oude graven in de catacomben van Rome."
         },
         {
-            vraag: "Welke vrouw ontving door haar geloof de kracht om op hoge leeftijd nog een kind te krijgen?",
+            vraag: "Hebreeën 11 noemt een vrouw die op hoge leeftijd nog een kind kreeg, omdat God Zijn belofte hield. Wie was dat?",
             antwoorden: ["Sara", "Rachab", "Ruth", "Mirjam"],
             correct: "Sara",
             bijbelplaats: "Hebreeën 11:11"
@@ -5649,9 +5651,9 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "algemeen · Hebreeën 7-10"
         },
         {
-            vraag: "Hebreeën zegt dat goeddoen en delen met anderen voor God iets bijzonders zijn. Wat zijn ze volgens de brief?",
-            antwoorden: ["Een offer waar Hij blij mee is", "Een gebed dat Hij altijd verhoort", "Een teken van Zijn verbond", "Een manier om indruk te maken op anderen"],
-            correct: "Een offer waar Hij blij mee is",
+            vraag: "Hebreeën zegt dat goeddoen en delen met anderen voor God iets bijzonders zijn. Hoe noemt de brief ze?",
+            antwoorden: ["Een offer waar God vreugde aan heeft", "Een gebed dat Hij altijd verhoort", "Een teken van Zijn verbond", "Een manier om indruk te maken op anderen"],
+            correct: "Een offer waar God vreugde aan heeft",
             bijbelplaats: "Hebreeën 13:16"
         },
         {
@@ -5672,16 +5674,16 @@ vragenData["Hebreeën"] = {
             antwoorden: ["De Grote Verzoendag, de enige dag waarop dat mocht", "Het Pesachfeest, aan het begin van het voorjaar", "De eerste dag van elke maand", "Elke sabbat, na de ochtenddienst"],
             correct: "De Grote Verzoendag, de enige dag waarop dat mocht",
             bijbelplaats: "Hebreeën 9:7 · Leviticus 16:2-22; 23:27",
-            uitleg: "De Grote Verzoendag, in het Hebreeuws Jom Kipoer, was de belangrijkste vastendag van het jaar. Op die ene dag ging de hogepriester het allerheiligste binnen, de ruimte achter het voorhangsel waar verder niemand mocht komen. Daar bracht hij het bloed van een offer, voor zijn eigen zonden en die van het volk. Dat klinkt vreemd, maar in de Bijbel staat bloed voor het leven: er werd een leven gegeven, zodat de zonden vergeven konden worden. Daarna werd een andere bok levend de woestijn in gestuurd, symbolisch beladen met de zonden van het volk — daar komt het beeld van de zondebok vandaan. Hebreeën vergelijkt dit jaarlijkse ritueel met Jezus: wat de hogepriester ieder jaar opnieuw deed, heeft Jezus volgens de brief met Zijn offer eens en voorgoed volbracht."
+            uitleg: "De Grote Verzoendag, in het Hebreeuws Jom Kipoer, was de belangrijkste vastendag van het jaar. Op die ene dag ging de hogepriester het allerheiligste binnen, de ruimte achter het voorhangsel waar verder niemand mocht komen. Daar bracht hij het bloed van een offer, voor zijn eigen zonden en die van het volk. Dat klinkt vreemd, maar in de Bijbel staat bloed voor het leven: er werd een leven gegeven, zodat de zonden vergeven konden worden. Daarna werd een andere bok levend de woestijn in gestuurd, symbolisch beladen met de zonden van het volk — daar komt het beeld van de zondebok vandaan. Hebreeën vergelijkt dit jaarlijkse ritueel met Jezus: wat de hogepriester ieder jaar opnieuw deed, heeft Jezus met Zijn offer eens en voorgoed volbracht."
         },
         {
-            vraag: "Hoe vaak moest Jezus volgens Hebreeën Zichzelf offeren om de zonden weg te nemen?",
+            vraag: "Hebreeën schrijft hoe vaak Jezus Zichzelf moest offeren om de zonden weg te nemen. Hoe vaak was dat?",
             antwoorden: ["Eén keer, voor altijd", "Elk jaar opnieuw", "Elke dag", "Elke sabbat"],
             correct: "Eén keer, voor altijd",
             bijbelplaats: "Hebreeën 9:28; 10:10"
         },
         {
-            vraag: "Hebreeën noemt Jezus de middelaar tussen God en de mensen. Van welk verbond is Hij volgens de brief de middelaar?",
+            vraag: "Hebreeën noemt Jezus de middelaar tussen God en de mensen. Van welk verbond is Hij de middelaar?",
             antwoorden: ["Van een nieuw verbond", "Van het oude verbond met Mozes", "Van een verbond dat maar tijdelijk geldt", "Van het verbond dat God met Noach sloot"],
             correct: "Van een nieuw verbond",
             bijbelplaats: "Hebreeën 9:15",
@@ -5695,10 +5697,11 @@ vragenData["Hebreeën"] = {
             uitleg: "Het Griekse woord voor \"wolk\" werd ook beeldend gebruikt voor een heel grote menigte, ongeveer zoals wij spreken van \"een zee van mensen\". Daarom staat er in de ene vertaling \"een wolk van getuigen\" en in de andere \"een menigte geloofsgetuigen\". Bedoeld zijn de gelovigen uit hoofdstuk 11, zoals Abraham, Sara, Mozes en Rachab. Hun voorbeeld moedigt ons aan om zelf ook vol te houden."
         },
         {
-            vraag: "Abraham was bereid Isaak te offeren. Waarom kon hij volgens Hebreeën toch blijven vertrouwen op Gods belofte?",
+            vraag: "Abraham was bereid Isaak te offeren. Waarom kon hij toch blijven vertrouwen op Gods belofte?",
             antwoorden: ["Hij geloofde dat God Isaak zelfs uit de dood kon opwekken", "Hij dacht dat God zijn belofte ook via Ismaël kon nakomen", "Hij dacht dat Sara daarna nog een zoon zou krijgen", "Hij verwachtte dat Isaak zelf zou kunnen ontsnappen"],
             correct: "Hij geloofde dat God Isaak zelfs uit de dood kon opwekken",
-            bijbelplaats: "Hebreeën 11:17-19"
+            bijbelplaats: "Hebreeën 11:17-19",
+            uitleg: "Hebreeën voegt eraan toe: zo kreeg Abraham Isaak als het ware uit de dood terug. Veel christenen zien daarin al een vooruitwijzing naar de opstanding van Jezus."
         },
         {
             vraag: "De schrijver van de brief aan de Hebreeën zegt dat zijn lezers nog melk nodig hebben in plaats van vast voedsel. Wat bedoelt hij?",
