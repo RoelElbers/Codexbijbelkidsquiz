@@ -5370,7 +5370,7 @@ vragenData["Hebreeën"] = {
             antwoorden: ["Hij zondigde nooit", "Hij werd nooit echt verzocht", "Hij voelde geen pijn of verdriet", "Hij had het altijd makkelijk"],
             correct: "Hij zondigde nooit",
             bijbelplaats: "Hebreeën 4:15",
-            uitleg: "Jezus weet dus hoe het voelt als iets moeilijk is, of als je iets verkeerds wilt doen. Daarom begrijpt Hij ons als wij het moeilijk hebben."
+            uitleg: "Jezus weet dus hoe het voelt als iets moeilijk is, of als je in de verleiding komt om iets verkeerds te doen. Daarom begrijpt Hij ons als wij het moeilijk hebben."
         },
         {
             vraag: "Welke zoon van Adam bracht door zijn geloof een offer dat God aannam?",
@@ -5409,13 +5409,13 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 7:25"
         },
         {
-            vraag: "Hebreeën zegt dat we door geloof begrijpen dat de hele wereld is ontstaan. Door wat is alles volgens Hebreeën gemaakt?",
+            vraag: "Hebreeën zegt dat we door geloof begrijpen dat de hele wereld is ontstaan. Waardoor is alles gemaakt?",
             antwoorden: ["Door het woord van God", "Door een grote knal", "Door de zon", "Door toeval"],
             correct: "Door het woord van God",
             bijbelplaats: "Hebreeën 11:3"
         },
         {
-            vraag: "Waar moeten de gelovigen volgens Hebreeën met iedereen naar streven?",
+            vraag: "Waar moeten de gelovigen in de brief aan de Hebreeën met iedereen naar streven?",
             antwoorden: ["Naar vrede", "Naar hun eigen gelijk", "Naar de hoogste plaats", "Naar een eigen huis in Jeruzalem"],
             correct: "Naar vrede",
             bijbelplaats: "Hebreeën 12:14"
@@ -5454,7 +5454,7 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 10:36"
         },
         {
-            vraag: "Wat is volgens Hebreeën onmisbaar om God te behagen?",
+            vraag: "Hebreeën noemt iets zonder wat het onmogelijk is God te behagen. Wat is dat?",
             antwoorden: ["Geloof", "Een goede afkomst", "Kracht", "Wijsheid"],
             correct: "Geloof",
             bijbelplaats: "Hebreeën 11:6"
@@ -5495,7 +5495,8 @@ vragenData["Hebreeën"] = {
             vraag: "Hebreeën roept op om gastvrij te zijn voor vreemdelingen, en geeft daar een bijzondere reden bij. Welke reden noemt de brief?",
             antwoorden: ["Sommige mensen hebben zonder het te weten engelen ontvangen", "Sommige mensen hebben zonder het te weten een profeet ontvangen", "Sommige mensen hebben zonder het te weten een koning ontvangen", "Sommige mensen hebben zonder het te weten hun eigen familie ontvangen"],
             correct: "Sommige mensen hebben zonder het te weten engelen ontvangen",
-            bijbelplaats: "Hebreeën 13:2"
+            bijbelplaats: "Hebreeën 13:2 · Genesis 18:1-8",
+            uitleg: "Hebreeën denkt hier aan Abraham. Hij ontving drie onbekende mannen bij zijn tent en gaf hun te eten. Het bleken hemelse bezoekers te zijn."
         },
         {
             vraag: "God voedt ons uit liefde op. Met wie vergelijkt Hebreeën dat?",
@@ -5507,7 +5508,8 @@ vragenData["Hebreeën"] = {
             vraag: "Waarmee vergelijkt Hebreeën het woord van God, omdat het scherp is en diep in je hart kan kijken?",
             antwoorden: ["Een tweesnijdend zwaard", "Een vergrootglas waarmee je alles van dichtbij ziet", "Een weegschaal die alles precies afweegt", "Een sleutel die elke deur opent"],
             correct: "Een tweesnijdend zwaard",
-            bijbelplaats: "Hebreeën 4:12"
+            bijbelplaats: "Hebreeën 4:12",
+            uitleg: "Een tweesnijdend zwaard is aan beide kanten scherp. Zo dringt Gods woord diep door in je hart: het laat zien wat je echt denkt en wilt."
         },
         {
             vraag: "In Hebreeën 11 staan veel bekende mensen uit de Bijbel op een rij, die iets met elkaar gemeen hadden. Wat hadden zij gemeen?",
@@ -5528,13 +5530,14 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 10:24-25"
         },
         {
-            vraag: "Waar ging Jezus volgens Hebreeën zitten, nadat Hij Zijn werk had volbracht?",
+            vraag: "Hebreeën vertelt waar Jezus ging zitten, nadat Hij Zijn werk had volbracht. Waar was dat?",
             antwoorden: ["Aan de rechterhand van God", "Aan de linkerhand van God", "Aan de voeten van God", "Voor de troon van God"],
             correct: "Aan de rechterhand van God",
-            bijbelplaats: "Hebreeën 10:12"
+            bijbelplaats: "Hebreeën 10:11-12",
+            uitleg: "In de tempel stonden de priesters elke dag opnieuw te offeren. Jezus ging zitten, want Zijn werk was klaar. De plaats aan de rechterhand was bovendien de ereplaats naast de koning."
         },
         {
-            vraag: "Mozes koos er volgens Hebreeën voor om slecht behandeld te worden samen met Gods volk. Wat vond hij belangrijker dan alle schatten van Egypte?",
+            vraag: "Hebreeën vertelt dat Mozes ervoor koos om slecht behandeld te worden samen met Gods volk. Wat vond hij belangrijker dan alle schatten van Egypte?",
             antwoorden: ["Bij Gods volk horen, ook al werd hij daarom vernederd", "Zelf veilig blijven, ver van alle gevaar", "Een goede opleiding krijgen aan het hof", "Later zelf koning van Egypte worden"],
             correct: "Bij Gods volk horen, ook al werd hij daarom vernederd",
             bijbelplaats: "Hebreeën 11:25-26"
@@ -5553,18 +5556,18 @@ vragenData["Hebreeën"] = {
         },
         {
             vraag: "Hebreeën zegt: leef mee met wie het zwaar hebben, alsof je zelf in hun plaats zit. Aan wie moeten de gelovigen dan speciaal denken?",
-            antwoorden: ["Aan mensen die gevangenzitten en slecht behandeld worden", "Aan de vissers die 's nachts op het meer werken", "Aan de leiders van de gemeente", "Aan mensen die ver weg op reis zijn"],
+            antwoorden: ["Aan mensen die gevangenzitten en slecht behandeld worden", "Aan de vissers die 's nachts op het meer werken", "Aan de rijke kooplieden in de haven", "Aan mensen die ver weg op reis zijn"],
             correct: "Aan mensen die gevangenzitten en slecht behandeld worden",
             bijbelplaats: "Hebreeën 13:3"
         },
         {
-            vraag: "Jezus werd mens en stierf. Waarvan bevrijdde Hij volgens Hebreeën de mensen, die daardoor hun leven lang als slaven leefden?",
+            vraag: "Jezus werd mens en stierf. Waarvan bevrijdde Hij de mensen, die daardoor hun leven lang als slaven leefden?",
             antwoorden: ["Van de angst voor de dood", "Van de armoede waarin zij leefden", "Van de wetten van de Romeinen", "Van het zware werk dat zij moesten doen"],
             correct: "Van de angst voor de dood",
             bijbelplaats: "Hebreeën 2:14-15"
         },
         {
-            vraag: "Hebreeën spreekt over een ander soort offer dat gelovigen God kunnen brengen: een \"lofoffer\". Waaruit bestaat dat volgens Hebreeën?",
+            vraag: "Hebreeën spreekt over een ander soort offer dat gelovigen God kunnen brengen: een \"lofoffer\". Waaruit bestaat dat?",
             antwoorden: ["Uit woorden waarmee we Gods naam prijzen en belijden", "Uit een dier dat op het altaar wordt gebracht", "Uit een mand met de eerste vruchten van de oogst", "Uit veertig dagen vasten zonder eten of drinken"],
             correct: "Uit woorden waarmee we Gods naam prijzen en belijden",
             bijbelplaats: "Hebreeën 13:15"
@@ -5582,10 +5585,11 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 11:23"
         },
         {
-            vraag: "Volgens Hebreeën mogen we naar God toe gaan om hulp te krijgen wanneer we die nodig hebben. Hoe mogen we bij Hem komen?",
+            vraag: "Hebreeën schrijft dat we naar God toe mogen gaan om hulp te krijgen wanneer we die nodig hebben. Hoe mogen we bij Hem komen?",
             antwoorden: ["Vrijmoedig en vol vertrouwen", "Alleen als we nooit fouten maken", "Alleen één keer per jaar", "Alleen als je priester bent"],
             correct: "Vrijmoedig en vol vertrouwen",
-            bijbelplaats: "Hebreeën 4:16"
+            bijbelplaats: "Hebreeën 4:16",
+            uitleg: "In de tempel mocht alleen de hogepriester bij God komen in het allerheiligste, en dat maar één keer per jaar. Door Jezus mag iedereen altijd bij God komen."
         }
     ],
     expert: [
