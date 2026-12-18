@@ -5004,10 +5004,11 @@ vragenData["Timoteüs & Titus"] = {
 vragenData["Kolossenzen & Filemon"] = {
     beginner: [
         {
-            vraag: "Aan welke gemeente schreef Paulus de brief aan de Kolossenzen?",
-            antwoorden: ["De gemeente in Kolosse", "De gemeente in Korinte", "De gemeente in Filippi", "De gemeente in Efeze"],
-            correct: "De gemeente in Kolosse",
-            bijbelplaats: "Kolossenzen 1:2"
+            vraag: "Aan de gelovigen in welke stad schreef Paulus de brief aan de Kolossenzen?",
+            antwoorden: ["Kolosse", "Korinte", "Filippi", "Efeze"],
+            correct: "Kolosse",
+            bijbelplaats: "Kolossenzen 1:2",
+            uitleg: "Kolosse was een kleine stad in het binnenland van wat nu Turkije is. De brief is genoemd naar de mensen die daar woonden: de Kolossenzen."
         },
         {
             vraag: "In welke situatie bevond Paulus zich toen hij de brief aan de Kolossenzen schreef?",
@@ -5034,7 +5035,7 @@ vragenData["Kolossenzen & Filemon"] = {
             bijbelplaats: "Kolossenzen 3:13"
         },
         {
-            vraag: "Wie wordt naast Paulus als mede-afzender van de brief aan de Kolossenzen genoemd?",
+            vraag: "Wie wordt naast Paulus als medeafzender van de brief aan de Kolossenzen genoemd?",
             antwoorden: ["Timoteüs", "Petrus", "Johannes", "Jakobus"],
             correct: "Timoteüs",
             bijbelplaats: "Kolossenzen 1:1"
@@ -5043,22 +5044,23 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Wat voor soort bijbelboek is Filemon?",
             antwoorden: ["Een korte, persoonlijke brief", "Een lang evangelie", "Een verslag van een van de grote reizen", "Een lang gebed voor de hele kerk"],
             correct: "Een korte, persoonlijke brief",
-            bijbelplaats: "Filemon 1"
+            bijbelplaats: "Filemon 1",
+            uitleg: "Filemon is de kortste brief van Paulus in de Bijbel: hij bestaat uit maar één hoofdstuk. Paulus schreef hem aan Filemon, die hij zijn geliefde medewerker noemt."
         },
         {
-            vraag: "In wiens naam moeten de gelovigen volgens Paulus alles doen?",
+            vraag: "Paulus schrijft dat de gelovigen alles wat ze zeggen of doen, in iemands naam moeten doen. In wiens naam is dat?",
             antwoorden: ["De Heer Jezus", "De keizer", "Paulus zelf", "Mozes"],
             correct: "De Heer Jezus",
             bijbelplaats: "Kolossenzen 3:17"
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus laten \"heersen\" in hun hart?",
+            vraag: "Paulus schrijft dat de gelovigen iets moeten laten \"heersen\" in hun hart. Wat is dat?",
             antwoorden: ["De vrede van Christus", "De boosheid", "De strijd tegen andere gelovigen", "De jaloezie"],
             correct: "De vrede van Christus",
             bijbelplaats: "Kolossenzen 3:15"
         },
         {
-            vraag: "Paulus schrijft aan de Kolossenzen dat ze ergens trouw aan moeten blijven, dankbaar en waakzaam. Waaraan moeten ze volgens hem trouw blijven?",
+            vraag: "Paulus schrijft aan de Kolossenzen dat ze ergens trouw aan moeten blijven, dankbaar en waakzaam. Waaraan moeten ze trouw blijven?",
             antwoorden: ["Aan het gebed", "Aan het werk", "Aan de regels", "Aan de tempel"],
             correct: "Aan het gebed",
             bijbelplaats: "Kolossenzen 4:2"
@@ -5068,16 +5070,16 @@ vragenData["Kolossenzen & Filemon"] = {
             antwoorden: ["Omdat Onesimus door hem tot geloof was gekomen", "Omdat Paulus hem als baby had opgevoed", "Omdat Onesimus familie van Paulus was", "Omdat Onesimus nog maar een kind was"],
             correct: "Omdat Onesimus door hem tot geloof was gekomen",
             bijbelplaats: "Filemon 10",
-            uitleg: "Paulus zat gevangen toen Onesimus door hem tot geloof kwam. Daarom noemt hij hem zijn kind: geen kind van vlees en bloed, maar een kind in het geloof."
+            uitleg: "Onesimus was een slaaf van Filemon, een medewerker van Paulus. Paulus zat gevangen toen Onesimus door hem tot geloof kwam. Daarom noemt hij hem zijn kind: geen kind van vlees en bloed, maar een kind in het geloof."
         },
         {
-            vraag: "Hoe moeten de gelovigen volgens Paulus zingen tot God?",
-            antwoorden: ["Met psalmen en liederen, dankbaar in hun hart", "Zo hard mogelijk, zodat iedereen het hoort", "In het Latijn, want dat is de taal van de kerk", "Alleen uit het psalmboek, en niets anders"],
+            vraag: "Paulus schrijft hoe de gelovigen moeten zingen voor God. Hoe moeten ze dat doen?",
+            antwoorden: ["Met psalmen en liederen, dankbaar in hun hart", "Zo hard mogelijk, zodat iedereen het hoort", "Alleen als ze een mooie stem hebben", "Alleen op grote feestdagen"],
             correct: "Met psalmen en liederen, dankbaar in hun hart",
             bijbelplaats: "Kolossenzen 3:16"
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus uit hun oude leven wegdoen?",
+            vraag: "Paulus schrijft dat de gelovigen iets uit hun oude leven moeten wegdoen. Wat is dat?",
             antwoorden: ["Slechte dingen zoals woede, kwaadspreken en gemene taal", "Alle leuke dingen", "Elk contact met mensen die anders geloven", "Alles wat je vroeger geleerd hebt"],
             correct: "Slechte dingen zoals woede, kwaadspreken en gemene taal",
             bijbelplaats: "Kolossenzen 3:8"
@@ -5086,20 +5088,22 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Paulus zegt dat zijn medewerker Epafras hard voor de Kolossenzen werkt. Waarmee doet hij dat?",
             antwoorden: ["Met bidden", "Met bouwen", "Met reizen", "Met koken"],
             correct: "Met bidden",
-            bijbelplaats: "Kolossenzen 4:12-13"
+            bijbelplaats: "Kolossenzen 4:12-13",
+            uitleg: "Epafras kwam zelf uit Kolosse. Paulus schrijft dat hij in zijn gebeden voor hen strijdt. Het Griekse woord daarvoor gebruikte men ook voor sporters die zich in een wedstrijd helemaal gaven."
         },
         {
             vraag: "Aan het slot van zijn brief aan de Kolossenzen doet Paulus de groeten van een geliefde medewerker die arts was. Hoe heette deze arts?",
             antwoorden: ["Lucas", "Marcus", "Demas", "Aristarchus"],
             correct: "Lucas",
-            bijbelplaats: "Kolossenzen 4:14"
+            bijbelplaats: "Kolossenzen 4:14",
+            uitleg: "Al vroeg zagen de eerste christenen in deze arts de schrijver van het evangelie van Lucas en van het boek Handelingen. Lucas reisde een groot deel van de tijd met Paulus mee."
         },
         {
-            vraag: "In Kolossenzen 2:14 schrijft Paulus dat God het schuldbewijs dat tegen ons getuigde, heeft uitgewist en aan het kruis heeft genageld. Wat was zo'n schuldbewijs?",
-            antwoorden: ["Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen", "Een lijst met alle wetten die in de stad golden", "Een vonnis dat de rechter uitsprak over iemand die iets had gestolen", "Een bord dat de schuldeiser aan de deur van de schuldenaar spijkerde"],
-            correct: "Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen",
+            vraag: "Paulus gebruikt het beeld van een schuldbriefje dat tegen ons getuigt. In één zin vertelt hij wat God ermee gedaan heeft. Wat gebeurde er met dat briefje?",
+            antwoorden: ["God heeft het uitgewist en aan het kruis genageld", "God bewaart het tot het laatste oordeel", "God heeft het aan de engelen gegeven", "God laat ons het zelf afbetalen"],
+            correct: "God heeft het uitgewist en aan het kruis genageld",
             bijbelplaats: "Kolossenzen 2:14",
-            uitleg: "Het Griekse woord cheirographon betekent letterlijk \"handschrift\". Zo noemde men een schuldbekentenis die iemand met eigen hand schreef of tekende. De inkt van toen kon je met water van de papyrus afwassen, en Paulus gebruikt precies dat woord: uitwissen. Zo wist God de schuld volledig uit."
+            uitleg: "Zo'n briefje was het bewijs dat je iemand nog iets schuldig was. Paulus laat zien: door het kruis van Jezus is onze schuld helemaal weggenomen."
         }
     ],
     advanced: [
@@ -5275,10 +5279,11 @@ vragenData["Kolossenzen & Filemon"] = {
             bijbelplaats: "Kolossenzen 2:12"
         },
         {
-            vraag: "Paulus gebruikt het beeld van een schuldbriefje dat tegen ons getuigt. In één zin vertelt hij wat God ermee gedaan heeft. Wat gebeurde er met dat briefje?",
-            antwoorden: ["God heeft het uitgewist en aan het kruis genageld", "God bewaart het tot het laatste oordeel", "God heeft het aan de engelen gegeven", "God laat ons het zelf afbetalen"],
-            correct: "God heeft het uitgewist en aan het kruis genageld",
-            bijbelplaats: "Kolossenzen 2:14"
+            vraag: "In Kolossenzen 2:14 schrijft Paulus dat God het schuldbewijs dat tegen ons getuigde, heeft uitgewist en aan het kruis heeft genageld. Wat was zo'n schuldbewijs?",
+            antwoorden: ["Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen", "Een lijst met alle wetten die in de stad golden", "Een vonnis dat de rechter uitsprak over iemand die iets had gestolen", "Een bord dat de schuldeiser aan de deur van de schuldenaar spijkerde"],
+            correct: "Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen",
+            bijbelplaats: "Kolossenzen 2:14",
+            uitleg: "Het Griekse woord cheirographon betekent letterlijk \"handschrift\". Zo noemde men een schuldbekentenis die iemand met eigen hand schreef of tekende. De inkt van toen kon je met water van de papyrus afwassen, en Paulus gebruikt precies dat woord: uitwissen. Zo wist God de schuld volledig uit."
         },
         {
             vraag: "Paulus waarschuwt de Kolossenzen voor mensen die zich bezighouden met zelfvernedering en met een verkeerde vorm van aanbidding. Wat aanbaden zij?",
@@ -8113,7 +8118,7 @@ const metgezellenVragen = [
         bijbelplaats: "Filippenzen 2:25-27"
     },
     {
-        vraag: "Wie noemt Paulus aan het begin van zijn brief aan de Tessalonicenzen als mede-afzenders, naast hemzelf?",
+        vraag: "Wie noemt Paulus aan het begin van zijn brief aan de Tessalonicenzen als medeafzenders, naast hemzelf?",
         antwoorden: ["Silvanus en Timoteüs", "Petrus en Johannes", "Barnabas en Marcus", "Lucas en Titus"],
         correct: "Silvanus en Timoteüs",
         bijbelplaats: "1 Tessalonicenzen 1:1"
