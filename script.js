@@ -5719,10 +5719,11 @@ vragenData["Hebreeën"] = {
 vragenData["Jakobus"] = {
     beginner: [
         {
-            vraag: "Waar komt volgens Jakobus elke goede gave vandaan?",
+            vraag: "Jakobus schrijft over elke goede gave. Waar komt die vandaan?",
             antwoorden: ["Van God, uit de hemel", "Van de koning", "Uit de zee", "Van jezelf"],
             correct: "Van God, uit de hemel",
-            bijbelplaats: "Jakobus 1:17"
+            bijbelplaats: "Jakobus 1:17",
+            uitleg: "Jakobus noemt God de Vader van de lichten: Hij maakte de zon, de maan en de sterren. Maar anders dan die lichten, die opkomen en ondergaan, verandert God nooit."
         },
         {
             vraag: "Jakobus vergelijkt de tong met iets heel kleins dat een groot schip van richting verandert. Wat is dat?",
@@ -5744,16 +5745,18 @@ vragenData["Jakobus"] = {
             bijbelplaats: "Jakobus 4:11"
         },
         {
-            vraag: "Wat moet je volgens Jakobus doen als je ziek bent?",
-            antwoorden: ["De leiders van de gemeente vragen om voor je te bidden", "Het stil voor jezelf houden", "Alleen proberen ziek te zijn als je naar school moet", "Naar de tempel in Jeruzalem reizen om te offeren"],
-            correct: "De leiders van de gemeente vragen om voor je te bidden",
-            bijbelplaats: "Jakobus 5:14"
+            vraag: "Jakobus schrijft wat je moet doen als je ziek bent. Wat is dat?",
+            antwoorden: ["De oudsten laten komen, om voor je te bidden en je met olie te zalven", "Het stil voor jezelf houden", "Alleen proberen ziek te zijn als je naar school moet", "Naar de tempel in Jeruzalem reizen om te offeren"],
+            correct: "De oudsten laten komen, om voor je te bidden en je met olie te zalven",
+            bijbelplaats: "Jakobus 5:14",
+            uitleg: "De oudsten waren de leiders van de gelovigen. In de katholieke en de orthodoxe kerk is dit vers de basis van de ziekenzalving. Ook in veel andere kerken wordt voor zieken gebeden, en soms worden ze met olie gezalfd."
         },
         {
             vraag: "Jakobus zegt: laat je \"ja\" gewoon \"ja\" zijn en je \"nee\" gewoon \"nee\". Wat bedoelt hij daarmee?",
             antwoorden: ["Wees eerlijk en betrouwbaar", "Praat zo veel mogelijk", "Beloof altijd van alles", "Zeg liever helemaal niets"],
             correct: "Wees eerlijk en betrouwbaar",
-            bijbelplaats: "Jakobus 5:12"
+            bijbelplaats: "Jakobus 5:12 · Matteüs 5:37",
+            uitleg: "Jezus zei bijna precies hetzelfde in de Bergrede. Wie eerlijk is, hoeft niet te zweren om geloofd te worden."
         },
         {
             vraag: "Wat zegt Jakobus dat gelovigen voor elkaar moeten doen?",
@@ -5762,7 +5765,7 @@ vragenData["Jakobus"] = {
             bijbelplaats: "Jakobus 5:16"
         },
         {
-            vraag: "Stel dat iemand bij God vandaan loopt en het goede pad verlaat. Wat moet je volgens Jakobus proberen te doen?",
+            vraag: "Jakobus schrijft over iemand die bij God vandaan loopt en het goede pad verlaat. Wat moet je dan proberen te doen?",
             antwoorden: ["Die persoon vol liefde weer terugbrengen", "Die persoon voorgoed wegsturen", "Net doen of je niets ziet", "Elke keer flink in discussie gaan"],
             correct: "Die persoon vol liefde weer terugbrengen",
             bijbelplaats: "Jakobus 5:19-20"
