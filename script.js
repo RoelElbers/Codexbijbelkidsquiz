@@ -502,7 +502,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 22:37-39"
             },
             {
-                vraag: "Onze jaartelling — zoals het jaar 2000 'na Christus' — telt vanaf de geboorte van wie?",
+                vraag: "Onze jaartelling — zoals het jaar 2000 \"na Christus\" — telt vanaf de geboorte van wie?",
                 antwoorden: ["Jezus", "Mozes", "Abraham", "Koning David"],
                 correct: "Jezus",
                 bijbelplaats: "Matteüs 2:1",
@@ -513,7 +513,7 @@ const vragenData = {
                 antwoorden: ["Vissers", "Boeren", "Soldaten", "Bakkers"],
                 correct: "Vissers",
                 bijbelplaats: "Matteüs 4:18-20",
-                uitleg: "Jezus zei tegen Petrus en Andreas: 'Kom, volg Mij, dan zal Ik jullie vissers van mensen maken.' Ze lieten meteen hun netten achter en gingen mee."
+                uitleg: "Jezus zei tegen Petrus en Andreas: \"Kom, volg Mij, dan zal Ik jullie vissers van mensen maken.\" Ze lieten meteen hun netten achter en gingen mee."
             },
             {
                 vraag: "Wat zei Jezus toen Zijn leerlingen de kinderen bij Hem wilden weghouden?",
@@ -560,13 +560,13 @@ const vragenData = {
                 bijbelplaats: "Matteüs 5:13"
             },
             {
-                vraag: "Jezus zei tegen Zijn volgelingen: 'Jullie zijn het ___ van de wereld.' Wat zei Hij dat ze waren?",
+                vraag: "Jezus zei tegen Zijn volgelingen: \"Jullie zijn het ___ van de wereld.\" Wat zei Hij dat ze waren?",
                 antwoorden: ["het licht", "het vuur", "de wind", "het water"],
                 correct: "het licht",
                 bijbelplaats: "Matteüs 5:14"
             },
             {
-                vraag: "Jezus zei tegen de vissers dat ze voortaan 'vissers van mensen' zouden zijn. Wat bedoelde Hij daarmee?",
+                vraag: "Jezus zei tegen de vissers dat ze voortaan \"vissers van mensen\" zouden zijn. Wat bedoelde Hij daarmee?",
                 antwoorden: ["Dat ze een grotere boot nodig hadden", "Dat ze mensen bij God zouden brengen", "Dat ze leraren op een school zouden worden", "Dat ze reddingszwemmers zouden worden"],
                 correct: "Dat ze mensen bij God zouden brengen",
                 bijbelplaats: "Matteüs 4:19"
@@ -599,7 +599,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 27:50-51"
             },
             {
-                vraag: "In de Bijbel staat dat Petrus Jezus 'verloochende'. Wat betekent dat?",
+                vraag: "In de Bijbel staat dat Petrus Jezus \"verloochende\". Wat betekent dat?",
                 antwoorden: ["Dat hij zei dat hij Jezus niet kende", "Dat hij Jezus verraden had voor geld", "Dat hij slecht over Jezus sprak", "Dat hij niet meer met Jezus mee wilde"],
                 correct: "Dat hij zei dat hij Jezus niet kende",
                 bijbelplaats: "Matteüs 26:69-75"
@@ -659,7 +659,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 10:5"
             },
             {
-                vraag: "Jezus riep Zijn eerste leerlingen bij het meer. Wat deden ze toen Hij zei: 'Volg Mij'?",
+                vraag: "Jezus riep Zijn eerste leerlingen bij het meer. Wat deden ze toen Hij zei: \"Volg Mij\"?",
                 antwoorden: ["Ze vroegen eerst of ze hun boot mochten verkopen", "Ze lieten meteen hun netten achter en gingen mee", "Ze gingen eerst afscheid nemen van hun familie", "Ze zeiden dat ze de volgende dag zouden komen"],
                 correct: "Ze lieten meteen hun netten achter en gingen mee",
                 bijbelplaats: "Matteüs 4:18-22"
@@ -777,7 +777,7 @@ const vragenData = {
                 antwoorden: ["Vlak na het invallen van de duisternis, aan het begin van de avond", "Tijdens de vierde nachtwaak, aan het einde van de nacht", "Rond middernacht, precies midden in de nacht", "Toen de leerlingen net waren weggevaren en de storm nog moest beginnen"],
                 correct: "Tijdens de vierde nachtwaak, aan het einde van de nacht",
                 bijbelplaats: "Matteüs 14:25 · Johannes 6:4",
-                uitleg: "In Jezus' tijd verdeelden de Romeinen de nacht in vier 'nachtwaken'. Zo wisten de wachters wanneer ze elkaar moesten aflossen. De nacht liep van zonsondergang tot zonsopgang en werd in vier gelijke stukken verdeeld — in de winter waren die stukken dus wat langer dan in de zomer.\n\nDit verhaal speelt in het voorjaar, kort voor het Pesachfeest (Johannes 6:4). Dan zijn dag en nacht ongeveer even lang. De eerste nachtwaak liep dan van zo'n 18.00 tot 21.00 uur, de tweede tot middernacht, de derde tot 3.00 uur en de vierde van 3.00 tot 6.00 uur.\n\nJezus kwam dus in de vierde nachtwaak over het water lopen: in het laatste deel van de nacht, ergens tussen drie en zes uur."
+                uitleg: "In Jezus' tijd verdeelden de Romeinen de nacht in vier \"nachtwaken\". Zo wisten de wachters wanneer ze elkaar moesten aflossen. De nacht liep van zonsondergang tot zonsopgang en werd in vier gelijke stukken verdeeld — in de winter waren die stukken dus wat langer dan in de zomer.\n\nDit verhaal speelt in het voorjaar, kort voor het Pesachfeest (Johannes 6:4). Dan zijn dag en nacht ongeveer even lang. De eerste nachtwaak liep dan van zo'n 18.00 tot 21.00 uur, de tweede tot middernacht, de derde tot 3.00 uur en de vierde van 3.00 tot 6.00 uur.\n\nJezus kwam dus in de vierde nachtwaak over het water lopen: in het laatste deel van de nacht, ergens tussen drie en zes uur."
             },
             {
                 vraag: "Een denarie was een Romeinse zilveren munt. Hoeveel was die ongeveer waard?",
@@ -792,7 +792,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 25:15"
             },
             {
-                vraag: "In de gelijkenis van het zuurdesem mengt een vrouw zuurdesem door 'drie maten' (sata) meel. Wat valt op aan die hoeveelheid?",
+                vraag: "In de gelijkenis van het zuurdesem mengt een vrouw zuurdesem door \"drie maten\" (sata) meel. Wat valt op aan die hoeveelheid?",
                 antwoorden: ["Het was een heel grote hoeveelheid, genoeg om voor heel veel mensen brood te bakken", "Het was ongeveer de hoeveelheid meel voor het brood dat een gewoon gezin in één dag opat", "Het was precies genoeg voor één broodje", "Het was te weinig om brood van te bakken"],
                 correct: "Het was een heel grote hoeveelheid, genoeg om voor heel veel mensen brood te bakken",
                 bijbelplaats: "Matteüs 13:33"
@@ -811,7 +811,7 @@ const vragenData = {
                 bijbelplaats: "Matteüs 12:39-40"
             },
             {
-                vraag: "Het 'negende uur' was het uur waarop Jezus stierf. Hoe laat was dat ongeveer, en wat gebeurde er in de tempel op dat uur?",
+                vraag: "Het \"negende uur\" was het uur waarop Jezus stierf. Hoe laat was dat ongeveer, en wat gebeurde er in de tempel op dat uur?",
                 antwoorden: [
                     "Ongeveer drie uur 's middags — ook het vaste uur waarop men naar de tempel ging om te bidden",
                     "Ongeveer negen uur 's ochtends — het uur waarop de tempelpoorten opengingen",
@@ -820,7 +820,7 @@ const vragenData = {
                 ],
                 correct: "Ongeveer drie uur 's middags — ook het vaste uur waarop men naar de tempel ging om te bidden",
                 bijbelplaats: "Matteüs 27:46-50 · Handelingen 3:1",
-                uitleg: "Het 'negende uur' is ongeveer drie uur 's middags. Op dat uur stierf Jezus aan het kruis. Het was ook een vast gebedsuur: in het boek Handelingen lezen we dat Petrus en Johannes 'op het negende uur, het uur van het gebed' naar de tempel gingen (Handelingen 3:1)."
+                uitleg: "Het \"negende uur\" is ongeveer drie uur 's middags. Op dat uur stierf Jezus aan het kruis. Het was ook een vast gebedsuur: in het boek Handelingen lezen we dat Petrus en Johannes \"op het negende uur, het uur van het gebed\" naar de tempel gingen (Handelingen 3:1)."
             },
             {
                 vraag: "Met hoeveel broden en vissen gaf Jezus vijfduizend mannen te eten?",
@@ -861,7 +861,7 @@ const vragenData = {
                 uitleg: "Matteüs noemt dertig zilverstukken, maar zegt niet welke munt het was. Meestal denkt men aan de sikkel, de munt waarmee ook de tempelbelasting werd betaald. Eén sikkel was ongeveer vier daglonen waard, dus dertig sikkels kwamen neer op vier maanden loon voor een gewone arbeider. Veel geld, maar geen fortuin.\n\nHet bedrag is niet toevallig: Matteüs vertelt zelf dat hiermee een oude profetie in vervulling ging (Matteüs 27:9-10). Hij noemt daarbij de profeet Jeremia, maar de woorden lijken het meest op die van Zacharia. Daar krijgt een herder precies dertig zilverstukken als loon, en dat geld wordt in de tempel voor de pottenbakker neergegooid (Zacharia 11:12-13)."
             },
             {
-                vraag: "Johannes de Doper zegt over degene die na hem komt: Hij heeft de wan in Zijn hand. Wat voor werktuig wordt hier met 'wan' bedoeld?",
+                vraag: "Johannes de Doper zegt over degene die na hem komt: Hij heeft de wan in Zijn hand. Wat voor werktuig wordt hier met \"wan\" bedoeld?",
                 antwoorden: ["Een schep om graan op te gooien, zodat de wind het kaf wegblaast", "Een grove zeef waarmee steentjes uit het gemalen meel werden gehaald", "Een zware houten hamer om de korenschoven mee los te kloppen", "Een lange stok met een punt, om de ossen over de dorsvloer te drijven"],
                 correct: "Een schep om graan op te gooien, zodat de wind het kaf wegblaast",
                 bijbelplaats: "Matteüs 3:12"
@@ -1005,8 +1005,8 @@ const vragenData = {
             },
             {
                 vraag: "Wat deed Jezus met het dochtertje van Jaïrus, dat was overleden?",
-                antwoorden: ["Hij zei tegen de familie dat ze moesten blijven bidden", "Hij nam haar bij de hand en zei: 'Talita koemi' (Meisje, sta op), en ze stond op", "Hij gaf haar medicijnen", "Hij pakte haar bij de hand en beloofde dat de dokters haar snel beter zouden maken"],
-                correct: "Hij nam haar bij de hand en zei: 'Talita koemi' (Meisje, sta op), en ze stond op",
+                antwoorden: ["Hij zei tegen de familie dat ze moesten blijven bidden", "Hij nam haar bij de hand en zei: \"Talita koemi\" (Meisje, sta op), en ze stond op", "Hij gaf haar medicijnen", "Hij pakte haar bij de hand en beloofde dat de dokters haar snel beter zouden maken"],
+                correct: "Hij nam haar bij de hand en zei: \"Talita koemi\" (Meisje, sta op), en ze stond op",
                 bijbelplaats: "Marcus 5:41-42"
             },
             {
@@ -1029,7 +1029,7 @@ const vragenData = {
                 bijbelplaats: "Marcus 11:15-17"
             },
             {
-                vraag: "Wat at en dronk Jezus met Zijn leerlingen tijdens het Laatste Avondmaal, toen Hij zei: 'Dit is Mijn lichaam' en 'Dit is Mijn bloed'?",
+                vraag: "Wat at en dronk Jezus met Zijn leerlingen tijdens het Laatste Avondmaal, toen Hij zei: \"Dit is Mijn lichaam\" en \"Dit is Mijn bloed\"?",
                 antwoorden: ["Brood en wijn", "Vis en water", "Vijgen en honing", "Druiven en olie"],
                 correct: "Brood en wijn",
                 bijbelplaats: "Marcus 14:22-24"
@@ -1161,7 +1161,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 12:28"
             },
             {
-                vraag: "De Romeinen verdeelden de nacht in vier 'wachten'. Jezus noemde ze toen Hij sprak over waken. Welke vier waren dat?",
+                vraag: "De Romeinen verdeelden de nacht in vier \"wachten\". Jezus noemde ze toen Hij sprak over waken. Welke vier waren dat?",
                 antwoorden: ["'s Ochtends, 's middags, 's avonds en 's nachts", "De avond, middernacht, het hanengekraai en de vroege ochtend", "De schemering, het eerste licht, de dageraad en de zonsopgang", "Het eerste, tweede, derde en vierde uur"],
                 correct: "De avond, middernacht, het hanengekraai en de vroege ochtend",
                 bijbelplaats: "Marcus 13:35"
@@ -1184,7 +1184,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Deuren, balken, ploegen en jukken voor de ossen — alles van hout in dorp en huis", "Vooral houten speelgoed voor de kinderen in het dorp", "Vooral boten, want het meer was dichtbij", "Beelden en versieringen voor de tempel"],
                 correct: "Deuren, balken, ploegen en jukken voor de ossen — alles van hout in dorp en huis",
                 bijbelplaats: "Marcus 6:3 · Matteüs 13:55 · Lucas 3:23",
-                uitleg: "Marcus gebruikt hier het Griekse woord <span class='grieks'>τέκτων</span> (tektōn). Dat is breder dan ons 'timmerman': het betekent vakman of bouwer — iemand die met zijn handen maakt wat een dorp nodig heeft. Meestal ging het om hout: deuren en dakbalken, ploegen en jukken voor de ossen.\n\nJustinus, een christen uit de tweede eeuw, vertelt dat Jezus ploegen en jukken maakte — zo werd het in de vroege kerk doorverteld. Matteüs noemt ook Jozef een timmerman, en een zoon leerde meestal het vak van zijn vader. Lucas vertelt dat Jezus ongeveer dertig was toen Hij begon te preken; tot dan was dit gewoon Zijn werk."
+                uitleg: "Marcus gebruikt hier het Griekse woord <span class='grieks'>τέκτων</span> (tektōn). Dat is breder dan ons \"timmerman\": het betekent vakman of bouwer — iemand die met zijn handen maakt wat een dorp nodig heeft. Meestal ging het om hout: deuren en dakbalken, ploegen en jukken voor de ossen.\n\nJustinus, een christen uit de tweede eeuw, vertelt dat Jezus ploegen en jukken maakte — zo werd het in de vroege kerk doorverteld. Matteüs noemt ook Jozef een timmerman, en een zoon leerde meestal het vak van zijn vader. Lucas vertelt dat Jezus ongeveer dertig was toen Hij begon te preken; tot dan was dit gewoon Zijn werk."
             },
             {
                 vraag: "Jezus zegt dat een kameel makkelijker door het oog van een naald gaat dan dat een rijke het koninkrijk van God binnengaat. Waarom koos Hij juist die twee?",
@@ -1197,7 +1197,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Je had een huidziekte waardoor je onrein was en apart van anderen moest wonen", "Je was blind geboren en moest bedelen langs de kant van de weg", "Je kon niet lopen en moest overal naartoe gedragen worden", "Je had hoge koorts en moest dagenlang in bed blijven"],
                 correct: "Je had een huidziekte waardoor je onrein was en apart van anderen moest wonen",
                 bijbelplaats: "Marcus 1:40-42 · Leviticus 13:45-46",
-                uitleg: "In de Bijbel is 'melaatsheid' een verzamelnaam voor allerlei huidaandoeningen, niet één bepaalde ziekte. Wie zo'n aandoening had, gold als onrein en moest volgens de wet van Mozes apart van anderen wonen, buiten de woonplaats. Daarom is het zo bijzonder wat Jezus doet: Hij raakt de man aan."
+                uitleg: "In de Bijbel is \"melaatsheid\" een verzamelnaam voor allerlei huidaandoeningen, niet één bepaalde ziekte. Wie zo'n aandoening had, gold als onrein en moest volgens de wet van Mozes apart van anderen wonen, buiten de woonplaats. Daarom is het zo bijzonder wat Jezus doet: Hij raakt de man aan."
             },
             {
                 vraag: "Als Jezus een dove man geneest, zegt Hij \"Effata\". Marcus schrijft de vertaling er meteen bij. Wat betekent het?",
@@ -1263,18 +1263,18 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 5:9"
             },
             {
-                vraag: "Marcus opent met een citaat dat hij toeschrijft aan de profeet Jesaja. De regel over de stem die roept in de woestijn komt daar inderdaad vandaan. Maar de regel ervoor — 'Ik zend Mijn bode voor Je uit' — komt uit een ander boek. Uit welk boek komt die regel?",
+                vraag: "Marcus opent met een citaat dat hij toeschrijft aan de profeet Jesaja. De regel over de stem die roept in de woestijn komt daar inderdaad vandaan. Maar de regel ervoor — \"Ik zend Mijn bode voor Je uit\" — komt uit een ander boek. Uit welk boek komt die regel?",
                 antwoorden: ["Jeremia", "Maleachi", "Daniël", "Ezechiël"],
                 correct: "Maleachi",
                 bijbelplaats: "Marcus 1:2-3 · Maleachi 3:1 · Exodus 23:20 · Jesaja 40:3",
-                uitleg: "Marcus brengt hier woorden uit verschillende boeken samen. 'Ik zend Mijn bode voor Je uit' komt uit Maleachi, en ook in Exodus belooft God dat Hij een bode voor Zijn volk uitzendt. De stem die roept in de woestijn komt uit Jesaja. Marcus noemt alleen Jesaja, de bekendste van de profeten. In sommige oudere bijbels, zoals de Statenvertaling, staat er 'in de profeten'."
+                uitleg: "Marcus brengt hier woorden uit verschillende boeken samen. \"Ik zend Mijn bode voor Je uit\" komt uit Maleachi, en ook in Exodus belooft God dat Hij een bode voor Zijn volk uitzendt. De stem die roept in de woestijn komt uit Jesaja. Marcus noemt alleen Jesaja, de bekendste van de profeten. In sommige oudere bijbels, zoals de Statenvertaling, staat er \"in de profeten\"."
             },
             {
                 vraag: "Welke Aramese woorden sprak Jezus uit toen Hij het dochtertje van Jaïrus opwekte uit de dood?",
                 antwoorden: ["Korban", "Talita koemi", "Effata", "Maranata"],
                 correct: "Talita koemi",
                 bijbelplaats: "Marcus 5:41",
-                uitleg: "Talita koemi betekent 'Meisje, Ik zeg je, sta op'. Marcus schrijft vaker Aramese woorden op zoals Jezus ze uitsprak, en zet de vertaling er meteen achter — hij schreef voor lezers die die taal niet kenden. Zo doet hij het ook bij effata ('Ga open') en abba ('Vader')."
+                uitleg: "Talita koemi betekent \"Meisje, Ik zeg je, sta op\". Marcus schrijft vaker Aramese woorden op zoals Jezus ze uitsprak, en zet de vertaling er meteen achter — hij schreef voor lezers die die taal niet kenden. Zo doet hij het ook bij effata (\"Ga open\") en abba (\"Vader\")."
             },
             {
                 vraag: "Welke drie leerlingen nam Jezus mee de berg op bij Zijn verheerlijking, en ook mee naar Getsemane?",
@@ -1283,7 +1283,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Marcus 9:2; 14:33"
             },
             {
-                vraag: "Jezus riep aan het kruis in Zijn eigen taal: 'Eloï, Eloï, lema sabachtani.' Wat betekenen deze woorden?",
+                vraag: "Jezus riep aan het kruis in Zijn eigen taal: \"Eloï, Eloï, lema sabachtani.\" Wat betekenen deze woorden?",
                 antwoorden: ["Mijn God, Mijn God, waarom hebt U Mij verlaten?", "Meisje, sta op", "Ga open", "Kom, onze Heer!"],
                 correct: "Mijn God, Mijn God, waarom hebt U Mij verlaten?",
                 bijbelplaats: "Marcus 15:34"
@@ -1302,11 +1302,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "De muntjes die de arme weduwe gaf, heten in het Grieks lepta (één lepton); twee lepta waren samen precies één quadrans. In oudere Nederlandse bijbels heten ze penningen — wat dat woord daar precies aanduidt, lees je in Ontdekken bij Geld, onder Grieks geld."
             },
             {
-                vraag: "De Romeinen verdeelden de nacht in 'nachtwaken'. In hoeveel wachten, en hoe lang duurde elk ongeveer?",
+                vraag: "De Romeinen verdeelden de nacht in \"nachtwaken\". In hoeveel wachten, en hoe lang duurde elk ongeveer?",
                 antwoorden: ["Vier wachten van elk ongeveer drie uur", "Drie wachten van elk ongeveer vier uur", "Twee wachten van elk ongeveer zes uur", "Zes wachten van elk ongeveer twee uur"],
                 correct: "Vier wachten van elk ongeveer drie uur",
                 bijbelplaats: "Marcus 13:35",
-                uitleg: "De Romeinen verdeelden de nacht — van zonsondergang tot zonsopgang — in vier gelijke stukken, de 'nachtwaken'. Zo wisten de wachters wanneer ze elkaar moesten aflossen.\n\nOmdat de nacht in de winter langer is dan in de zomer, duurde een nachtwaak niet altijd even lang: in de winter bijna drieënhalf uur, in de zomer nog geen tweeënhalf. Gemiddeld over het jaar kwam het uit op ongeveer drie uur.\n\nIn Marcus 13:35 noemt Jezus deze vier wachten stuk voor stuk, als beeld voor waakzaam blijven."
+                uitleg: "De Romeinen verdeelden de nacht — van zonsondergang tot zonsopgang — in vier gelijke stukken, de \"nachtwaken\". Zo wisten de wachters wanneer ze elkaar moesten aflossen.\n\nOmdat de nacht in de winter langer is dan in de zomer, duurde een nachtwaak niet altijd even lang: in de winter bijna drieënhalf uur, in de zomer nog geen tweeënhalf. Gemiddeld over het jaar kwam het uit op ongeveer drie uur.\n\nIn Marcus 13:35 noemt Jezus deze vier wachten stuk voor stuk, als beeld voor waakzaam blijven."
             },
             {
                 vraag: "In de tijd van de Bijbel liep Israël van Dan in het noorden tot Berseba in het zuiden. Hoeveel kilometer was dat ongeveer?",
@@ -1351,7 +1351,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Red ons", "Vrede zij met jou", "Leve de koning", "Dank aan God"],
                 correct: "Red ons",
                 bijbelplaats: "Marcus 11:9 · Psalm 118:25",
-                uitleg: "Hosanna is een Hebreeuws woord uit Psalm 118 en betekent letterlijk 'red toch'. In de tijd van Jezus riep men het ook als feestelijke begroeting, om God te loven. Maar eigenlijk is het een gebed om redding."
+                uitleg: "Hosanna is een Hebreeuws woord uit Psalm 118 en betekent letterlijk \"red toch\". In de tijd van Jezus riep men het ook als feestelijke begroeting, om God te loven. Maar eigenlijk is het een gebed om redding."
             },
             {
                 vraag: "Jakobus en Johannes kregen van Jezus de bijnaam Boanerges. Marcus vertelt erbij wat dat betekent. Wat is het?",
@@ -1665,7 +1665,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 1:18-22, 57-64"
             },
             {
-                vraag: "Johannes de Doper wordt 'een stem die roept in de woestijn' genoemd. Van welke profeet komen die woorden?",
+                vraag: "Johannes de Doper wordt \"een stem die roept in de woestijn\" genoemd. Van welke profeet komen die woorden?",
                 antwoorden: ["Mozes", "Jesaja", "Daniël", "Elia"],
                 correct: "Jesaja",
                 bijbelplaats: "Lucas 3:4-6"
@@ -1681,7 +1681,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Vooruitgaan naar elke stad waar Jezus nog zou komen, zieken genezen en Gods koninkrijk aankondigen", "Een lijst maken van alle zieken, zodat Jezus later bij hen langs kon gaan", "In elke synagoge de boekrol van Jesaja voorlezen, zoals Jezus in Nazaret had gedaan", "Van huis tot huis trekken en in elke stad bij zo veel mogelijk gezinnen aan tafel gaan"],
                 correct: "Vooruitgaan naar elke stad waar Jezus nog zou komen, zieken genezen en Gods koninkrijk aankondigen",
                 bijbelplaats: "Lucas 10:1-9",
-                uitleg: "Het verschil zit in één woord. In het Grieks staat er <span class='grieks'>ἑβδομήκοντα</span> (hebdomēkonta), 'zeventig', en in een deel van de handschriften staat daar <span class='grieks'>δύο</span> (duo) achter: 'twee'. De twee beroemdste oude bijbelhandschriften zijn het er niet over eens: in de Codex Vaticanus staat tweeënzeventig, in de Codex Sinaïticus zeventig. Allebei zijn ze in de vierde eeuw met de hand geschreven, en allebei bestaan ze nog steeds.\n\nModerne Griekse tekstuitgaven kiezen meestal tweeënzeventig, maar zetten het woord 'twee' tussen haken: welk getal Lucas zelf schreef, weet niemand zeker.\n\nBeide getallen doen denken aan het Oude Testament: in de oude Griekse vertaling van Genesis 10 telt de lijst van volken op aarde er tweeënzeventig, en Mozes koos zeventig oudsten uit."
+                uitleg: "Het verschil zit in één woord. In het Grieks staat er <span class='grieks'>ἑβδομήκοντα</span> (hebdomēkonta), \"zeventig\", en in een deel van de handschriften staat daar <span class='grieks'>δύο</span> (duo) achter: \"twee\". De twee beroemdste oude bijbelhandschriften zijn het er niet over eens: in de Codex Vaticanus staat tweeënzeventig, in de Codex Sinaïticus zeventig. Allebei zijn ze in de vierde eeuw met de hand geschreven, en allebei bestaan ze nog steeds.\n\nModerne Griekse tekstuitgaven kiezen meestal tweeënzeventig, maar zetten het woord \"twee\" tussen haken: welk getal Lucas zelf schreef, weet niemand zeker.\n\nBeide getallen doen denken aan het Oude Testament: in de oude Griekse vertaling van Genesis 10 telt de lijst van volken op aarde er tweeënzeventig, en Mozes koos zeventig oudsten uit."
             },
             {
                 vraag: "Hoe heette de bedelaar in de gelijkenis over de rijke man, die in de schoot van Abraham terechtkwam?",
@@ -1721,11 +1721,11 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Lucas 19:13"
             },
             {
-                vraag: "Een 'stadie' was een afstandsmaat. Ongeveer hoe lang was één stadie?",
+                vraag: "Een \"stadie\" was een afstandsmaat. Ongeveer hoe lang was één stadie?",
                 antwoorden: ["Ongeveer 10 meter", "Ongeveer 185 meter", "Ongeveer 1 kilometer", "Ongeveer 5 kilometer"],
                 correct: "Ongeveer 185 meter",
                 bijbelplaats: "Lucas 24:13",
-                uitleg: "Een stadie was ongeveer 185 meter; de precieze lengte verschilde per plaats. Het Griekse woord is stadion, en daar komt ons woord voor het sportveld vandaan: de hardloopbaan in een Grieks stadion was één stadie lang — in Olympia ruim 192 meter. In Nederlandse bijbels staat het meervoud stadiën. Ook het woord stadium komt ervan: zo heette de renbaan in het Latijn. Later ging het 'fase' betekenen, zoals in 'een vroeg stadium' — een afstand is het dan niet meer."
+                uitleg: "Een stadie was ongeveer 185 meter; de precieze lengte verschilde per plaats. Het Griekse woord is stadion, en daar komt ons woord voor het sportveld vandaan: de hardloopbaan in een Grieks stadion was één stadie lang — in Olympia ruim 192 meter. In Nederlandse bijbels staat het meervoud stadiën. Ook het woord stadium komt ervan: zo heette de renbaan in het Latijn. Later ging het \"fase\" betekenen, zoals in \"een vroeg stadium\" — een afstand is het dan niet meer."
             },
             {
                 vraag: "In de gelijkenis van de onrechtvaardige rentmeester was iemand honderd vat olie schuldig. Ongeveer hoeveel liter ging er in één vat?",
@@ -1739,7 +1739,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Ongeveer 220 liter", "Ongeveer 22 liter", "Ongeveer 50 liter", "Ongeveer 2200 liter"],
                 correct: "Ongeveer 220 liter",
                 bijbelplaats: "Lucas 16:7",
-                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. In nieuwere Nederlandse bijbels staat 'zakken', in de Statenvertaling 'mudden'. Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
+                uitleg: "In het Grieks staat er <span class='grieks'>κόρος</span> (koros), een oude Hebreeuwse maat. In nieuwere Nederlandse bijbels staat \"zakken\", in de Statenvertaling \"mudden\". Maar het was geen zak zoals wij die kennen: één kor was volgens de meeste schattingen ongeveer 220 liter. Omdat tussen de korrels lucht zit, weegt dat zo'n 170 kilo tarwe. Honderd van die zakken is dus ruim zeventien ton graan — een enorme schuld."
             },
             {
                 vraag: "Bij het Laatste Avondmaal sprak Jezus over een bijzondere afspraak tussen God en de mensen. Hoe noemde Hij die?",
@@ -1770,7 +1770,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Bestuurder over een deel van een verdeeld rijk, lager in rang dan een koning", "Opperbevelhebber van het Romeinse leger in een provincie, benoemd door de keizer zelf", "Hogepriester die de tempeldienst in Jeruzalem leidde", "Rechter in de Hoge Raad, de hoogste Joodse rechtbank"],
                 correct: "Bestuurder over een deel van een verdeeld rijk, lager in rang dan een koning",
                 bijbelplaats: "Lucas 3:1-2",
-                uitleg: "Toen Herodes de Grote stierf, verdeelde keizer Augustus zijn rijk onder drie zonen. Geen van hen kreeg de titel koning: Archelaüs werd etnarch, 'heerser over een volk', en Antipas en Filippus werden tetrarch. Tetrarch betekent letterlijk heerser over een vierde deel, in het Nederlands viervorst. In de praktijk was het de titel voor een vorst van lagere rang dan een koning.\n\nIn de eerste twee verzen van hoofdstuk 3 noemt Lucas de keizer, de stadhouder, drie tetrarchen én twee hogepriesters — hij zet het verhaal daarmee heel precies op de kaart van de wereldgeschiedenis."
+                uitleg: "Toen Herodes de Grote stierf, verdeelde keizer Augustus zijn rijk onder drie zonen. Geen van hen kreeg de titel koning: Archelaüs werd etnarch, \"heerser over een volk\", en Antipas en Filippus werden tetrarch. Tetrarch betekent letterlijk heerser over een vierde deel, in het Nederlands viervorst. In de praktijk was het de titel voor een vorst van lagere rang dan een koning.\n\nIn de eerste twee verzen van hoofdstuk 3 noemt Lucas de keizer, de stadhouder, drie tetrarchen én twee hogepriesters — hij zet het verhaal daarmee heel precies op de kaart van de wereldgeschiedenis."
             },
             {
                 vraag: "De Herodes die Jezus verhoorde, was niet dezelfde als de Herodes uit het kerstverhaal. Hoe zat dat?",
@@ -1875,7 +1875,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Petrus", "Lazarus", "Johannes", "Nikodemus"],
                 correct: "Lazarus",
                 bijbelplaats: "Johannes 11:1-44",
-                uitleg: "In het Nieuwe Testament komen twee mannen met de naam Lazarus voor, en ze hebben niets met elkaar te maken. Deze Lazarus heeft echt geleefd: hij was een vriend van Jezus, de broer van Marta en Maria uit Betanië. De andere Lazarus is een bedelaar in een gelijkenis die Jezus vertelt (Lucas 16:19-31). De naam is een vorm van Eleazar en betekent 'God heeft geholpen'. Het was in die tijd een veelvoorkomende naam."
+                uitleg: "In het Nieuwe Testament komen twee mannen met de naam Lazarus voor, en ze hebben niets met elkaar te maken. Deze Lazarus heeft echt geleefd: hij was een vriend van Jezus, de broer van Marta en Maria uit Betanië. De andere Lazarus is een bedelaar in een gelijkenis die Jezus vertelt (Lucas 16:19-31). De naam is een vorm van Eleazar en betekent \"God heeft geholpen\". Het was in die tijd een veelvoorkomende naam."
             },
             {
                 vraag: "Wat zagen de leerlingen Jezus doen toen zij 's avonds in de boot het meer overstaken?",
@@ -1909,19 +1909,19 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 2:13-22"
             },
             {
-                vraag: "Jezus zei: 'Ik ben de weg, de waarheid en ___.' Wat hoort er op de open plek?",
+                vraag: "Jezus zei: \"Ik ben de weg, de waarheid en ___.\" Wat hoort er op de open plek?",
                 antwoorden: ["het leven", "het licht", "de liefde", "de vrede"],
                 correct: "het leven",
                 bijbelplaats: "Johannes 14:6"
             },
             {
-                vraag: "Jezus noemde Zichzelf 'de goede ___'. Welk woord hoort op de open plek?",
+                vraag: "Jezus noemde Zichzelf \"de goede ___\". Welk woord hoort op de open plek?",
                 antwoorden: ["herder", "koning", "leraar", "visser"],
                 correct: "herder",
                 bijbelplaats: "Johannes 10:11"
             },
             {
-                vraag: "Jezus zei: 'Ik ben het licht van de ___.' Welk woord hoort op de open plek?",
+                vraag: "Jezus zei: \"Ik ben het licht van de ___.\" Welk woord hoort op de open plek?",
                 antwoorden: ["wereld", "hemel", "nacht", "zon"],
                 correct: "wereld",
                 bijbelplaats: "Johannes 8:12"
@@ -1942,12 +1942,12 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
         advanced: [
             {
                 vraag: "Hoe begint het evangelie van Johannes?",
-                antwoorden: ["Met de geboorte van Jezus", "Met de woorden 'In het begin was het Woord'", "Met een geslachtsregister vanaf Abraham", "Met de vlucht van Jozef en Maria naar het land Egypte"],
-                correct: "Met de woorden 'In het begin was het Woord'",
+                antwoorden: ["Met de geboorte van Jezus", "Met de woorden \"In het begin was het Woord\"", "Met een geslachtsregister vanaf Abraham", "Met de vlucht van Jozef en Maria naar het land Egypte"],
+                correct: "Met de woorden \"In het begin was het Woord\"",
                 bijbelplaats: "Johannes 1:1"
             },
             {
-                vraag: "Jezus spreekt met de Samaritaanse vrouw over 'levend water'. Wat belooft Hij aan wie daarvan drinkt?",
+                vraag: "Jezus spreekt met de Samaritaanse vrouw over \"levend water\". Wat belooft Hij aan wie daarvan drinkt?",
                 antwoorden: ["Eeuwig leven", "Een lang leven op aarde", "Dat hij nooit meer water uit de put hoeft te halen", "Genezing van ziekten"],
                 correct: "Eeuwig leven",
                 bijbelplaats: "Johannes 4:13-15 · Jeremia 2:13",
@@ -1972,7 +1972,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 13:34-35"
             },
             {
-                vraag: "Jezus beloofde Zijn leerlingen dat na Zijn vertrek 'de Trooster' of 'de Pleitbezorger' zou komen. Wie of wat bedoelde Hij daarmee?",
+                vraag: "Jezus beloofde Zijn leerlingen dat na Zijn vertrek \"de Trooster\" of \"de Pleitbezorger\" zou komen. Wie of wat bedoelde Hij daarmee?",
                 antwoorden: ["Engelen", "De Heilige Geest", "Een profeet", "Een nieuw boek"],
                 correct: "De Heilige Geest",
                 bijbelplaats: "Johannes 14:16-17, 26"
@@ -2002,13 +2002,13 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 10:7-9"
             },
             {
-                vraag: "Jezus vergeleek Zichzelf met een plant: 'Ik ben de ware ___.' Welke plant noemde Hij?",
+                vraag: "Jezus vergeleek Zichzelf met een plant: \"Ik ben de ware ___.\" Welke plant noemde Hij?",
                 antwoorden: ["wijnstok", "olijfboom", "vijgenboom", "palmboom"],
                 correct: "wijnstok",
                 bijbelplaats: "Johannes 15:1"
             },
             {
-                vraag: "Jezus zei: 'Ik ben het ___ dat leven geeft.' Welk woord hoort op de open plek?",
+                vraag: "Jezus zei: \"Ik ben het ___ dat leven geeft.\" Welk woord hoort op de open plek?",
                 antwoorden: ["brood", "water", "zout", "vuur"],
                 correct: "brood",
                 bijbelplaats: "Johannes 6:35"
@@ -2064,7 +2064,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 bijbelplaats: "Johannes 11:17"
             },
             {
-                vraag: "Welke leerling vroeg in de afscheidsrede: 'Heer, laat ons de Vader zien'?",
+                vraag: "Welke leerling vroeg in de afscheidsrede: \"Heer, laat ons de Vader zien\"?",
                 antwoorden: ["Petrus", "Filippus", "Tomas", "Matteüs"],
                 correct: "Filippus",
                 bijbelplaats: "Johannes 14:8"
@@ -2109,7 +2109,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 uitleg: "Een vijgenboom gaf koele schaduw. In latere Joodse geschriften lees je dat leraren daar graag zaten om de heilige boeken te bestuderen. Wat Natanaël er precies deed, vertelt Johannes niet. Maar Natanaël begreep meteen: deze man kent mij, terwijl we elkaar nooit ontmoet hebben."
             },
             {
-                vraag: "In het evangelie van Johannes komt telkens een leerling voor die 'de leerling van wie Jezus hield' wordt genoemd, zonder dat zijn naam erbij staat. Wie is het volgens de vroege kerk?",
+                vraag: "In het evangelie van Johannes komt telkens een leerling voor die \"de leerling van wie Jezus hield\" wordt genoemd, zonder dat zijn naam erbij staat. Wie is het volgens de vroege kerk?",
                 antwoorden: ["Petrus", "Johannes", "Andreas", "Tomas"],
                 correct: "Johannes",
                 bijbelplaats: "Johannes 13:23; 19:26; 21:24 · Irenaeus, Tegen de ketterijen 3.1.1",
@@ -2120,7 +2120,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Vijftig el (ruim twintig meter)", "Honderd el (ruim veertig meter)", "Tweehonderd el (ongeveer negentig meter)", "Vijfhonderd el (ruim tweehonderd meter)"],
                 correct: "Tweehonderd el (ongeveer negentig meter)",
                 bijbelplaats: "Johannes 21:8",
-                uitleg: "Een el was ongeveer 45 centimeter: de lengte van de onderarm van een volwassene, van de elleboog tot de vingertoppen. Tweehonderd el is dus zo'n negentig meter — bijna de lengte van een voetbalveld. Pas toen het net vol zat, zei Johannes tegen Petrus: 'Het is de Heer!'"
+                uitleg: "Een el was ongeveer 45 centimeter: de lengte van de onderarm van een volwassene, van de elleboog tot de vingertoppen. Tweehonderd el is dus zo'n negentig meter — bijna de lengte van een voetbalveld. Pas toen het net vol zat, zei Johannes tegen Petrus: \"Het is de Heer!\""
             },
             {
                 vraag: "Je kunt in de Dode Zee gaan zwemmen zonder ooit te zinken: je blijft er vanzelf drijven, alsof het water je draagt. Hoe kan dat?",
@@ -2147,7 +2147,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Een gewicht (ruim 300 gram)", "Een gewicht (een halve kilo)", "Een grote som geld, genoeg voor een heel huis", "Een tijdsmaat"],
                 correct: "Een gewicht (ruim 300 gram)",
                 bijbelplaats: "Johannes 12:3",
-                uitleg: "Het woord dat hier met 'pond' vertaald wordt, is een gewichtsmaat van ongeveer 327 gram (een Romeins pond) — het gaat dus om het gewicht van de olie, niet om geld. Een Nederlands pond is 500 gram; een Romeins pond was dus een stuk lichter."
+                uitleg: "Het woord dat hier met \"pond\" vertaald wordt, is een gewichtsmaat van ongeveer 327 gram (een Romeins pond) — het gaat dus om het gewicht van de olie, niet om geld. Een Nederlands pond is 500 gram; een Romeins pond was dus een stuk lichter."
             },
             {
                 vraag: "Maria uit Betanië zalfde Jezus' voeten met heel kostbare nardusolie. Hoeveel was die olie ongeveer waard?",
@@ -2166,24 +2166,24 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 ],
                 correct: "Rond het middaguur (12 uur)",
                 bijbelplaats: "Johannes 4:6",
-                uitleg: "Geteld vanaf zonsopgang is het 'zesde uur' ongeveer twaalf uur 's middags: het heetst van de dag. Water putten deed men meestal tegen de avond, als het koeler was (Genesis 24:11). Dit was dus een ongewone tijd om water te halen, en Jezus was moe van de reis."
+                uitleg: "Geteld vanaf zonsopgang is het \"zesde uur\" ongeveer twaalf uur 's middags: het heetst van de dag. Water putten deed men meestal tegen de avond, als het koeler was (Genesis 24:11). Dit was dus een ongewone tijd om water te halen, en Jezus was moe van de reis."
             },
             {
                 vraag: "De vier evangeliën zijn niet allemaal tegelijk geschreven. Als hoeveelste van de vier is het evangelie van Johannes ontstaan?",
                 antwoorden: ["Als eerste", "Als tweede", "Als derde", "Als laatste"],
                 correct: "Als laatste",
                 bijbelplaats: "algemeen",
-                uitleg: "Matteüs, Marcus en Lucas lijken veel op elkaar; ze worden de 'synoptische' evangeliën genoemd. Johannes is heel anders van stijl en wordt door de meeste geleerden als laatste gedateerd, rond het jaar 90 na Christus. Het heet ook wel 'het vierde evangelie'."
+                uitleg: "Matteüs, Marcus en Lucas lijken veel op elkaar; ze worden de \"synoptische\" evangeliën genoemd. Johannes is heel anders van stijl en wordt door de meeste geleerden als laatste gedateerd, rond het jaar 90 na Christus. Het heet ook wel \"het vierde evangelie\"."
             },
             {
-                vraag: "Jezus zei iets bijzonders over Zichzelf: 'Voordat ___ er was, ben Ik.' Hij bedoelde dat Hij al lang vóór deze persoon bestond. Over wie ging het?",
+                vraag: "Jezus zei iets bijzonders over Zichzelf: \"Voordat ___ er was, ben Ik.\" Hij bedoelde dat Hij al lang vóór deze persoon bestond. Over wie ging het?",
                 antwoorden: ["Abraham", "Mozes", "David", "Noach"],
                 correct: "Abraham",
                 bijbelplaats: "Johannes 8:58",
-                uitleg: "Jezus zegt niet 'was Ik', maar 'ben Ik'. Dat doet denken aan de naam waarmee God Zich aan Mozes bekendmaakte: 'Ik ben' (Exodus 3:14). Jezus zegt hiermee dat Hij er altijd al was, net als God. Daar begint Johannes zijn evangelie ook mee: 'In het begin was het Woord, het Woord was bij God en het Woord was God' (Johannes 1:1). Wie niet geloofde dat Jezus Gods Zoon was, vond dit godslastering: een mens die zegt dat hij God is. Daarom raapten sommige toehoorders stenen op. Maar Jezus verborg Zich en verliet de tempel (Johannes 8:59)."
+                uitleg: "Jezus zegt niet \"was Ik\", maar \"ben Ik\". Dat doet denken aan de naam waarmee God Zich aan Mozes bekendmaakte: \"Ik ben\" (Exodus 3:14). Jezus zegt hiermee dat Hij er altijd al was, net als God. Daar begint Johannes zijn evangelie ook mee: \"In het begin was het Woord, het Woord was bij God en het Woord was God\" (Johannes 1:1). Wie niet geloofde dat Jezus Gods Zoon was, vond dit godslastering: een mens die zegt dat hij God is. Daarom raapten sommige toehoorders stenen op. Maar Jezus verborg Zich en verliet de tempel (Johannes 8:59)."
             },
             {
-                vraag: "Jezus zei: 'Ik ben de goede herder.' Wat doet de goede herder voor Zijn schapen?",
+                vraag: "Jezus zei: \"Ik ben de goede herder.\" Wat doet de goede herder voor Zijn schapen?",
                 antwoorden: [
                     "Hij geeft Zijn leven voor de schapen",
                     "Hij verkoopt ze",
@@ -2225,7 +2225,7 @@ Jezus werd gekruisigd rond het Pesachfeest, in het voorjaar. Dag en nacht zijn d
                 antwoorden: ["Vooral Aramees, daarnaast Hebreeuws en Grieks", "Alleen Hebreeuws, want dat was de taal van de Bijbel", "Alleen Latijn, want de Romeinen waren de baas", "Aramees in het noorden en Grieks in het zuiden"],
                 correct: "Vooral Aramees, daarnaast Hebreeuws en Grieks",
                 bijbelplaats: "Johannes 19:20",
-                uitleg: "Thuis en op straat sprak men meestal Aramees — dat is de taal van Talita koemi, Effata en Abba. Het is een heel andere taal dan het Armeens van Armenië: Aramees is genoemd naar Aram, een streek in het huidige Syrië. In de tijd van Jezus sprak men het ook daar, en in het gebied dat nu Irak heet. Hebreeuws was de taal van de heilige boeken en werd voorgelezen in de synagoge; sommigen spraken het ook in het dagelijks leven. Het lijkt op Aramees zoals Nederlands op Duits lijkt. Grieks was de grote taal van het oostelijke deel van het Romeinse Rijk. Veel mensen spraken het, vooral in de steden en bij handel en reizen. Daarom zijn alle boeken van het Nieuwe Testament die we kennen in het Grieks geschreven.\n\nLatijn hoorde vooral bij het Romeinse leger en de Romeinse bestuurders.\n\nDat verklaart het bordje boven het kruis: Pilatus liet het opschrift in het Hebreeuws, Latijn en Grieks zetten, zodat iedereen het kon lezen. Met 'Hebreeuws' kan Johannes hier ook het Aramees bedoelen: hij gebruikt dat woord ook voor Aramese namen, zoals Golgota (Johannes 19:17)."
+                uitleg: "Thuis en op straat sprak men meestal Aramees — dat is de taal van Talita koemi, Effata en Abba. Het is een heel andere taal dan het Armeens van Armenië: Aramees is genoemd naar Aram, een streek in het huidige Syrië. In de tijd van Jezus sprak men het ook daar, en in het gebied dat nu Irak heet. Hebreeuws was de taal van de heilige boeken en werd voorgelezen in de synagoge; sommigen spraken het ook in het dagelijks leven. Het lijkt op Aramees zoals Nederlands op Duits lijkt. Grieks was de grote taal van het oostelijke deel van het Romeinse Rijk. Veel mensen spraken het, vooral in de steden en bij handel en reizen. Daarom zijn alle boeken van het Nieuwe Testament die we kennen in het Grieks geschreven.\n\nLatijn hoorde vooral bij het Romeinse leger en de Romeinse bestuurders.\n\nDat verklaart het bordje boven het kruis: Pilatus liet het opschrift in het Hebreeuws, Latijn en Grieks zetten, zodat iedereen het kon lezen. Met \"Hebreeuws\" kan Johannes hier ook het Aramees bedoelen: hij gebruikt dat woord ook voor Aramese namen, zoals Golgota (Johannes 19:17)."
             },
             {
                 vraag: "Op de bruiloft in Kana proefde de \"ceremoniemeester\" de wijn. Wat was zijn taak?",
@@ -6768,7 +6768,7 @@ vragenData["Openbaring"] = {
             uitleg: "Met dat gebaar laten ze zien: alle eer hoort bij God. Wat ze zelf gekregen hebben, geven ze aan Hem terug."
         },
         {
-            vraag: "Aan weerskanten van de rivier staat de levensboom, die twaalf keer per jaar vrucht draagt. Ook de bladeren hebben een doel. Waar zijn de bladeren voor?",
+            vraag: "Aan weerskanten van de rivier staat een bijzondere boom, die twaalf keer per jaar vrucht draagt. Ook de bladeren hebben een doel. Waar zijn de bladeren voor?",
             antwoorden: ["Om de volken te genezen", "Om erop te schrijven", "Om er thee van te zetten", "Om de stad mee te versieren"],
             correct: "Om de volken te genezen",
             bijbelplaats: "Openbaring 22:2 · Ezechiël 47:12",
@@ -6829,7 +6829,8 @@ vragenData["Openbaring"] = {
             vraag: "In de nieuwe stad stroomt een heldere rivier, en daarlangs groeit een bijzondere boom. Welke boom is dat?",
             antwoorden: ["De boom van het leven", "De olijfboom", "De wijnstok", "De vijgenboom"],
             correct: "De boom van het leven",
-            bijbelplaats: "Openbaring 22:1-2"
+            bijbelplaats: "Openbaring 22:1-2 · Genesis 2:9; 3:22-24",
+            uitleg: "Deze boom stond al in de tuin van Eden, helemaal aan het begin van de Bijbel. Na de zondeval konden de mensen er niet meer bij. Aan het eind van de Bijbel staat hij er weer: het verhaal is rond."
         },
         {
             vraag: "Op de twaalf poorten van het nieuwe Jeruzalem staan twaalf namen geschreven. Van wie zijn die namen?",
@@ -6854,13 +6855,15 @@ vragenData["Openbaring"] = {
             vraag: "De stadsmuur van het nieuwe Jeruzalem heeft twaalf poorten, en elke poort is uit één stuk gemaakt van hetzelfde bijzondere materiaal. Welk materiaal is dat?",
             antwoorden: ["Parels", "Goud", "Zilver", "Diamant"],
             correct: "Parels",
-            bijbelplaats: "Openbaring 21:21"
+            bijbelplaats: "Openbaring 21:21",
+            uitleg: "Elke poort was één enkele, reusachtige parel. Daar komt ons woord \"parelpoort\" vandaan."
         },
         {
             vraag: "Johannes beschrijft het nieuwe Jeruzalem heel uitgebreid. Toch ziet hij één gebouw er niet, omdat God en het Lam zelf die plaats innemen. Wat ontbreekt er in het nieuwe Jeruzalem?",
             antwoorden: ["De tempel", "De stadsmuur", "De poorten", "De rivier"],
             correct: "De tempel",
-            bijbelplaats: "Openbaring 21:22"
+            bijbelplaats: "Openbaring 21:22",
+            uitleg: "Een tempel was de plek waar God tussen Zijn volk woonde. In de nieuwe stad is God zelf overal aanwezig. Daarom is er geen tempel meer nodig."
         },
         {
             vraag: "De nieuwe stad heeft geen zon en geen maan nodig, en toch is het er nooit donker. Hoe komt dat?",
@@ -6872,19 +6875,22 @@ vragenData["Openbaring"] = {
             vraag: "Een engel geeft Johannes een klein boekrolletje en zegt dat hij het moet opeten. Hoe smaakt het in zijn mond?",
             antwoorden: ["Zo zoet als honing", "Zo droog als papier", "Zo zout als zeewater", "Zo zuur als een citroen"],
             correct: "Zo zoet als honing",
-            bijbelplaats: "Openbaring 10:9-10"
+            bijbelplaats: "Openbaring 10:9-10 · Ezechiël 3:3",
+            uitleg: "In zijn buik werd het daarna bitter. Ook de profeet Ezechiël moest ooit een boekrol opeten, en ook die smaakte zoet als honing. Gods woord is goed, maar het brengt soms ook een zware boodschap."
         },
         {
             vraag: "Rondom Gods troon ziet Johannes vier levende wezens. Het eerste lijkt op een leeuw, het tweede op een jonge stier en het vierde op een vliegende arend. Waar lijkt het gezicht van het derde wezen op?",
             antwoorden: ["Een mens", "Een paard", "Een slang", "Een vis"],
             correct: "Een mens",
-            bijbelplaats: "Openbaring 4:7"
+            bijbelplaats: "Openbaring 4:7 · Ezechiël 1:10",
+            uitleg: "Ezechiël zag ook al zulke wezens. Later werden ze de tekens van de vier evangelisten: de mens voor Matteüs, de leeuw voor Marcus, de stier voor Lucas en de arend voor Johannes. Je ziet ze nog vaak in kerken."
         },
         {
             vraag: "De stadsmuur rust op twaalf fundamenten, en op elk fundament staat een naam gegraveerd. Van wie waren deze namen?",
             antwoorden: ["Van de twaalf apostelen", "Van de twaalf stammen van Israël", "Van de twaalf engelen", "Van de twaalf koningen"],
             correct: "Van de twaalf apostelen",
-            bijbelplaats: "Openbaring 21:14"
+            bijbelplaats: "Openbaring 21:14",
+            uitleg: "Op de poorten staan de namen van de twaalf stammen van Israël, op de fundamenten die van de twaalf apostelen. Zo horen Gods volk van het Oude en van het Nieuwe Testament samen bij de stad."
         },
         {
             vraag: "De hoofdstraat van de nieuwe stad was van zuiver goud, maar Johannes schrijft dat het er heel anders uitzag dan goud normaal doet. Waarop leek die straat?",
@@ -6931,7 +6937,8 @@ vragenData["Openbaring"] = {
             vraag: "De gemeente van Laodicea dacht dat ze rijk was en niets nodig had. Wat raadt Jezus hun juist aan van Hem te krijgen?",
             antwoorden: ["Goud, witte kleren en zalf voor hun ogen", "Een nieuwe tempel, een kroon en een zwaard", "Brood, wijn en olijfolie", "Een huis, een akker en een kudde schapen"],
             correct: "Goud, witte kleren en zalf voor hun ogen",
-            bijbelplaats: "Openbaring 3:17-18"
+            bijbelplaats: "Openbaring 3:17-18",
+            uitleg: "Laodicea was een rijke stad. Na een zware aardbeving bouwden de inwoners haar met hun eigen geld weer op. De stad was bekend om haar wol, en er was een beroemde artsenschool. Juist daar zegt Jezus: wat jullie echt nodig hebben, zijn Mijn goud, Mijn kleren en Mijn zalf."
         }
     ]
 };
