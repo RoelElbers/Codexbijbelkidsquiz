@@ -4909,19 +4909,22 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "Paulus waarschuwt tegen de jacht op geld met een nuchtere waarheid over geboorte en dood. Wat schrijft hij?",
             antwoorden: ["We hebben niets meegebracht in de wereld, en nemen er ook niets uit mee", "Wie veel bezit heeft, hoeft zich geen zorgen te maken", "Wie veel geld heeft, kan alles kopen waar hij gelukkig van wordt", "Wie arm geboren wordt, blijft altijd arm"],
             correct: "We hebben niets meegebracht in de wereld, en nemen er ook niets uit mee",
-            bijbelplaats: "1 Timoteüs 6:7"
+            bijbelplaats: "1 Timoteüs 6:7 · Job 1:21",
+            uitleg: "Job zei eeuwen eerder bijna hetzelfde, toen hij alles kwijtraakte: naakt ben ik geboren, en naakt ga ik weer heen. Wat echt telt, kun je niet kopen."
         },
         {
             vraag: "Tegen het einde van 1 Timoteüs staat een lofzang op God. Met welke titel wordt God daar genoemd?",
             antwoorden: ["De Koning der koningen en de Heer der heren", "De Rots waarop Israël altijd kon bouwen", "De Beschermer van alle zeevaarders", "De Wijnstok waar de gelovigen als ranken aan zitten"],
             correct: "De Koning der koningen en de Heer der heren",
-            bijbelplaats: "1 Timoteüs 6:15"
+            bijbelplaats: "1 Timoteüs 6:15 · Openbaring 19:16",
+            uitleg: "In het boek Openbaring krijgt Jezus precies dezelfde titel: Koning der koningen en Heer der heren."
         },
         {
             vraag: "Paulus zegt tegen Timoteüs: \"wakker het vuur weer aan.\" Wat bedoelt hij?",
             antwoorden: ["Gebruik de gave die God je heeft gegeven", "Word vuriger in het straffen van zonde", "Vernieuw je band met de gemeente", "Bid dag en nacht zonder ophouden"],
             correct: "Gebruik de gave die God je heeft gegeven",
-            bijbelplaats: "2 Timoteüs 1:6"
+            bijbelplaats: "2 Timoteüs 1:6",
+            uitleg: "Een vuur dat je niet opstookt, dooft langzaam uit. Zo is het ook met een gave van God: je moet hem blijven gebruiken. Timoteüs had die gave gekregen toen Paulus hem de handen oplegde."
         },
         {
             vraag: "Paulus gebruikt in 2 Timoteüs drie beelden uit het gewone leven voor iemand die Christus dient. Welke drie noemt hij?",
@@ -4936,22 +4939,24 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "2 Timoteüs 2:9"
         },
         {
-            vraag: "In een groot huis staan voorwerpen van goud en zilver, maar ook van hout en aardewerk. Wat moet iemand volgens Paulus doen om een voorwerp voor bijzonder gebruik te worden?",
+            vraag: "In een groot huis staan voorwerpen van goud en zilver, maar ook van hout en aardewerk. Wat moet iemand doen om zelf zo'n voorwerp voor bijzonder gebruik te worden?",
             antwoorden: ["Zichzelf reinigen van het verkeerde", "Rijk worden", "Veel leren", "Een zo hoog mogelijke functie in de gemeente krijgen"],
             correct: "Zichzelf reinigen van het verkeerde",
             bijbelplaats: "2 Timoteüs 2:20-21"
         },
         {
-            vraag: "Paulus schrijft dat er voor hem een \"krans\" klaarligt. Wat voor krans?",
+            vraag: "Paulus schrijft dat er voor hem een \"krans\" klaarligt. Wat voor krans is dat?",
             antwoorden: ["De krans van de gerechtigheid", "Een krans van bloemen", "Een krans van veren", "De lauwerkrans van de keizer"],
             correct: "De krans van de gerechtigheid",
-            bijbelplaats: "2 Timoteüs 4:8"
+            bijbelplaats: "2 Timoteüs 4:8",
+            uitleg: "Paulus zegt erbij dat die krans niet alleen voor hem klaarligt, maar voor iedereen die met verlangen uitkijkt naar de komst van Jezus."
         },
         {
             vraag: "In 2 Timoteüs schrijft Paulus verdrietig over Demas, een medewerker die hem in de steek heeft gelaten. Wat was de reden dat Demas wegging?",
             antwoorden: ["Hij hield meer van deze wereld", "Hij werd ziek en moest naar huis", "Hij was het niet eens met Paulus' leer", "Hij werd zelf gevangengenomen"],
             correct: "Hij hield meer van deze wereld",
-            bijbelplaats: "2 Timoteüs 4:10"
+            bijbelplaats: "2 Timoteüs 4:10 · Kolossenzen 4:14 · Filemon 24",
+            uitleg: "Eerder deed Demas nog de groeten in de brieven aan de Kolossenzen en aan Filemon. Paulus noemde hem toen zijn medewerker."
         },
         {
             vraag: "Wie zegt Paulus in 2 Timoteüs dat nog bij hem is?",
@@ -4963,13 +4968,15 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "Welke spullen vraagt Paulus aan Timoteüs om voor hem mee te brengen?",
             antwoorden: ["Zijn mantel, zijn boekrollen en vooral de perkamenten", "Brood, water en een olielamp", "Een zwaard, een schild en zijn brieven", "Vijgen, dadels en een kruik honing"],
             correct: "Zijn mantel, zijn boekrollen en vooral de perkamenten",
-            bijbelplaats: "2 Timoteüs 4:13"
+            bijbelplaats: "2 Timoteüs 4:13, 21",
+            uitleg: "Een paar zinnen verder vraagt Paulus of Timoteüs vóór de winter wil komen. In de gevangenis was het koud, en Paulus wilde graag zijn eigen mantel en boeken bij zich hebben."
         },
         {
             vraag: "Toen Paulus zich voor de rechter moest verdedigen, kwam er niemand voor hem op. Iedereen liet hem in de steek. Wat schrijft hij daarover?",
             antwoorden: ["Ik bid dat het hun niet wordt aangerekend", "Ik zal het hun nooit vergeven", "Ik ga nooit meer met hen praten", "Ik had het kunnen weten"],
             correct: "Ik bid dat het hun niet wordt aangerekend",
-            bijbelplaats: "2 Timoteüs 4:16"
+            bijbelplaats: "2 Timoteüs 4:16 · Lucas 23:34 · Handelingen 7:60",
+            uitleg: "Zo deed Jezus ook aan het kruis, en Stefanus toen hij gestenigd werd: ze baden voor de mensen die hun kwaad deden."
         },
         {
             vraag: "Paulus vertrok zelf en liet Titus achter om het werk af te maken. Wat moest Titus in elke stad regelen?",
@@ -4984,7 +4991,7 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "Titus 2:2-6"
         },
         {
-            vraag: "Paulus liet Titus achter op Kreta. Wat voor eiland was dat?",
+            vraag: "Wat voor eiland was Kreta in de tijd van Paulus?",
             antwoorden: ["Een groot eiland in de Middellandse Zee met veel steden en havens", "Een klein rotseiland waar bijna niemand woonde", "Een eiland vlak voor de kust van Israël", "Een onbewoond eiland waar schepen alleen bij storm kwamen"],
             correct: "Een groot eiland in de Middellandse Zee met veel steden en havens",
             bijbelplaats: "Titus 1:5 · Handelingen 2:11; 27:7-12",
@@ -4994,7 +5001,8 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "In de tijd van Paulus schreven mensen onder andere op perkament. Wat is perkament?",
             antwoorden: ["Dun bewerkte dierenhuid om op te schrijven", "Fijn geweven linnen om boekrollen in te wikkelen", "Dunne houten plankjes met was erop", "Geperst riet uit Egypte"],
             correct: "Dun bewerkte dierenhuid om op te schrijven",
-            bijbelplaats: "2 Timoteüs 4:13"
+            bijbelplaats: "2 Timoteüs 4:13",
+            uitleg: "Perkament was duurder dan papyrus, het geperste riet uit Egypte, maar het ging veel langer mee. Het woord komt van de stad Pergamum, waar veel perkament gemaakt werd. Pergamum is ook een van de zeven steden uit Openbaring."
         }
     ]
 };
