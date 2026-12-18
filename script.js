@@ -6175,8 +6175,8 @@ vragenData["Petrus & Judas"] = {
         },
         {
             vraag: "Welke bijzondere titel geeft Petrus aan Jezus, die over alle gelovigen waakt?",
-            antwoorden: ["De hoogste herder (Opperherder)", "De herder van de apostelen", "De tempelherder", "De herder van Jeruzalem"],
-            correct: "De hoogste herder (Opperherder)",
+            antwoorden: ["De Opperherder, de hoogste herder van allemaal", "De herder van de apostelen", "De tempelherder", "De herder van Jeruzalem"],
+            correct: "De Opperherder, de hoogste herder van allemaal",
             bijbelplaats: "1 Petrus 5:1-4 · Johannes 21:15-17",
             uitleg: "Jezus had Petrus zelf gevraagd: \"Hoed Mijn schapen.\" In zijn brief noemt Petrus zichzelf een van de oudsten, en Jezus de Opperherder. Jezus blijft de eigenlijke herder van alle gelovigen."
         },
@@ -6275,7 +6275,7 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 4:8"
         },
         {
-            vraag: "Johannes zegt: als we onze fouten (zonden) eerlijk aan God vertellen, wat doet God dan volgens hem?",
+            vraag: "Johannes zegt: als we onze fouten (zonden) eerlijk aan God vertellen, wat doet God dan?",
             antwoorden: ["Hij vergeeft ze en maakt ons weer schoon", "Hij vergeeft ze als we het niet meer doen", "Hij vergeeft ze na verloop van tijd", "Hij vergeeft alleen onze kleine zonden"],
             correct: "Hij vergeeft ze en maakt ons weer schoon",
             bijbelplaats: "1 Johannes 1:9"
@@ -6287,20 +6287,20 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 3:18"
         },
         {
-            vraag: "Johannes zegt: wie beweert dat hij van God houdt, maar zijn broeder of zuster haat — wat is zo iemand volgens hem?",
+            vraag: "Johannes zegt: wie beweert dat hij van God houdt, maar zijn broeder of zuster haat — wat is zo iemand dan?",
             antwoorden: ["Een leugenaar", "Een dwaas", "Een zwakke gelovige", "Iemand die het nog moet leren"],
             correct: "Een leugenaar",
             bijbelplaats: "1 Johannes 4:20"
         },
         {
-            vraag: "Wat verdrijft volgens Johannes de angst helemaal?",
+            vraag: "Johannes schrijft dat iets de angst helemaal verdrijft. Wat is dat?",
             antwoorden: ["De volmaakte liefde", "Een sterk geloof", "Veel kennis van God", "Het houden van de geboden"],
             correct: "De volmaakte liefde",
             bijbelplaats: "1 Johannes 4:17-18",
             uitleg: "Johannes zegt dat liefde en angst uiteindelijk niet bij elkaar passen. In de verzen hieromheen spreekt hij over de dag van het oordeel, en hij schrijft dat angst met straf te maken heeft. Wie leert vertrouwen op Gods liefde, hoeft daar niet bang voor te zijn. Dat betekent niet dat een gelovige nooit bang kan zijn; Johannes laat zien welke kant Gods liefde met een mens op wil."
         },
         {
-            vraag: "Johannes schrijft over de Zoon, Jezus. Wat heeft volgens hem iedereen die de Zoon heeft?",
+            vraag: "Johannes schrijft over de Zoon, Jezus. Wat heeft iedereen die de Zoon heeft?",
             antwoorden: ["Het leven", "Een eigen huis", "Veel vrienden", "Goede cijfers op school"],
             correct: "Het leven",
             bijbelplaats: "1 Johannes 5:12"
@@ -6309,7 +6309,8 @@ vragenData["Brieven van Johannes"] = {
             vraag: "Wat zegt Johannes dat zijn allergrootste blijdschap is?",
             antwoorden: ["Horen dat zijn 'kinderen' in de waarheid leven", "Horen dat de gemeente groeit", "Horen dat iedereen hem bewondert", "Horen dat zijn brieven overal gelezen worden"],
             correct: "Horen dat zijn 'kinderen' in de waarheid leven",
-            bijbelplaats: "3 Johannes 4"
+            bijbelplaats: "3 Johannes 4",
+            uitleg: "Met zijn \"kinderen\" bedoelt Johannes niet zijn eigen kinderen, maar de gelovigen voor wie hij zorgde, zoals een vader voor zijn kinderen zorgt."
         },
         {
             vraag: "Johannes spreekt de gelovigen in zijn brief vaak aan met een liefdevol woord. Welk woord gebruikt hij?",
@@ -6318,16 +6319,17 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 2:1"
         },
         {
-            vraag: "Johannes gebruikt het beeld van wandelen. Iemand zegt dat hij bij God hoort, maar leeft daar niet naar. Hoe wandelt zo iemand volgens Johannes?",
+            vraag: "Johannes gebruikt het beeld van wandelen. Iemand zegt dat hij bij God hoort, maar leeft daar niet naar. Hoe wandelt zo iemand?",
             antwoorden: ["Wandelen in het donker", "Wandelen in de woestijn", "Wandelen op een doodlopende weg", "Wandelen zonder ergens aan te komen"],
             correct: "Wandelen in het donker",
             bijbelplaats: "1 Johannes 1:6-7"
         },
         {
-            vraag: "Hoe liet God volgens Johannes Zijn grote liefde aan ons zien?",
+            vraag: "Johannes schrijft hoe God Zijn grote liefde aan ons liet zien. Hoe deed Hij dat?",
             antwoorden: ["Hij stuurde Zijn enige Zoon naar de wereld", "Hij bouwde een prachtige tempel", "Hij liet een groot teken zien aan de hemel", "Hij gaf de mensen een koning"],
             correct: "Hij stuurde Zijn enige Zoon naar de wereld",
-            bijbelplaats: "1 Johannes 4:9"
+            bijbelplaats: "1 Johannes 4:9 · Johannes 3:16",
+            uitleg: "Bijna dezelfde woorden staan in een van de bekendste verzen uit de Bijbel: God had de wereld zo lief, dat Hij Zijn enige Zoon gegeven heeft."
         },
         {
             vraag: "Johannes heeft nog veel te vertellen, maar hij wil het niet allemaal met pen en inkt opschrijven. Wat wil hij liever doen?",
