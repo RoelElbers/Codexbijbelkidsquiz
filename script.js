@@ -5746,7 +5746,7 @@ vragenData["Jakobus"] = {
         },
         {
             vraag: "Jakobus schrijft wat je moet doen als je ziek bent. Wat is dat?",
-            antwoorden: ["De oudsten laten komen, om voor je te bidden en je met olie te zalven", "Het stil voor jezelf houden", "Alleen proberen ziek te zijn als je naar school moet", "Naar de tempel in Jeruzalem reizen om te offeren"],
+            antwoorden: ["De oudsten laten komen, om voor je te bidden en je met olie te zalven", "Het stil voor jezelf houden, zodat niemand zich zorgen om je maakt", "Alleen proberen ziek te zijn als je naar school moet", "Naar de tempel in Jeruzalem reizen om te offeren"],
             correct: "De oudsten laten komen, om voor je te bidden en je met olie te zalven",
             bijbelplaats: "Jakobus 5:14",
             uitleg: "De oudsten waren de leiders van de gelovigen. In de katholieke en de orthodoxe kerk is dit vers de basis van de ziekenzalving. Ook in veel andere kerken wordt voor zieken gebeden, en soms worden ze met olie gezalfd."
@@ -5794,7 +5794,7 @@ vragenData["Jakobus"] = {
             vraag: "Hoe noemt Jakobus een geloof waar geen enkele daad uit voortkomt?",
             antwoorden: ["Dood", "Zwak", "Koud", "Klein"],
             correct: "Dood",
-            bijbelplaats: "Jakobus 2:17, 26 · Galaten 5:6",
+            bijbelplaats: "Jakobus 2:17, 26 · Efeziërs 2:8-9 · Galaten 5:6",
             uitleg: "Paulus schrijft dat je niet door je eigen daden gered wordt, maar door geloof. Spreekt Jakobus hem tegen? Nee: Jakobus bedoelt dat echt geloof altijd te zien is in wat je doet. Paulus zegt het zelf ook: het gaat om geloof dat werkt door de liefde."
         },
         {
@@ -5845,7 +5845,7 @@ vragenData["Jakobus"] = {
             antwoorden: ["Aan mensen die nederig zijn", "Aan mensen die trots zijn", "Aan mensen die sterk zijn", "Aan mensen die veel weten"],
             correct: "Aan mensen die nederig zijn",
             bijbelplaats: "Jakobus 4:6 · Spreuken 3:34 · 1 Petrus 5:5",
-            uitleg: "Jakobus haalt hier het boek Spreuken aan: God weerstaat de trotsen, maar de nederigen geeft Hij genade. Ook Petrus gebruikt die zin in zijn eerste brief."
+            uitleg: "Jakobus haalt hier het boek Spreuken aan: de nederigen geeft God genade. Ook Petrus gebruikt die woorden in zijn eerste brief."
         },
         {
             vraag: "Jakobus noemt een rijtje eigenschappen van de wijsheid die van God komt. Welke eigenschap noemt hij als eerste?",
@@ -5877,7 +5877,7 @@ vragenData["Jakobus"] = {
     ],
     expert: [
         {
-            vraag: "Welk klein lichaamsdeel kan volgens Jakobus veel goeds én veel kwaads doen, net zoals een klein vuurtje een heel bos in brand kan zetten?",
+            vraag: "Jakobus noemt een klein lichaamsdeel dat veel goeds én veel kwaads kan doen, net zoals een klein vuurtje een heel bos in brand kan zetten. Welk lichaamsdeel is dat?",
             antwoorden: ["De tong", "Het oog", "De hand", "De voet"],
             correct: "De tong",
             bijbelplaats: "Jakobus 3:5-6"
@@ -5903,13 +5903,14 @@ vragenData["Jakobus"] = {
             uitleg: "Jakobus noemt \"heb je naaste lief als jezelf\" de koninklijke wet. Koninklijk laat zien hoe belangrijk deze wet is en dat ze hoort bij het leven onder Gods koningschap. De \"gouden regel\" is iets anders: behandel anderen zoals je zelf behandeld wilt worden."
         },
         {
-            vraag: "Na drieënhalf jaar droogte bad Elia opnieuw. Wat gebeurde er toen?",
+            vraag: "Jakobus vertelt dat het drieënhalf jaar niet regende nadat Elia erom gebeden had. Toen bad Elia opnieuw. Wat gebeurde er toen?",
             antwoorden: ["De hemel gaf regen en de aarde bracht weer vruchten voort", "De droogte duurde nog drie jaar", "Er kwam een sprinkhanenplaag over het land", "De Jordaan droogde helemaal op"],
             correct: "De hemel gaf regen en de aarde bracht weer vruchten voort",
-            bijbelplaats: "Jakobus 5:17-18 · 1 Koningen 18:42-45"
+            bijbelplaats: "Jakobus 5:17-18 · 1 Koningen 18:42-45",
+            uitleg: "Jakobus noemt Elia als voorbeeld: hij was een mens net als wij, en toch had zijn gebed grote kracht. Daarmee wil Jakobus de gelovigen aanmoedigen om ook zelf te bidden."
         },
         {
-            vraag: "Wat ontvangt volgens Jakobus de mens die moeilijke tijden geduldig doorstaat en van God blijft houden?",
+            vraag: "Jakobus schrijft wat de mens ontvangt die moeilijke tijden geduldig doorstaat en van God blijft houden. Wat is dat?",
             antwoorden: ["De kroon van het leven", "Roem bij alle mensen", "Een makkelijk leven", "Een lang leven op aarde"],
             correct: "De kroon van het leven",
             bijbelplaats: "Jakobus 1:12",
@@ -5931,10 +5932,11 @@ vragenData["Jakobus"] = {
             vraag: "Jakobus zegt: je gelooft dat er één God is? Goed zo! Maar wie geloven dat ook, en beven van angst?",
             antwoorden: ["De demonen", "De engelen", "De profeten", "De koningen"],
             correct: "De demonen",
-            bijbelplaats: "Jakobus 2:19"
+            bijbelplaats: "Jakobus 2:19",
+            uitleg: "Jakobus bedoelt: alleen weten dát God bestaat, is nog geen geloof. Dat weten de demonen ook. Echt geloof is vertrouwen op God, en dat zie je aan hoe je leeft."
         },
         {
-            vraag: "Jakobus waarschuwt: mopper niet op elkaar. Wie staat er volgens hem al voor de deur?",
+            vraag: "Jakobus waarschuwt: mopper niet op elkaar. Wie staat er al voor de deur?",
             antwoorden: ["De Rechter", "De bode", "De leraar", "De belastingontvanger"],
             correct: "De Rechter",
             bijbelplaats: "Jakobus 5:9"
@@ -5947,7 +5949,7 @@ vragenData["Jakobus"] = {
             uitleg: "\"Verstrooiing\", of diaspora, werd gebruikt voor Joden die verspreid buiten het land Israël leefden. In de tijd van Jezus woonden er al heel veel Joden buiten Israël: in Egypte, Babylonië, Klein-Azië, Griekenland en Rome. Op veel plaatsen hadden zij een eigen synagoge. Het Griekse woord diaspora betekent verstrooiing, alsof zaad is uitgestrooid over een groot veld.\n\nJakobus schrijft aan volgelingen van Jezus. Daarom worden de \"twaalf stammen in de verstrooiing\" meestal in verband gebracht met christenen met een Joodse achtergrond die verspreid in verschillende gebieden leefden. Sommige uitleggers verstaan de twaalf stammen nog ruimer als een beeld voor alle christenen."
         },
         {
-            vraag: "Jakobus beschrijft wat volgens God zuivere godsdienst is. Voor welke mensen moeten gelovigen volgens hem bijzonder zorgen?",
+            vraag: "Jakobus beschrijft wat in Gods ogen zuivere godsdienst is. Voor welke mensen moeten gelovigen bijzonder zorgen?",
             antwoorden: ["Voor wezen en weduwen die het moeilijk hebben", "Voor rijke mensen die veel aan de gemeente geven", "Voor Romeinse soldaten die na hun diensttijd naar huis terugkeerden", "Voor reizigers die naar Jeruzalem gaan"],
             correct: "Voor wezen en weduwen die het moeilijk hebben",
             bijbelplaats: "Jakobus 1:27"
