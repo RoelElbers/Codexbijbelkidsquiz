@@ -5629,7 +5629,7 @@ vragenData["Hebreeën"] = {
             antwoorden: ["Hij noemt nergens wie hem geschreven heeft", "Hij is het kortste Bijbelboek", "Hij noemt Jezus nergens", "Het is de langste brief uit de Bijbel"],
             correct: "Hij noemt nergens wie hem geschreven heeft",
             bijbelplaats: "algemeen",
-            uitleg: "In veel oude bijbels heet hij \"de brief van Paulus aan de Hebreeën\". Toch stond dat al in de eerste eeuwen niet vast: sommigen dachten aan Barnabas of Apollos. De kerkvader Origenes schreef: wie de brief geschreven heeft, weet alleen God."
+            uitleg: "In veel oude bijbels heet hij \"de brief van Paulus aan de Hebreeën\". Toch stond dat al in de eerste eeuwen niet vast: sommigen dachten aan Barnabas, Lucas of Clemens van Rome. De kerkvader Origenes schreef: wie de brief geschreven heeft, weet alleen God."
         },
         {
             vraag: "Waarmee vergelijkt Hebreeën de hoop die wij hebben, omdat die ons stevig vasthoudt zodat we niet wegdrijven?",
@@ -5642,7 +5642,8 @@ vragenData["Hebreeën"] = {
             vraag: "Hebreeën 11 noemt een vrouw die op hoge leeftijd nog een kind kreeg, omdat God Zijn belofte hield. Wie was dat?",
             antwoorden: ["Sara", "Rachab", "Ruth", "Mirjam"],
             correct: "Sara",
-            bijbelplaats: "Hebreeën 11:11"
+            bijbelplaats: "Hebreeën 11:11",
+            uitleg: "Abraham en Sara waren allebei al heel oud. Toch vertrouwden ze erop dat God Zijn belofte zou houden, en zo werd hun zoon Isaak geboren. Abraham is in Hebreeën 11 het grote voorbeeld van geloof."
         },
         {
             vraag: "De brief zelf noemt niet aan wie hij geschreven is. Waarom past de latere titel \"Aan de Hebreeën\" goed bij de inhoud?",
