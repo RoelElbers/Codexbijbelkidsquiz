@@ -5354,7 +5354,7 @@ vragenData["Kolossenzen & Filemon"] = {
 vragenData["Hebreeën"] = {
     beginner: [
         {
-            vraag: "Welke man bouwde volgens Hebreeën 11 door zijn geloof een ark?",
+            vraag: "In Hebreeën 11 staat een man die door zijn geloof een ark bouwde. Wie was dat?",
             antwoorden: ["Noach", "Mozes", "Abraham", "Henoch"],
             correct: "Noach",
             bijbelplaats: "Hebreeën 11:7"
@@ -5366,10 +5366,11 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 11:24-27"
         },
         {
-            vraag: "Jezus is in alles op de proef gesteld, net als wij. Wat is volgens Hebreeën het grote verschil met ons?",
+            vraag: "Hebreeën schrijft dat Jezus in alles op de proef gesteld is, net als wij. Wat is het grote verschil met ons?",
             antwoorden: ["Hij zondigde nooit", "Hij werd nooit echt verzocht", "Hij voelde geen pijn of verdriet", "Hij had het altijd makkelijk"],
             correct: "Hij zondigde nooit",
-            bijbelplaats: "Hebreeën 4:15"
+            bijbelplaats: "Hebreeën 4:15",
+            uitleg: "Jezus weet dus hoe het voelt als iets moeilijk is, of als je iets verkeerds wilt doen. Daarom begrijpt Hij ons als wij het moeilijk hebben."
         },
         {
             vraag: "Welke zoon van Adam bracht door zijn geloof een offer dat God aannam?",
@@ -5384,7 +5385,7 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 13:20"
         },
         {
-            vraag: "Waarvoor stuurt God de engelen volgens het begin van Hebreeën eropuit?",
+            vraag: "Aan het begin van Hebreeën staat waarvoor God de engelen eropuit stuurt. Waarvoor doet Hij dat?",
             antwoorden: ["Om de gelovigen te helpen", "Om over de mensen te heersen", "Om de sterren en de planeten te besturen", "Om zelf aanbeden te worden"],
             correct: "Om de gelovigen te helpen",
             bijbelplaats: "Hebreeën 1:14"
@@ -5402,7 +5403,7 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 1:1-2"
         },
         {
-            vraag: "Jezus leeft altijd bij God. Wat doet Hij daar volgens Hebreeën steeds voor ons?",
+            vraag: "Hebreeën schrijft dat Jezus altijd bij God leeft. Wat doet Hij daar steeds voor ons?",
             antwoorden: ["Hij pleit voor ons bij God", "Hij houdt onze fouten bij op een lijst", "Hij wacht tot wij het zelf oplossen", "Hij laat het oordeel over aan de engelen"],
             correct: "Hij pleit voor ons bij God",
             bijbelplaats: "Hebreeën 7:25"
@@ -5420,28 +5421,31 @@ vragenData["Hebreeën"] = {
             bijbelplaats: "Hebreeën 12:14"
         },
         {
-            vraag: "Wat zal God volgens Hebreeën niet vergeten?",
+            vraag: "Hebreeën noemt iets wat God nooit zal vergeten. Wat is dat?",
             antwoorden: ["Het goede dat je uit liefde voor God voor anderen doet", "Elke keer dat je een fout maakte", "Hoeveel je van anderen hebt gekregen", "Hoe vaak je gelijk had"],
             correct: "Het goede dat je uit liefde voor God voor anderen doet",
             bijbelplaats: "Hebreeën 6:10"
         },
         {
-            vraag: "Wat doet God volgens Hebreeën met de zonden die Hij vergeeft?",
+            vraag: "Hebreeën schrijft wat God doet met de zonden die Hij vergeeft. Wat doet Hij ermee?",
             antwoorden: ["Hij denkt er niet meer aan", "Hij bewaart ze voor later", "Hij vertelt ze aan anderen", "Hij straft ze alsnog een beetje"],
             correct: "Hij denkt er niet meer aan",
-            bijbelplaats: "Hebreeën 10:17"
+            bijbelplaats: "Hebreeën 10:17 · Jeremia 31:34",
+            uitleg: "Hebreeën haalt hier een belofte aan van de profeet Jeremia. Wat God vergeeft, houdt Hij je niet meer voor: het is echt voorbij."
         },
         {
-            vraag: "Wat blijft er volgens Hebreeën nog over voor het volk van God?",
+            vraag: "Hebreeën schrijft dat er voor het volk van God nog iets overblijft. Wat is dat?",
             antwoorden: ["Een rust die God heeft beloofd", "Een nieuw land aan de andere kant van de zee", "Een leven zonder moeite hier op aarde", "Een plek alleen voor de sterksten"],
             correct: "Een rust die God heeft beloofd",
-            bijbelplaats: "Hebreeën 4:9"
+            bijbelplaats: "Hebreeën 4:4, 9",
+            uitleg: "Hebreeën gebruikt hier een woord dat aan de sabbat doet denken. Zoals God rustte na de schepping, zo belooft Hij Zijn volk een rust bij Hem."
         },
         {
             vraag: "Hebreeën geeft een mooie belofte van God aan de gelovigen. Wat belooft God?",
             antwoorden: ["Ik zal je nooit in de steek laten", "Ik zal je nooit laten werken", "Ik zal je altijd je zin geven", "Ik zal je nooit iets vragen"],
             correct: "Ik zal je nooit in de steek laten",
-            bijbelplaats: "Hebreeën 13:5"
+            bijbelplaats: "Hebreeën 13:5 · Jozua 1:5",
+            uitleg: "Dezelfde belofte deed God aan Jozua, toen die het volk het beloofde land in moest leiden. Hebreeën laat zien: die belofte geldt ook voor jou."
         },
         {
             vraag: "Wat hebben de gelovigen nodig, zodat ze ontvangen wat God beloofd heeft?",
