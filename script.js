@@ -5965,21 +5965,24 @@ vragenData["Petrus & Judas"] = {
     beginner: [
         {
             vraag: "Petrus schrijft: geef al je zorgen aan God. Welke reden geeft hij daarvoor?",
-            antwoorden: ["Omdat Hij voor jou zorgt", "Omdat Hij alles kan", "Omdat Hij alles al weet", "Omdat Hij je fouten vergeeft"],
+            antwoorden: ["Omdat Hij voor jou zorgt", "Omdat Hij anders boos op je wordt", "Omdat je je zorgen beter niet aan anderen vertelt", "Omdat je zorgen dan vanzelf verdwijnen"],
             correct: "Omdat Hij voor jou zorgt",
-            bijbelplaats: "1 Petrus 5:7"
+            bijbelplaats: "1 Petrus 5:7 · Psalm 55:23",
+            uitleg: "Petrus denkt hier aan een psalm: werp je zorgen op de Heer, Hij zal je staande houden. Je hoeft je zorgen dus niet in je eentje te dragen."
         },
         {
             vraag: "Judas sluit zijn brief af met een aanmoediging. Waarin moeten de gelovigen zichzelf bewaren?",
-            antwoorden: ["In de liefde van God", "In de wetten van Mozes", "In de leer van de apostelen", "In de tempel van God"],
+            antwoorden: ["In de liefde van God", "In de wetten van Mozes", "In hun eigen kracht", "In de tempel van God"],
             correct: "In de liefde van God",
-            bijbelplaats: "Judas 21"
+            bijbelplaats: "Judas 1, 21",
+            uitleg: "Deze Judas is niet Judas Iskariot, die Jezus verraadde. Aan het begin van zijn brief noemt hij zich \"een dienaar van Jezus Christus en een broer van Jakobus\"."
         },
         {
             vraag: "Petrus noemt de gelovigen samen een huis van levende stenen. Wie is de belangrijkste steen, de hoeksteen?",
             antwoorden: ["Jezus", "Petrus", "Mozes", "Abraham"],
             correct: "Jezus",
-            bijbelplaats: "1 Petrus 2:4-6"
+            bijbelplaats: "1 Petrus 2:4-6 · Matteüs 16:18",
+            uitleg: "Jezus gaf Petrus de naam \"rots\". Maar in zijn brief wijst Petrus zelf naar Jezus: Hij is de hoeksteen waarop het hele huis rust."
         },
         {
             vraag: "Petrus zegt: wees gastvrij voor elkaar. Welke voorwaarde voegt hij daaraan toe?",
@@ -6006,13 +6009,13 @@ vragenData["Petrus & Judas"] = {
             bijbelplaats: "2 Petrus 1:21"
         },
         {
-            vraag: "Judas vergelijkt dwaalleraars, die veel beloven maar niets geven, met wolken. Wat brengen die wolken volgens hem niet?",
+            vraag: "Judas vergelijkt dwaalleraars, die veel beloven maar niets geven, met wolken. Wat brengen die wolken niet?",
             antwoorden: ["Regen", "Wind", "Licht", "Kou"],
             correct: "Regen",
             bijbelplaats: "Judas 12"
         },
         {
-            vraag: "Petrus schrijft dat Jezus onze fouten (zonden) heeft gedragen. Waar deed Hij dat volgens Petrus?",
+            vraag: "Petrus schrijft dat Jezus onze fouten (zonden) heeft gedragen. Waar deed Hij dat?",
             antwoorden: ["Aan het kruis", "In de tempel", "Op een berg", "In de woestijn"],
             correct: "Aan het kruis",
             bijbelplaats: "1 Petrus 2:24"
