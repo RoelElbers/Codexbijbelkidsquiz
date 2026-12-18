@@ -5258,7 +5258,7 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "In zijn brief aan de Kolossenzen vertelt Paulus dat God een geheim had, dat eeuwenlang verborgen bleef voor alle generaties. Nu is het eindelijk bekendgemaakt, en het bleek geen ingewikkelde formule te zijn. Wat is dat geheim?",
             antwoorden: ["Christus is in jullie, en dat is de hoop op Gods heerlijkheid", "De dag waarop Jezus terugkomt", "Waar de ark van het verbond verstopt is", "Een geheime formule waarmee je zelf allerlei wonderen kunt verrichten"],
             correct: "Christus is in jullie, en dat is de hoop op Gods heerlijkheid",
-            bijbelplaats: "Kolossenzen 1:27",
+            bijbelplaats: "Kolossenzen 1:27 · Efeziërs 3:6",
             uitleg: "Paulus schrijft dit aan gelovigen die geen Jood waren. Dat juist ook in hen Christus woont, was het grote nieuws: Gods belofte is voor alle volken. In zijn brief aan de Efeziërs beschrijft hij hetzelfde geheim."
         },
         {
@@ -5276,7 +5276,7 @@ vragenData["Kolossenzen & Filemon"] = {
         },
         {
             vraag: "Paulus schrijft aan de Kolossenzen dat je bij de doop met Christus begraven wordt, en ook met Hem opstaat. Waardoor sta je met Hem op?",
-            antwoorden: ["Door het geloof in God, die Jezus opwekte: je oude leven ligt achter je, en je begint een nieuw leven", "Door zelf heel goed je best te doen", "Door een geheime kennis die alleen ingewijden hebben", "Door de naam te noemen van wie jou gedoopt heeft"],
+            antwoorden: ["Door het geloof in God, die Jezus opwekte: je oude leven ligt achter je, en je begint een nieuw leven", "Door zelf elke dag heel goed je best te doen, zodat God tevreden over je is", "Door een geheime kennis die alleen ingewijden hebben", "Door de naam te noemen van wie jou gedoopt heeft: dat maakt je doop pas echt"],
             correct: "Door het geloof in God, die Jezus opwekte: je oude leven ligt achter je, en je begint een nieuw leven",
             bijbelplaats: "Kolossenzen 2:12; 3:9-14",
             uitleg: "In de doop sterft als het ware de oude mens, met zijn verkeerde neigingen. Wat opstaat is een nieuw mens, die leeft zoals God het bedoeld heeft. Even verder schrijft Paulus waar dat nieuwe leven om draait: de liefde."
