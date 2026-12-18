@@ -6585,9 +6585,9 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "3 Johannes 11"
         },
         {
-            vraag: "In de derde brief van Johannes staat het woord 'gemeente'; veel vertalingen schrijven daar 'kerk'. Van welk Grieks woord stamt ons Nederlandse woord kerk af?",
-            antwoorden: ["Van kyriakon, 'wat van de Heer is'", "Van ekklesia, 'de bijeengeroepen groep'", "Van synagoge, 'de samenkomst'", "Van basiliek, 'het koningshuis'"],
-            correct: "Van kyriakon, 'wat van de Heer is'",
+            vraag: "In de derde brief van Johannes staat het woord \"gemeente\"; veel vertalingen schrijven daar \"kerk\". Van welk Grieks woord stamt ons Nederlandse woord kerk af?",
+            antwoorden: ["Van kyriakon, \"wat van de Heer is\"", "Van ekklesia, \"de bijeengeroepen groep\"", "Van synagoge, \"de samenkomst\"", "Van basiliek, \"het koningshuis\""],
+            correct: "Van kyriakon, \"wat van de Heer is\"",
             bijbelplaats: "3 Johannes 6",
             uitleg: "Kerk komt van kyriakon, \"wat van de Heer is\". Via het Germaans werd dat kerk in het Nederlands, Kirche in het Duits, church in het Engels en kirke in het Deens. Het Griekse ekklesia ging een andere weg: in het Latijn werd het ecclesia, en daaruit ontstonden het Franse église, het Spaanse iglesia en het Italiaanse chiesa. Twee woorden voor dezelfde zaak — het ene noemt het huis van de Heer, het andere de mensen die bij elkaar geroepen zijn."
         },
@@ -6614,7 +6614,7 @@ vragenData["Brieven van Johannes"] = {
 vragenData["Openbaring"] = {
     beginner: [
         {
-            vraag: "Aan het einde van Openbaring ziet Johannes iets wat er nog nooit geweest is: de oude wereld verdwijnt, en er komt iets compleet nieuws voor in de plaats. Wat is dat wat hij ziet?",
+            vraag: "Aan het einde van Openbaring ziet Johannes iets wat er nog nooit geweest is: de oude wereld verdwijnt, en er komt iets compleet nieuws voor in de plaats. Wat ziet Johannes dan?",
             antwoorden: ["Een nieuwe hemel en een nieuwe aarde", "Een nieuwe zon en een nieuwe maan", "Een stad diep onder de zee", "Een groot schip op een wilde zee"],
             correct: "Een nieuwe hemel en een nieuwe aarde",
             bijbelplaats: "Openbaring 21:1"
@@ -6623,13 +6623,15 @@ vragenData["Openbaring"] = {
             vraag: "In de nieuwe wereld troost God Zijn mensen zoals een vader zijn kind troost. Johannes schrijft dat God iets van hun gezicht wegveegt, en dat het daarna nooit meer terugkomt. Wat veegt God weg?",
             antwoorden: ["De tranen", "Het stof", "Het zweet", "De modder"],
             correct: "De tranen",
-            bijbelplaats: "Openbaring 21:4"
+            bijbelplaats: "Openbaring 21:4 · Jesaja 25:8",
+            uitleg: "Johannes schrijft erbij: er zal geen dood meer zijn, geen verdriet en geen pijn. Dat had de profeet Jesaja al eeuwen eerder beloofd."
         },
         {
             vraag: "In Zijn brief aan de gemeente in Laodicea zegt Jezus: \"Ik sta voor de deur en Ik klop.\" Wat gebeurt er als iemand die deur voor Hem opendoet?",
             antwoorden: ["Jezus komt binnen en brengt tijd met hem door aan tafel", "Jezus groet even snel en is daarna weer weg", "Jezus blijft buiten staan", "Jezus stuurt een engel in Zijn plaats naar binnen"],
             correct: "Jezus komt binnen en brengt tijd met hem door aan tafel",
-            bijbelplaats: "Openbaring 3:20"
+            bijbelplaats: "Openbaring 3:20",
+            uitleg: "Jezus dringt niet naar binnen. Hij klopt, en wacht tot iemand opendoet. Samen eten was in die tijd een teken van vriendschap."
         },
         {
             vraag: "Steeds opnieuw ziet Johannes bij de troon een dier dat geslacht is en tóch leeft. Met dat dier wordt Jezus bedoeld, die Zichzelf opofferde. Welk dier is het?",
@@ -6659,7 +6661,8 @@ vragenData["Openbaring"] = {
             vraag: "Bij de troon van God staan vier bijzondere wezens die dag en nacht dezelfde woorden blijven roepen. Welke woorden zijn dat?",
             antwoorden: ["Heilig, heilig, heilig", "Sterk, sterk, sterk", "Hoog, hoog, hoog", "Ver, ver, ver"],
             correct: "Heilig, heilig, heilig",
-            bijbelplaats: "Openbaring 4:8"
+            bijbelplaats: "Openbaring 4:8 · Jesaja 6:3",
+            uitleg: "Dezelfde woorden hoorde de profeet Jesaja al in zijn visioen van God. In veel kerken worden ze tot op vandaag gezongen."
         },
         {
             vraag: "Johannes ziet een enorme menigte voor de troon staan, met palmtakken in hun handen. Ze dragen allemaal kleren van dezelfde kleur. Welke kleur is dat?",
@@ -6671,7 +6674,8 @@ vragenData["Openbaring"] = {
             vraag: "Openbaring eindigt met een belofte van Jezus zelf, vlak voor het laatste gebed van het boek. Wat zegt Hij over Zijn terugkomst?",
             antwoorden: ["Ik kom spoedig", "Ik kom nog lang niet", "Wacht maar duizend jaar", "Ik kom pas als iedereen gelooft"],
             correct: "Ik kom spoedig",
-            bijbelplaats: "Openbaring 22:20"
+            bijbelplaats: "Openbaring 22:20",
+            uitleg: "Johannes antwoordt meteen met een kort gebed: \"Amen, kom, Heer Jezus!\" De eerste christenen baden dat vaak, in het Aramees: marana tha."
         },
         {
             vraag: "Johannes hoort een luide stem bij de troon die vertelt wat het allermooiste is van de nieuwe wereld — mooier nog dan de gouden straten: \"Gods woning is bij de mensen: Hij zal bij hen …\" Hoe gaat het verder?",
@@ -6684,13 +6688,14 @@ vragenData["Openbaring"] = {
             antwoorden: ["De krans die de winnaar van een wedstrijd op zijn hoofd kreeg", "De gouden kroon van een koning", "De doornenkroon die Jezus zelf droeg", "Een kroon van zilver, zoals de priesters droegen"],
             correct: "De krans die de winnaar van een wedstrijd op zijn hoofd kreeg",
             bijbelplaats: "Openbaring 2:10",
-            uitleg: "Het Griekse woord dat hier voor kroon wordt gebruikt, kan de overwinningskrans zijn die een winnaar bij een wedstrijd kreeg. Het beeld betekent dus: wie trouw blijft, ontvangt van God de echte overwinning."
+            uitleg: "Het Griekse woord dat hier voor kroon staat, stephanos, is de krans die een winnaar bij een wedstrijd kreeg, en niet de kroon van een koning. Het beeld betekent dus: wie trouw blijft, ontvangt van God de echte overwinning."
         },
         {
             vraag: "Johannes ziet een boekrol die met zeven zegels is dichtgemaakt. Waarvoor gebruikte men een zegel?",
             antwoorden: ["Om iets dicht te houden, zodat je kon zien of iemand het geopend had", "Om te tonen hoe duur een boekrol was", "Om de bladzijden bij elkaar te houden", "Om het papier tegen vocht te beschermen"],
             correct: "Om iets dicht te houden, zodat je kon zien of iemand het geopend had",
-            bijbelplaats: "Openbaring 5:1"
+            bijbelplaats: "Openbaring 5:1",
+            uitleg: "Een zegel was een klodder was of klei met daarin de afdruk van een stempel of ring. Wie de rol wilde lezen, moest het zegel breken. Zo kon iedereen zien of de rol al geopend was."
         },
         {
             vraag: "Helemaal aan het begin van Openbaring stelt God Zichzelf voor met twee Griekse letters: de alfa en de omega — de eerste en de laatste letter van het alfabet. Wat wil God daarmee zeggen?",
