@@ -6130,7 +6130,7 @@ vragenData["Petrus & Judas"] = {
             vraag: "Petrus zegt: verlang naar het zuivere woord van God, net zoals een pasgeboren baby ergens naar verlangt. Waar verlangt die baby naar?",
             antwoorden: ["Melk", "Speelgoed", "Slaap", "Muziek"],
             correct: "Melk",
-            bijbelplaats: "1 Petrus 2:2",
+            bijbelplaats: "1 Petrus 2:2 · Hebreeën 5:12-13",
             uitleg: "Een baby kan niet zonder melk, en zo kun jij niet zonder Gods woord. In Hebreeën betekent melk juist dat je nog niet verder bent. Petrus gebruikt hetzelfde beeld dus op een heel andere manier."
         },
         {
@@ -6167,7 +6167,7 @@ vragenData["Petrus & Judas"] = {
             bijbelplaats: "Judas 3"
         },
         {
-            vraag: "Judas eindigt zijn brief met een lofprijzing op Gods macht. Wat kan God volgens Judas voor de gelovigen doen?",
+            vraag: "Judas eindigt zijn brief met een lofprijzing op Gods macht. Wat kan God voor de gelovigen doen?",
             antwoorden: ["Hen behoeden voor struikelen en vol vreugde bij Zich brengen", "Hen voor alle moeilijkheden op aarde sparen", "Hen meteen alle geheimen van de hemel laten begrijpen", "Hen nooit meer laten twijfelen"],
             correct: "Hen behoeden voor struikelen en vol vreugde bij Zich brengen",
             bijbelplaats: "Judas 24",
@@ -6177,22 +6177,25 @@ vragenData["Petrus & Judas"] = {
             vraag: "Welke bijzondere titel geeft Petrus aan Jezus, die over alle gelovigen waakt?",
             antwoorden: ["De hoogste herder (Opperherder)", "De herder van de apostelen", "De tempelherder", "De herder van Jeruzalem"],
             correct: "De hoogste herder (Opperherder)",
-            bijbelplaats: "1 Petrus 5:4"
+            bijbelplaats: "1 Petrus 5:1-4 · Johannes 21:15-17",
+            uitleg: "Jezus had Petrus zelf gevraagd: \"Hoed Mijn schapen.\" In zijn brief noemt Petrus zichzelf een van de oudsten, en Jezus de Opperherder. Jezus blijft de eigenlijke herder van alle gelovigen."
         },
         {
             vraag: "Hoe noemt Petrus alle gelovigen samen?",
             antwoorden: ["Een uitgekozen volk, een koninklijk priesterschap", "Een gemeenschap van leerlingen en leraren", "Een leger soldaten", "Een klas vol leerlingen"],
             correct: "Een uitgekozen volk, een koninklijk priesterschap",
-            bijbelplaats: "1 Petrus 2:9"
+            bijbelplaats: "1 Petrus 2:9 · Exodus 19:6",
+            uitleg: "Petrus gebruikt hier woorden die God al bij de berg Sinaï tegen Israël sprak: jullie zullen voor Mij een koninkrijk van priesters zijn. Nu gelden ze voor alle gelovigen samen. Petrus zegt er ook bij waarvoor: om de grote daden van God bekend te maken."
         },
         {
             vraag: "Petrus schrijft dat hij met eigen ogen de glorie van Jezus zag, op een hoge berg. Wat hoorde hij daar?",
             antwoorden: ["De stem van God uit de hemel", "Een engelenkoor", "Donder en bliksem", "Het geluid van machtige bazuinen"],
             correct: "De stem van God uit de hemel",
-            bijbelplaats: "2 Petrus 1:17-18"
+            bijbelplaats: "2 Petrus 1:17-18 · Matteüs 17:1-5",
+            uitleg: "Petrus was erbij toen Jezus op de berg van gedaante veranderde. Daar hoorde hij God zeggen: \"Dit is Mijn geliefde Zoon.\" Dat vergat hij zijn hele leven niet."
         },
         {
-            vraag: "Petrus schrijft dat gelovigen opnieuw geboren zijn. Wat hebben zij daardoor volgens hem gekregen?",
+            vraag: "Petrus schrijft dat gelovigen opnieuw geboren zijn. Wat hebben zij daardoor gekregen?",
             antwoorden: ["Een levende hoop", "Een eigen stuk land", "Een nieuwe naam", "Een tweede verjaardag"],
             correct: "Een levende hoop",
             bijbelplaats: "1 Petrus 1:3"
@@ -6210,10 +6213,11 @@ vragenData["Petrus & Judas"] = {
             bijbelplaats: "1 Petrus 1:12"
         },
         {
-            vraag: "Petrus verwijst naar de ark van Noach. Hoeveel mensen werden er volgens hem gered?",
+            vraag: "Petrus verwijst naar de ark van Noach. Hoeveel mensen werden er gered?",
             antwoorden: ["Acht", "Twaalf", "Zeven", "Vier"],
             correct: "Acht",
-            bijbelplaats: "1 Petrus 3:20"
+            bijbelplaats: "1 Petrus 3:20 · Genesis 7:13",
+            uitleg: "Het waren Noach en zijn vrouw, hun drie zonen Sem, Cham en Jafet, en de vrouwen van die drie zonen."
         },
         {
             vraag: "Judas haalt een profetie aan van een man uit de oertijd, de zevende vanaf Adam. Wie was die man?",
