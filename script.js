@@ -5794,7 +5794,8 @@ vragenData["Jakobus"] = {
             vraag: "Hoe noemt Jakobus een geloof waar geen enkele daad uit voortkomt?",
             antwoorden: ["Dood", "Zwak", "Koud", "Klein"],
             correct: "Dood",
-            bijbelplaats: "Jakobus 2:17, 26"
+            bijbelplaats: "Jakobus 2:17, 26 · Galaten 5:6",
+            uitleg: "Paulus schrijft dat je niet door je eigen daden gered wordt, maar door geloof. Spreekt Jakobus hem tegen? Nee: Jakobus bedoelt dat echt geloof altijd te zien is in wat je doet. Paulus zegt het zelf ook: het gaat om geloof dat werkt door de liefde."
         },
         {
             vraag: "Jakobus geeft drie adviezen op een rij: wees langzaam om te spreken, langzaam om boos te worden — en waar moet je juist snel in zijn?",
@@ -5803,7 +5804,7 @@ vragenData["Jakobus"] = {
             bijbelplaats: "Jakobus 1:19"
         },
         {
-            vraag: "Als je wijsheid nodig hebt, wat moet je dan volgens Jakobus doen?",
+            vraag: "Jakobus schrijft wat je moet doen als je wijsheid nodig hebt. Wat is dat?",
             antwoorden: ["God erom vragen, want Hij geeft het graag", "Wachten tot je ouder en ervarener bent", "Zorgen dat je eerst genoeg geleerd hebt", "Alleen op je eigen verstand vertrouwen"],
             correct: "God erom vragen, want Hij geeft het graag",
             bijbelplaats: "Jakobus 1:5"
@@ -5821,7 +5822,7 @@ vragenData["Jakobus"] = {
             bijbelplaats: "Jakobus 1:23-24"
         },
         {
-            vraag: "Jakobus zegt: stel je onder Gods leiding. Wat moet je volgens hem met de duivel doen, zodat die van je wegvlucht?",
+            vraag: "Jakobus zegt: stel je onder Gods leiding. Wat moet je met de duivel doen, zodat die van je wegvlucht?",
             antwoorden: ["Hem weerstaan", "Hem overschreeuwen", "Hem negeren", "Hem uitdagen en bespotten"],
             correct: "Hem weerstaan",
             bijbelplaats: "Jakobus 4:7",
@@ -5840,10 +5841,11 @@ vragenData["Jakobus"] = {
             bijbelplaats: "Jakobus 1:6"
         },
         {
-            vraag: "Aan wat voor mensen geeft God volgens Jakobus Zijn genade?",
+            vraag: "Jakobus schrijft dat God Zijn genade geeft aan een bepaald soort mensen. Wat voor mensen zijn dat?",
             antwoorden: ["Aan mensen die nederig zijn", "Aan mensen die trots zijn", "Aan mensen die sterk zijn", "Aan mensen die veel weten"],
             correct: "Aan mensen die nederig zijn",
-            bijbelplaats: "Jakobus 4:6"
+            bijbelplaats: "Jakobus 4:6 · Spreuken 3:34 · 1 Petrus 5:5",
+            uitleg: "Jakobus haalt hier het boek Spreuken aan: God weerstaat de trotsen, maar de nederigen geeft Hij genade. Ook Petrus gebruikt die zin in zijn eerste brief."
         },
         {
             vraag: "Jakobus noemt een rijtje eigenschappen van de wijsheid die van God komt. Welke eigenschap noemt hij als eerste?",
@@ -5853,7 +5855,7 @@ vragenData["Jakobus"] = {
             uitleg: "Jakobus noemt als eerste eigenschap van de wijsheid van God dat zij zuiver is. Het Griekse woord hagnos betekent rein of zuiver; welk van de twee er in jouw bijbel staat, hangt van de vertaling af. Daarna noemt hij onder andere vredelievendheid, mildheid, ontferming en onpartijdigheid."
         },
         {
-            vraag: "Jakobus vraagt: ben je wijs? Waaraan moet dat volgens hem te zien zijn?",
+            vraag: "Jakobus vraagt: ben je wijs? Waaraan moet dat te zien zijn?",
             antwoorden: ["Aan hoe je leeft: goede daden, vriendelijk en zonder hoogmoed", "Aan dat je in elk gesprek je gelijk haalt", "Aan dat je anderen op hun fouten wijst", "Aan hoeveel mensen jouw wijze raad komen vragen"],
             correct: "Aan hoe je leeft: goede daden, vriendelijk en zonder hoogmoed",
             bijbelplaats: "Jakobus 3:13"
