@@ -6369,7 +6369,8 @@ vragenData["Brieven van Johannes"] = {
             vraag: "Johannes waarschuwt voor de antichrist, iemand die tégen Christus ingaat en de mensen wil misleiden. Hij noemt één ding waaraan je zo iemand kunt herkennen. Waaraan herken je hem?",
             antwoorden: ["Hij ontkent dat Jezus de Christus is", "Hij komt pas helemaal aan het einde van de tijd", "Hij is erg machtig en heeft een groot leger", "Hij noemt zichzelf koning over de hele wereld"],
             correct: "Hij ontkent dat Jezus de Christus is",
-            bijbelplaats: "1 Johannes 2:18, 22"
+            bijbelplaats: "1 Johannes 2:18, 22",
+            uitleg: "Johannes schrijft: jullie hebben gehoord dat de antichrist komt. En hij voegt eraan toe dat er nu al veel antichristen zijn: iedereen die ontkent dat Jezus de Christus is. Wanneer en hoe de antichrist komt, schrijft Johannes niet."
         },
         {
             vraag: "Johannes sluit zijn eerste brief af met een korte, krachtige waarschuwing. Waarvoor moeten de gelovigen oppassen?",
@@ -6400,7 +6401,7 @@ vragenData["Brieven van Johannes"] = {
             antwoorden: ["De begeerte van de ogen, de begeerte van het lichaam en de hoogmoed", "Muziek, dans en spel", "Luiheid, jaloezie en boosheid", "Geld, geweld en leugen"],
             correct: "De begeerte van de ogen, de begeerte van het lichaam en de hoogmoed",
             bijbelplaats: "1 Johannes 2:16",
-            uitleg: "Johannes waarschuwt voor verlangens die een mens kunnen gaan beheersen en voor een houding waarin je jezelf centraal zet.\n\nTrots: jezelf beter of belangrijker vinden dan een ander.\n\nHoogmoed: jezelf boven God plaatsen; leven alsof jij uiteindelijk zelf bepaalt wat goed is en God niet nodig hebt."
+            uitleg: "Johannes waarschuwt voor verlangens die een mens kunnen gaan beheersen, en voor hoogmoed. Met hoogmoed bedoelt hij meer dan trots: je zet jezelf boven God en leeft alsof je Hem niet nodig hebt."
         },
         {
             vraag: "Johannes schrijft waaraan wij geleerd hebben wat liefde is. Waaraan is dat?",
@@ -6443,10 +6444,11 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 1:1"
         },
         {
-            vraag: "Wat maakt ons volgens Johannes helemaal schoon van elke zonde?",
+            vraag: "Johannes schrijft wat ons helemaal schoon maakt van elke zonde. Wat is dat?",
             antwoorden: ["Het bloed van Jezus", "Onze eigen goede daden", "Een verre reis maken om daar je zonden achter te laten", "Het houden van de geboden"],
             correct: "Het bloed van Jezus",
-            bijbelplaats: "1 Johannes 1:7"
+            bijbelplaats: "1 Johannes 1:7",
+            uitleg: "Met \"het bloed van Jezus\" bedoelt Johannes: dat Jezus Zijn leven voor ons gaf. Daardoor kan alles wat fout is, vergeven worden."
         },
         {
             vraag: "Johannes schrijft over mensen die beweren dat ze geen zonde hebben. Wat zegt hij daarover?",
@@ -6494,22 +6496,24 @@ vragenData["Brieven van Johannes"] = {
             uitleg: "Het Griekse woord dat Johannes gebruikt, homoios, betekent \"gelijk aan\" of \"lijkend op\". Dat betekent niet dat wij God worden, maar dat wij op een bijzondere manier op Christus zullen lijken. Hoe dat precies zal zijn, weten we nog niet; Johannes zegt zelf dat dat nog niet bekend is. Eén ding weet hij wel zeker: we zullen Hem zien zoals Hij werkelijk is."
         },
         {
-            vraag: "In één korte zin zegt Johannes waarvoor de Zoon van God op aarde verschenen is. Wat was volgens hem het doel?",
+            vraag: "In één korte zin zegt Johannes waarvoor de Zoon van God op aarde verschenen is. Wat was het doel?",
             antwoorden: ["Om de werken van de duivel te verbreken", "Om als aardse koning vanuit Jeruzalem te regeren", "Om de Romeinen uit Israël te verdrijven", "Om de wet van Mozes af te schaffen en door nieuwe regels te vervangen"],
             correct: "Om de werken van de duivel te verbreken",
-            bijbelplaats: "1 Johannes 3:8"
+            bijbelplaats: "1 Johannes 3:8",
+            uitleg: "De duivel probeert kapot te maken wat God goed gemaakt heeft. Johannes zegt: daarvoor is Jezus gekomen, om dat werk te verbreken. Wie bij Jezus hoort, hoeft dus niet bang te zijn."
         },
         {
-            vraag: "Johannes zegt dat je zeker kunt wéten dat je van de dood in het leven bent overgegaan. Waaraan merk je dat volgens hem?",
-            antwoorden: ["Aan het feit dat je je broeders en zusters liefhebt", "Dat je nooit meer bang bent", "Dat je wonderen kunt doen", "Aan het feit dat je alle regels van de wet uit je hoofd kent"],
-            correct: "Aan het feit dat je je broeders en zusters liefhebt",
+            vraag: "Johannes zegt dat je zeker kunt wéten dat je van de dood in het leven bent overgegaan. Waaraan merk je dat?",
+            antwoorden: ["Dat je je broeders en zusters liefhebt", "Dat je nooit meer bang bent", "Dat je wonderen kunt doen", "Dat je alle regels van de wet uit je hoofd kent"],
+            correct: "Dat je je broeders en zusters liefhebt",
             bijbelplaats: "1 Johannes 3:14"
         },
         {
             vraag: "Johannes schrijft iets schokkends over iemand die zijn broeder of zuster haat. Hij zegt niet dat zo iemand een beetje fout zit — hij zet hem meteen naast de ergste misdadiger die er bestaat. Met welke misdaad stelt Johannes haat gelijk?",
             antwoorden: ["Met moord", "Met diefstal", "Met liegen", "Met afgoderij"],
             correct: "Met moord",
-            bijbelplaats: "1 Johannes 3:15"
+            bijbelplaats: "1 Johannes 3:15 · Matteüs 5:21-22",
+            uitleg: "Jezus zei in de Bergrede iets vergelijkbaars: het kwaad begint al als je een ander minacht of kleineert. Haat begint in je hart, en daar wil God het al stoppen."
         },
         {
             vraag: "Johannes schetst een situatie: iemand heeft genoeg om van te leven, ziet een broeder of zuster die echt gebrek lijdt, en sluit zijn hart voor hem. Wat concludeert Johannes daaruit?",
@@ -6521,10 +6525,11 @@ vragenData["Brieven van Johannes"] = {
             vraag: "Johannes wil de gelovigen moed geven tegenover valse leraren. Hij wijst hen niet op hun eigen kracht of hun aantal, maar op iets anders. Wat schrijft hij?",
             antwoorden: ["Hij die in jullie is, is groter dan hij die in de wereld is", "Jullie zijn met meer mensen dan zij", "Jullie kennen de heilige boeken veel beter dan zij dat doen", "Jullie hebben betere argumenten dan zij"],
             correct: "Hij die in jullie is, is groter dan hij die in de wereld is",
-            bijbelplaats: "1 Johannes 4:4"
+            bijbelplaats: "1 Johannes 4:4",
+            uitleg: "Met \"Hij die in jullie is\" bedoelt Johannes God, die door Zijn Geest in de gelovigen woont. \"Hij die in de wereld is\" is de tegenstander van God. Johannes zegt: God is altijd sterker."
         },
         {
-            vraag: "Johannes schrijft nuchter dat niemand God ooit heeft gezien. Wat gebeurt er volgens hem als wij elkaar liefhebben?",
+            vraag: "Johannes schrijft nuchter dat niemand God ooit heeft gezien. Wat gebeurt er als wij elkaar liefhebben?",
             antwoorden: ["Dan blijft God in ons, en Zijn liefde wordt in ons volmaakt", "Dan wordt ons leven vanzelf makkelijker", "Dan hoeven we de geboden niet meer te houden", "Dan worden we nooit meer ziek"],
             correct: "Dan blijft God in ons, en Zijn liefde wordt in ons volmaakt",
             bijbelplaats: "1 Johannes 4:12"
@@ -6545,7 +6550,8 @@ vragenData["Brieven van Johannes"] = {
             vraag: "De schrijver van de tweede en derde brief van Johannes noemt zichzelf niet bij naam, maar met een titel. Welke titel gebruikt hij?",
             antwoorden: ["De oudste", "De koning", "De profeet", "De herder"],
             correct: "De oudste",
-            bijbelplaats: "2 Johannes 1 · 3 Johannes 1"
+            bijbelplaats: "2 Johannes 1 · 3 Johannes 1",
+            uitleg: "In het Grieks staat er presbyteros: de oudere, de oudste. Uit dat woord zijn later twee woorden ontstaan die we nu nog kennen: priester, en presbyter, een ander woord voor ouderling."
         },
         {
             vraag: "In zijn tweede brief waarschuwt Johannes voor misleiders die de wereld zijn ingegaan. Wat beweren zij?",
@@ -6561,7 +6567,7 @@ vragenData["Brieven van Johannes"] = {
             uitleg: "In de tijd van Johannes reisden leraren van plaats naar plaats en sliepen zij vaak bij mensen thuis. Wie zo'n leraar onderdak gaf, hielp hem daarmee ook om zijn boodschap verder te verspreiden. Johannes zegt dus niet dat je onvriendelijk moet zijn tegen iedereen die anders denkt. Hij waarschuwt de gemeente dat ze dwaalleraars geen plek en steun moeten geven om hun leer te verspreiden."
         },
         {
-            vraag: "Johannes prijst Gajus, omdat die rondreizende gelovigen gastvrij ontving, ook al kende hij hen niet. Waarom is dat volgens Johannes zo belangrijk?",
+            vraag: "Johannes prijst Gajus, omdat die rondreizende gelovigen gastvrij ontving, ook al kende hij hen niet. Waarom is dat zo belangrijk?",
             antwoorden: ["Zo word je zelf medewerker van de waarheid", "Zo leer je mensen uit andere landen kennen", "Zo krijg je aanzien in de gemeente", "Zo hoef je zelf niet ver weg te gaan om deze mensen te bezoeken"],
             correct: "Zo word je zelf medewerker van de waarheid",
             bijbelplaats: "3 Johannes 8"
