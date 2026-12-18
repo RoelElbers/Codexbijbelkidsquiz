@@ -2372,7 +2372,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 8:28"
         },
         {
-            vraag: "Paulus schrijft bemoedigend: 'Als God vóór ons is, wie kan dan tégen ons zijn?' Wat wil hij hiermee duidelijk maken?",
+            vraag: "Paulus schrijft bemoedigend: \"Als God vóór ons is, wie kan dan tégen ons zijn?\" Wat wil hij hiermee duidelijk maken?",
             antwoorden: ["Dat niemand sterker is dan God, dus dat we niet bang hoeven te zijn", "Dat we altijd onze zin zullen krijgen", "Dat we nooit meer verdrietig zullen zijn", "Dat God al onze vijanden voor ons zal komen straffen en verslaan"],
             correct: "Dat niemand sterker is dan God, dus dat we niet bang hoeven te zijn",
             bijbelplaats: "Romeinen 8:31"
@@ -2396,7 +2396,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 10:17"
         },
         {
-            vraag: "Paulus schrijft: 'Wees blij met wie blij is en wees begaan met wie verdriet heeft.' Wat bedoelt hij?",
+            vraag: "Paulus schrijft: \"Wees blij met wie blij is en wees begaan met wie verdriet heeft.\" Wat bedoelt hij?",
             antwoorden: ["Leef echt met anderen mee, of ze nu blij of verdrietig zijn", "Bemoei je liever helemaal niet met het verdriet van anderen", "Zeg tegen hen dat het wel meevalt", "Laat hen liever even alleen"],
             correct: "Leef echt met anderen mee, of ze nu blij of verdrietig zijn",
             bijbelplaats: "Romeinen 12:15"
@@ -2458,7 +2458,7 @@ vragenData["Romeinen"] = {
             bijbelplaats: "Romeinen 6:3-4"
         },
         {
-            vraag: "Paulus wil het goede doen, maar merkt dat het hem niet altijd lukt. Hij roept: 'Wie zal mij redden?' Welk antwoord geeft hij zelf?",
+            vraag: "Paulus wil het goede doen, maar merkt dat het hem niet altijd lukt. Hij roept: \"Wie zal mij redden?\" Welk antwoord geeft hij zelf?",
             antwoorden: ["Paulus zelf, als hij maar hard genoeg probeert", "Niemand, hij moet er zijn hele leven mee blijven worstelen", "Jezus Christus, onze Heer", "De wet van Mozes, als hij die nog strenger volgt"],
             correct: "Jezus Christus, onze Heer",
             bijbelplaats: "Romeinen 7:24-25"
@@ -2539,7 +2539,7 @@ vragenData["Romeinen"] = {
     ],
     expert: [
         {
-            vraag: "In Romeinen 11 vergelijkt Paulus Gods volk met een olijfboom. Wat bedoelt hij als hij zegt dat gelovigen uit andere volken als 'wilde takken' worden geënt?",
+            vraag: "In Romeinen 11 vergelijkt Paulus Gods volk met een olijfboom. Wat bedoelt hij als hij zegt dat gelovigen uit andere volken als \"wilde takken\" worden geënt?",
             antwoorden: ["Ook mensen die geen Jood zijn, krijgen deel aan wat God aan Israël beloofde", "Alleen Joden kunnen echt bij God horen", "De oude takken, Israël, tellen niet meer mee", "Paulus had zich vergist, hij bedoelde iets anders"],
             correct: "Ook mensen die geen Jood zijn, krijgen deel aan wat God aan Israël beloofde",
             bijbelplaats: "Romeinen 11:17-24",
@@ -2843,7 +2843,7 @@ vragenData["Handelingen"] = {
             bijbelplaats: "Handelingen 27:41-44"
         },
         {
-            vraag: "In Athene vond Paulus een altaar met het opschrift 'voor een onbekende god'. Wat deed hij daarmee?",
+            vraag: "In Athene vond Paulus een altaar met het opschrift \"voor een onbekende god\". Wat deed hij daarmee?",
             antwoorden: ["Hij gebruikte het om te vertellen wie die onbekende God echt is", "Hij liet op diezelfde plek meteen een nieuw altaar voor de ware God bouwen", "Hij liep er zwijgend aan voorbij", "Hij begon die onbekende god zelf te aanbidden"],
             correct: "Hij gebruikte het om te vertellen wie die onbekende God echt is",
             bijbelplaats: "Handelingen 17:22-23"
@@ -3015,7 +3015,7 @@ vragenData["Handelingen"] = {
             uitleg: "Agabus hoorde bij een groepje profeten dat vanuit Jeruzalem naar Antiochië kwam. Hij komt twee keer voor in Handelingen, en allebei de keren voorspelt hij iets. Hier voorspelt hij de hongersnood, die er inderdaad kwam toen Claudius keizer was.\n\nDe tweede keer ontmoet hij Paulus in Caesarea: hij pakt Paulus' riem, bindt er zijn eigen handen en voeten mee vast en zegt dat het de eigenaar van die riem in Jeruzalem zo zal vergaan. Profeten deden dat vaker — een gebaar dat je niet vergeet, in plaats van alleen woorden."
         },
         {
-            vraag: "Op de Pinksterdag dachten spotters dat de leerlingen dronken waren. Petrus zei dat dat niet kon: 'Het is pas het derde uur van de dag.' Hoe laat was dat ongeveer?",
+            vraag: "Op de Pinksterdag dachten spotters dat de leerlingen dronken waren. Petrus zei dat dat niet kon: \"Het is pas het derde uur van de dag.\" Hoe laat was dat ongeveer?",
             antwoorden: [
                 "Ongeveer negen uur 's ochtends",
                 "Rond het middaguur",
@@ -3024,7 +3024,7 @@ vragenData["Handelingen"] = {
             ],
             correct: "Ongeveer negen uur 's ochtends",
             bijbelplaats: "Handelingen 2:15",
-            uitleg: "De Joden telden de uren vanaf zonsopgang, dus het 'derde uur' is ongeveer negen uur 's ochtends — veel te vroeg om dronken te zijn. Daarom was het een goed weerwoord. Hoe de uren van de dag verder werkten, staat in Bijbeltraining onder \"Ontdekken\", bij \"Hoe leefden ze toen\" onder \"Tijd\"."
+            uitleg: "De Joden telden de uren vanaf zonsopgang, dus het \"derde uur\" is ongeveer negen uur 's ochtends — veel te vroeg om dronken te zijn. Daarom was het een goed weerwoord. Hoe de uren van de dag verder werkten, staat in Bijbeltraining onder \"Ontdekken\", bij \"Hoe leefden ze toen\" onder \"Tijd\"."
         },
         {
             vraag: "Paulus zegt dat hij \"aan de voeten van Gamaliël\" is opgeleid. Wat betekent die uitdrukking?",
@@ -3041,7 +3041,7 @@ vragenData["Handelingen"] = {
             uitleg: "Deze raad heette het Sanhedrin. Volgens de Joodse overlevering telde hij eenenzeventig leden — priesters, oudsten en schriftgeleerden — onder leiding van de hogepriester. Het was de hoogste Joodse raad en rechtbank, maar onder Romeins bestuur had hij niet het laatste woord: een doodvonnis kon hij niet zonder de Romeinen uitvoeren (Johannes 18:31). Daarom werd Jezus na het verhoor doorgestuurd naar Pilatus."
         },
         {
-            vraag: "Paulus zegt: 'Ik beroep mij op de keizer.' Waarom kon hij dat doen?",
+            vraag: "Paulus zegt: \"Ik beroep mij op de keizer.\" Waarom kon hij dat doen?",
             antwoorden: ["Hij was Romeins burger, en die had het recht zijn zaak in Rome te laten behandelen", "Hij was priester geweest en had daardoor bijzondere rechten", "Hij had de gouverneur betaald voor die gunst", "Iedere gevangene mocht dat vragen, maar het werd bijna nooit werkelijk toegestaan"],
             correct: "Hij was Romeins burger, en die had het recht zijn zaak in Rome te laten behandelen",
             bijbelplaats: "Handelingen 25:11; 26:32",
@@ -3155,14 +3155,14 @@ vragenData["Handelingen"] = {
             antwoorden: ["Een vroege naam voor het geloof van de volgelingen van Jezus", "De pelgrimsroute naar Jeruzalem", "De hoofdstraat waar de gelovigen samenkwamen", "De reis die Paulus naar Damascus maakte"],
             correct: "Een vroege naam voor het geloof van de volgelingen van Jezus",
             bijbelplaats: "Handelingen 9:2; 19:9, 23; 24:14, 22",
-            uitleg: "Lucas gebruikt die naam een paar keer, onder meer als hij vertelt hoe Saulus de volgelingen van Jezus vervolgde. Waar de naam vandaan komt, vertelt hij niet. Hij past wel bij wat Jezus over Zichzelf zei: 'Ik ben de weg, de waarheid en het leven' (Johannes 14:6)."
+            uitleg: "Lucas gebruikt die naam een paar keer, onder meer als hij vertelt hoe Saulus de volgelingen van Jezus vervolgde. Waar de naam vandaan komt, vertelt hij niet. Hij past wel bij wat Jezus over Zichzelf zei: \"Ik ben de weg, de waarheid en het leven\" (Johannes 14:6)."
         },
         {
             vraag: "Barnabas verkocht een stuk land en bracht het geld naar de apostelen. Wat betekent de bijnaam Barnabas, die de apostelen hem gaven?",
             antwoorden: ["Zoon van de vertroosting", "Zoon van de donder", "Zoon van het licht", "Zoon van de vrede"],
             correct: "Zoon van de vertroosting",
             bijbelplaats: "Handelingen 4:36",
-            uitleg: "Barnabas heette eigenlijk Jozef. Lucas legt zijn bijnaam in het Grieks uit als \"zoon van de vertroosting\". 'Zoon van' betekent hier: iemand die zo is. Het Griekse woord dat Lucas gebruikt, paraklèsis (<span class='grieks'>παράκλησις</span>), betekent zowel troost als bemoediging. Allebei passen ze bij hem: toen de christenen in Jeruzalem bang waren voor Saulus, nam Barnabas het voor hem op, en in Antiochië bemoedigde hij iedereen om trouw te blijven aan de Heer."
+            uitleg: "Barnabas heette eigenlijk Jozef. Lucas legt zijn bijnaam in het Grieks uit als \"zoon van de vertroosting\". \"Zoon van\" betekent hier: iemand die zo is. Het Griekse woord dat Lucas gebruikt, paraklèsis (<span class='grieks'>παράκλησις</span>), betekent zowel troost als bemoediging. Allebei passen ze bij hem: toen de christenen in Jeruzalem bang waren voor Saulus, nam Barnabas het voor hem op, en in Antiochië bemoedigde hij iedereen om trouw te blijven aan de Heer."
         }
     ]
 };
@@ -3702,14 +3702,14 @@ vragenData["Galaten"] = {
             antwoorden: ["Nu Christus er was, had de wet zijn taak als oppasser vervuld", "De wet werd juist nog veel strenger dan daarvoor", "De wet verdween, en niemand hoefde meer iets goeds te doen", "De wet ging voortaan alleen nog over eten en drinken"],
             correct: "Nu Christus er was, had de wet zijn taak als oppasser vervuld",
             bijbelplaats: "Galaten 3:24-25",
-            uitleg: "Paulus gebruikt het woord 'paidagōgos'. Zo heette in die tijd een vertrouwde slaaf, vaak een ontwikkelde man, die op de zoons van een rijke familie lette. Hij bracht ze naar school en hield hun gedrag in de gaten, tot ze volwassen waren. Ons woord 'pedagoog' komt ervan. Zo heeft de wet de mensen begeleid, tot Christus kwam."
+            uitleg: "Paulus gebruikt het woord \"paidagōgos\". Zo heette in die tijd een vertrouwde slaaf, vaak een ontwikkelde man, die op de zoons van een rijke familie lette. Hij bracht ze naar school en hield hun gedrag in de gaten, tot ze volwassen waren. Ons woord \"pedagoog\" komt ervan. Zo heeft de wet de mensen begeleid, tot Christus kwam."
         },
         {
             vraag: "God zond de Geest van Zijn Zoon in ons hart. Wat roept die Geest?",
             antwoorden: ["Abba, Vader!", "Heer, ontferm U!", "Halleluja!", "Vrede zij met u!"],
             correct: "Abba, Vader!",
             bijbelplaats: "Galaten 4:6 · Marcus 14:36",
-            uitleg: "Abba is Aramees, de taal die Jezus sprak, en betekent 'vader'. Het was een vertrouwd woord waarmee kinderen hun vader aanspraken, ook als ze al volwassen waren. Jezus bad zelf zo in de hof van Getsemane (Marcus 14:36). Door de Geest mogen wij God net zo aanspreken."
+            uitleg: "Abba is Aramees, de taal die Jezus sprak, en betekent \"vader\". Het was een vertrouwd woord waarmee kinderen hun vader aanspraken, ook als ze al volwassen waren. Jezus bad zelf zo in de hof van Getsemane (Marcus 14:36). Door de Geest mogen wij God net zo aanspreken."
         },
         {
             vraag: "Paulus zegt dat je geen slaaf meer bent, maar een kind van God. Wat hoort daar ook bij?",
@@ -5140,7 +5140,7 @@ vragenData["Kolossenzen & Filemon"] = {
             antwoorden: ["Vroeger was hij onbruikbaar, nu juist goed bruikbaar", "Hij zou zijn naam pas veel later helemaal waarmaken", "Zijn naam paste niet bij hem", "Hij moest nog nuttig worden"],
             correct: "Vroeger was hij onbruikbaar, nu juist goed bruikbaar",
             bijbelplaats: "Filemon 11",
-            uitleg: "Onesimus is een Griekse naam en betekent 'nuttig'. Paulus schrijft dat hij vroeger achrēstos was, 'onbruikbaar', en nu euchrēstos, 'goed bruikbaar'. Voor iemand die Grieks sprak, klonk dat als een knipoog bij zijn naam."
+            uitleg: "Onesimus is een Griekse naam en betekent \"nuttig\". Paulus schrijft dat hij vroeger achrēstos was, \"onbruikbaar\", en nu euchrēstos, \"goed bruikbaar\". Voor iemand die Grieks sprak, klonk dat als een knipoog bij zijn naam."
         },
         {
             vraag: "Wat biedt Paulus aan over de schuld die Onesimus misschien nog had?",
@@ -5186,7 +5186,7 @@ vragenData["Kolossenzen & Filemon"] = {
             antwoorden: ["Ze waren neven van elkaar: Marcus was een zoon van een oom of tante van Barnabas", "Ze waren broers: ze hadden dezelfde vader", "Barnabas was de vader van Marcus", "Marcus was de oom van Barnabas"],
             correct: "Ze waren neven van elkaar: Marcus was een zoon van een oom of tante van Barnabas",
             bijbelplaats: "Kolossenzen 4:10",
-            uitleg: "Paulus gebruikt het Griekse woord anepsios. Dat betekent: de zoon van een oom of tante. In het Nederlands zeggen we daar ook 'neef' tegen, net als tegen de zoon van een broer of zus. Daarom staat er in sommige oudere vertalingen iets anders."
+            uitleg: "Paulus gebruikt het Griekse woord anepsios. Dat betekent: de zoon van een oom of tante. In het Nederlands zeggen we daar ook \"neef\" tegen, net als tegen de zoon van een broer of zus. Daarom staat er in sommige oudere vertalingen iets anders."
         },
         {
             vraag: "Paulus vraagt de Kolossenzen om hun brief ook in een andere stad te laten voorlezen. Welke stad noemt hij?",
@@ -6084,7 +6084,7 @@ vragenData["Petrus & Judas"] = {
             uitleg: "Met die hoop bedoelt Petrus het vertrouwen dat je op God hebt en de verwachting van wat Hij heeft beloofd."
         },
         {
-            vraag: "Petrus herhaalt een opdracht van God uit het Oude Testament: 'Wees …, want Ik ben …' Welk woord hoort op beide plekken?",
+            vraag: "Petrus herhaalt een opdracht van God uit het Oude Testament: \"Wees …, want Ik ben …\" Welk woord hoort op beide plekken?",
             antwoorden: ["heilig", "sterk", "wijs", "streng"],
             correct: "heilig",
             bijbelplaats: "1 Petrus 1:16 · Leviticus 19:2"
@@ -6397,7 +6397,7 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 4:13"
         },
         {
-            vraag: "Johannes noemt drie dingen die 'uit de wereld' zijn en niet van de Vader komen. Welke drie dingen noemt hij?",
+            vraag: "Johannes noemt drie dingen die \"uit de wereld\" zijn en niet van de Vader komen. Welke drie dingen noemt hij?",
             antwoorden: ["De begeerte van de ogen, de begeerte van het lichaam en de hoogmoed", "Muziek, dans en spel", "Luiheid, jaloezie en boosheid", "Geld, geweld en leugen"],
             correct: "De begeerte van de ogen, de begeerte van het lichaam en de hoogmoed",
             bijbelplaats: "1 Johannes 2:16",
@@ -6665,7 +6665,7 @@ vragenData["Openbaring"] = {
             uitleg: "Dezelfde woorden hoorde de profeet Jesaja al in zijn visioen van God. In veel kerken worden ze tot op vandaag gezongen."
         },
         {
-            vraag: "Johannes ziet een enorme menigte voor de troon staan, met palmtakken in hun handen. Ze dragen allemaal kleren van dezelfde kleur. Welke kleur is dat?",
+            vraag: "In Openbaring dragen de mensen voor Gods troon allemaal kleren van dezelfde kleur. Welke kleur is dat?",
             antwoorden: ["Wit", "Rood", "Blauw", "Goud"],
             correct: "Wit",
             bijbelplaats: "Openbaring 7:9"
@@ -6713,8 +6713,8 @@ vragenData["Openbaring"] = {
         },
         {
             vraag: "Johannes ziet een boekrol die met zeven zegels is dichtgemaakt. Niemand in de hemel of op de aarde kan hem openen; mensen zijn er zelfs verdrietig over. Wie blijkt het uiteindelijk wél te mogen doen?",
-            antwoorden: ["Het Lam (Jezus)", "De sterkste engel, aartsengel Michaël", "De oudste in de hemel", "Johannes zelf"],
-            correct: "Het Lam (Jezus)",
+            antwoorden: ["Het Lam: Jezus", "De sterkste engel, aartsengel Michaël", "De oudste in de hemel", "Johannes zelf"],
+            correct: "Het Lam: Jezus",
             bijbelplaats: "Openbaring 5:1-7"
         },
         {
@@ -6731,7 +6731,7 @@ vragenData["Openbaring"] = {
             bijbelplaats: "Openbaring 21:25"
         },
         {
-            vraag: "In de hemel klinkt luid gejuich: het grote feest kan beginnen, want het Lam en Zijn gemeente horen nu voorgoed bij elkaar. Met welk feest wordt die ontmoeting vergeleken?",
+            vraag: "In de hemel klinkt luid gejuich: het grote feest kan beginnen, want het Lam en alle gelovigen samen horen nu voorgoed bij elkaar. Met welk feest wordt die ontmoeting vergeleken?",
             antwoorden: ["Een bruiloftsfeest", "Een verjaardagsfeest", "Een oogstfeest", "Een afscheidsfeest"],
             correct: "Een bruiloftsfeest",
             bijbelplaats: "Openbaring 19:7-9"
@@ -6764,13 +6764,15 @@ vragenData["Openbaring"] = {
             vraag: "Rondom Gods troon zitten vierentwintig oudsten op hun eigen tronen. Als zij God aanbidden, vallen ze voor Hem neer en leggen ze iets voor de troon. Wat leggen zij daar neer?",
             antwoorden: ["Hun kronen", "Hun pen", "Hun portemonnee", "Hun sleutels"],
             correct: "Hun kronen",
-            bijbelplaats: "Openbaring 4:10"
+            bijbelplaats: "Openbaring 4:10",
+            uitleg: "Met dat gebaar laten ze zien: alle eer hoort bij God. Wat ze zelf gekregen hebben, geven ze aan Hem terug."
         },
         {
             vraag: "Aan weerskanten van de rivier staat de levensboom, die twaalf keer per jaar vrucht draagt. Ook de bladeren hebben een doel. Waar zijn de bladeren voor?",
             antwoorden: ["Om de volken te genezen", "Om erop te schrijven", "Om er thee van te zetten", "Om de stad mee te versieren"],
             correct: "Om de volken te genezen",
-            bijbelplaats: "Openbaring 22:2"
+            bijbelplaats: "Openbaring 22:2 · Ezechiël 47:12",
+            uitleg: "De profeet Ezechiël zag eeuwen eerder bijna hetzelfde: een rivier vanuit Gods huis, met aan de oevers bomen waarvan de bladeren genezen."
         },
         {
             vraag: "Het laatste boek van de Bijbel heet \"Openbaring\". Wat betekent dat woord?",
@@ -6797,13 +6799,15 @@ vragenData["Openbaring"] = {
             vraag: "Wie overwint, krijgt \"verborgen manna\". Wat was manna oorspronkelijk?",
             antwoorden: ["Het brood dat God Zijn volk in de woestijn elke ochtend gaf", "Het meel waarvan de priesters de toonbroden bakten", "De honing die men vond in de rotsen bij Sinaï", "Het graan dat men bewaarde voor jaren van hongersnood"],
             correct: "Het brood dat God Zijn volk in de woestijn elke ochtend gaf",
-            bijbelplaats: "Openbaring 2:17 · Exodus 16:15, 21"
+            bijbelplaats: "Openbaring 2:17 · Exodus 16:15, 21",
+            uitleg: "Toen de Israëlieten het voor het eerst zagen, vroegen ze elkaar: \"Wat is dit?\" In het Hebreeuws klinkt dat als \"man hoe\", en zo kreeg het manna zijn naam."
         },
         {
-            vraag: "God noemt Zichzelf \"de Alfa en de Omega\". Waar komen die twee woorden vandaan?",
-            antwoorden: ["Het zijn de eerste en de laatste letter van het Griekse alfabet", "Het zijn twee namen voor God uit het Hebreeuws", "Het zijn de namen van de eerste en de laatste engel", "Het zijn twee sterren die het jaar begonnen en eindigden"],
-            correct: "Het zijn de eerste en de laatste letter van het Griekse alfabet",
-            bijbelplaats: "Openbaring 1:8"
+            vraag: "Aan het begin van Openbaring noemt God Zich \"de Alfa en de Omega\". Aan het eind van het boek zegt nog iemand dat over Zichzelf. Wie is dat?",
+            antwoorden: ["Jezus", "De engel die Johannes alles liet zien", "Johannes zelf", "De oudste van de vierentwintig oudsten"],
+            correct: "Jezus",
+            bijbelplaats: "Openbaring 1:8; 22:13, 16",
+            uitleg: "Aan het begin zegt God het, en aan het eind zegt Jezus het. Wat Openbaring over God zegt, zegt het dus ook over Jezus."
         },
         {
             vraag: "Johannes schrijft dat hij op het eiland Patmos was vanwege \"het woord van God en het getuigenis van Jezus\". Waarom verbleef hij daar volgens oude christelijke overlevering?",
@@ -6814,9 +6818,10 @@ vragenData["Openbaring"] = {
         },
         {
             vraag: "Een engel met een gouden meetlat meet de stad op. De lengte, de breedte en de hoogte blijken precies gelijk te zijn. Welke vorm had de stad dus?",
-            antwoorden: ["Een kubus (een vierkant blok)", "Een hoge, spitse punt zoals een toren", "Een ring, zoals een donut", "Een lange rechthoek, zoals een voetbalveld"],
-            correct: "Een kubus (een vierkant blok)",
-            bijbelplaats: "Openbaring 21:16"
+            antwoorden: ["Een kubus: een blok dat even lang, breed als hoog is", "Een hoge, spitse punt zoals een toren", "Een ring, zoals een donut", "Een lange rechthoek, zoals een voetbalveld"],
+            correct: "Een kubus: een blok dat even lang, breed als hoog is",
+            bijbelplaats: "Openbaring 21:16 · 1 Koningen 6:20",
+            uitleg: "Ook het allerheiligste in de tempel van Salomo was een kubus, even lang, breed als hoog. De hele nieuwe stad is dus als één groot allerheiligste: overal is God dichtbij."
         }
     ],
     expert: [
