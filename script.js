@@ -5011,10 +5011,11 @@ vragenData["Kolossenzen & Filemon"] = {
             uitleg: "Kolosse was een kleine stad in het binnenland van wat nu Turkije is. De brief is genoemd naar de mensen die daar woonden: de Kolossenzen."
         },
         {
-            vraag: "In welke situatie bevond Paulus zich toen hij de brief aan de Kolossenzen schreef?",
-            antwoorden: ["Hij zat gevangen", "Hij werkte in de tempel", "Hij reisde met een schip over zee", "Hij werkte in zijn werkplaats"],
-            correct: "Hij zat gevangen",
-            bijbelplaats: "Kolossenzen 4:18"
+            vraag: "Hoe kwam de brief van Paulus bij de gelovigen in Kolosse terecht?",
+            antwoorden: ["Medewerkers van Paulus namen hem mee op hun reis", "Een Romeinse soldaat bracht hem in opdracht van de keizer", "Hij werd met de post van de stad bezorgd", "Een postduif vloog ermee naar Kolosse"],
+            correct: "Medewerkers van Paulus namen hem mee op hun reis",
+            bijbelplaats: "Kolossenzen 4:7-9",
+            uitleg: "Het Romeinse Rijk had wel een postdienst, maar die was alleen voor de keizer en zijn bestuurders. Gewone mensen gaven hun brieven mee aan iemand die die kant op reisde. Paulus stuurde zijn medewerker Tychikus, en Onesimus reisde met hem mee. Zij konden de gelovigen ook vertellen hoe het met Paulus ging."
         },
         {
             vraag: "Paulus zegt: zoek de dingen die \"boven\" zijn. Wat bedoelt hij?",
@@ -5070,7 +5071,7 @@ vragenData["Kolossenzen & Filemon"] = {
             antwoorden: ["Omdat Onesimus door hem tot geloof was gekomen", "Omdat Paulus hem als baby had opgevoed", "Omdat Onesimus familie van Paulus was", "Omdat Onesimus nog maar een kind was"],
             correct: "Omdat Onesimus door hem tot geloof was gekomen",
             bijbelplaats: "Filemon 10",
-            uitleg: "Onesimus was een slaaf van Filemon, een medewerker van Paulus. Paulus zat gevangen toen Onesimus door hem tot geloof kwam. Daarom noemt hij hem zijn kind: geen kind van vlees en bloed, maar een kind in het geloof."
+            uitleg: "Onesimus was een slaaf van Filemon, die een medewerker van Paulus was. Paulus zat gevangen toen Onesimus door hem tot geloof kwam. Daarom noemt hij hem zijn kind: geen kind van vlees en bloed, maar een kind in het geloof."
         },
         {
             vraag: "Paulus schrijft hoe de gelovigen moeten zingen voor God. Hoe moeten ze dat doen?",
@@ -5095,8 +5096,8 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Aan het slot van zijn brief aan de Kolossenzen doet Paulus de groeten van een geliefde medewerker die arts was. Hoe heette deze arts?",
             antwoorden: ["Lucas", "Marcus", "Demas", "Aristarchus"],
             correct: "Lucas",
-            bijbelplaats: "Kolossenzen 4:14",
-            uitleg: "Al vroeg zagen de eerste christenen in deze arts de schrijver van het evangelie van Lucas en van het boek Handelingen. Lucas reisde een groot deel van de tijd met Paulus mee."
+            bijbelplaats: "Kolossenzen 4:14 · Handelingen 16:10 · Filemon 24",
+            uitleg: "Al vroeg zagen de eerste christenen in deze arts de schrijver van het evangelie van Lucas en van het boek Handelingen. Lucas reisde vaak met Paulus mee, ook toen Paulus gevangen zat."
         },
         {
             vraag: "Paulus gebruikt het beeld van een schuldbriefje dat tegen ons getuigt. In één zin vertelt hij wat God ermee gedaan heeft. Wat gebeurde er met dat briefje?",
@@ -5118,17 +5119,19 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Paulus noemt Jezus \"het beeld van de onzichtbare God\". Wat bedoelt hij?",
             antwoorden: ["In Jezus zie je hoe God is", "Jezus lijkt op een schilderij", "God is altijd onzichtbaar gebleven", "Jezus is door God gemaakt"],
             correct: "In Jezus zie je hoe God is",
-            bijbelplaats: "Kolossenzen 1:15"
+            bijbelplaats: "Kolossenzen 1:15 · Johannes 14:9",
+            uitleg: "Niemand heeft God ooit gezien. Maar Jezus zei zelf: wie Mij gezien heeft, heeft de Vader gezien. Wie wil weten hoe God is, kan kijken naar wat Jezus zei en deed."
         },
         {
-            vraag: "Wat is volgens Paulus het allerbelangrijkste om \"over alles heen\" aan te trekken?",
+            vraag: "Paulus noemt één ding dat de gelovigen \"over alles heen\" moeten aantrekken. Wat is dat?",
             antwoorden: ["De liefde", "De vrede", "Het geduld", "De vriendelijkheid"],
             correct: "De liefde",
-            bijbelplaats: "Kolossenzen 3:14"
+            bijbelplaats: "Kolossenzen 3:14",
+            uitleg: "Paulus noemt de liefde de band die alles bij elkaar houdt. Zonder liefde vallen alle andere goede eigenschappen uit elkaar."
         },
         {
             vraag: "Wat vraagt Paulus aan Filemon over Onesimus?",
-            antwoorden: ["Om hem terug te ontvangen als een broeder", "Om hem te straffen", "Om hem weg te sturen", "Om hem vrij te laten en te laten gaan waar hij wil"],
+            antwoorden: ["Om hem terug te ontvangen als een broeder", "Om hem te straffen", "Om hem weg te sturen", "Om hem aan een andere meester te verkopen"],
             correct: "Om hem terug te ontvangen als een broeder",
             bijbelplaats: "Filemon 16-17"
         },
@@ -5143,13 +5146,15 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Wat biedt Paulus aan over de schuld die Onesimus misschien nog had?",
             antwoorden: ["Paulus zal het zelf betalen", "De schuld hoeft van niemand betaald te worden", "Filemon moet het kwijtschelden", "Onesimus moet ervoor werken"],
             correct: "Paulus zal het zelf betalen",
-            bijbelplaats: "Filemon 18-19"
+            bijbelplaats: "Filemon 18-19",
+            uitleg: "Paulus schrijft dit met zijn eigen hand: \"Ik, Paulus, zal het betalen.\" Zo neemt hij de schuld van een ander op zich, zoals Jezus dat voor ons deed."
         },
         {
             vraag: "Hoe noemt Paulus zichzelf meteen aan het begin van de brief aan Filemon?",
             antwoorden: ["Een gevangene van Christus", "Een rechter", "Een soldaat", "Een machtige leraar van de wet"],
             correct: "Een gevangene van Christus",
-            bijbelplaats: "Filemon 1"
+            bijbelplaats: "Filemon 1, 8-9",
+            uitleg: "In de meeste brieven noemt Paulus zichzelf aan het begin een apostel. Tegen Filemon doet hij dat niet. Hij wil hem niets bevelen, maar hem vragen als vriend."
         },
         {
             vraag: "Paulus noemt Christus het \"hoofd\". Waarvan is Hij het hoofd?",
@@ -5170,15 +5175,15 @@ vragenData["Kolossenzen & Filemon"] = {
             bijbelplaats: "Kolossenzen 1:13"
         },
         {
-            vraag: "Paulus noemt Christus de \"eerstgeborene\". Waarvan is Hij volgens Paulus de eerstgeborene?",
+            vraag: "Paulus noemt Christus de \"eerstgeborene\". Waarvan is Hij de eerstgeborene?",
             antwoorden: ["Van heel de schepping", "Van de familie van Jozef", "Van de twaalf leerlingen", "Van de gemeente in Kolosse"],
             correct: "Van heel de schepping",
-            bijbelplaats: "Kolossenzen 1:15",
+            bijbelplaats: "Kolossenzen 1:15-17 · Psalm 89:28",
             uitleg: "Het woord eerstgeborene betekent in de Bijbel niet altijd degene die letterlijk als eerste geboren werd. Het kan ook wijzen op rang, eer en gezag. Een duidelijk voorbeeld staat in Psalm 89:28. Daar noemt God de koning uit het huis van David Zijn \"eerstgeborene\" en legt Hij meteen uit wat daarmee bedoeld wordt: de hoogste van de koningen der aarde.\n\nDat helpt om Kolossenzen 1:15 te begrijpen. Wanneer Paulus Christus \"de eerstgeborene van heel de schepping\" noemt, bedoelt hij dat Christus boven de hele schepping staat. Dat blijkt ook uit wat Paulus onmiddellijk daarna schrijft: alles is door Christus geschapen en Hij bestaat vóór alles."
         },
         {
             vraag: "Paulus noemt Marcus familie van Barnabas. Welke familieband hadden zij?",
-            antwoorden: ["Ze waren neven van elkaar: Marcus was een zoon van een oom of tante van Barnabas", "Ze waren broers", "Barnabas was de vader van Marcus", "Marcus was de oom van Barnabas"],
+            antwoorden: ["Ze waren neven van elkaar: Marcus was een zoon van een oom of tante van Barnabas", "Ze waren broers: ze hadden dezelfde vader", "Barnabas was de vader van Marcus", "Marcus was de oom van Barnabas"],
             correct: "Ze waren neven van elkaar: Marcus was een zoon van een oom of tante van Barnabas",
             bijbelplaats: "Kolossenzen 4:10",
             uitleg: "Paulus gebruikt het Griekse woord anepsios. Dat betekent: de zoon van een oom of tante. In het Nederlands zeggen we daar ook 'neef' tegen, net als tegen de zoon van een broer of zus. Daarom staat er in sommige oudere vertalingen iets anders."
@@ -5187,11 +5192,12 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Paulus vraagt de Kolossenzen om hun brief ook in een andere stad te laten voorlezen. Welke stad noemt hij?",
             antwoorden: ["Laodicea", "Rome", "Jeruzalem", "Efeze"],
             correct: "Laodicea",
-            bijbelplaats: "Kolossenzen 4:16"
+            bijbelplaats: "Kolossenzen 4:16 · Openbaring 3:14",
+            uitleg: "Laodicea lag nog geen twintig kilometer van Kolosse. Later krijgen de gelovigen daar ook een brief van Jezus zelf, in het boek Openbaring."
         },
         {
             vraag: "Waar was Paulus zo zeker van toen hij aan Filemon schreef?",
-            antwoorden: ["Dat Filemon zelfs méér zou doen dan hij vroeg", "Dat Filemon zijn verzoek zonder meer zou weigeren", "Dat ze elkaar snel weer zouden zien", "Dat Filemon niets zou doen"],
+            antwoorden: ["Dat Filemon zelfs méér zou doen dan hij vroeg", "Dat Filemon zijn verzoek zonder meer zou weigeren", "Dat Filemon hem geld zou sturen", "Dat Filemon niets zou doen"],
             correct: "Dat Filemon zelfs méér zou doen dan hij vroeg",
             bijbelplaats: "Filemon 21"
         },
@@ -5279,7 +5285,7 @@ vragenData["Kolossenzen & Filemon"] = {
             bijbelplaats: "Kolossenzen 2:12"
         },
         {
-            vraag: "In Kolossenzen 2:14 schrijft Paulus dat God het schuldbewijs dat tegen ons getuigde, heeft uitgewist en aan het kruis heeft genageld. Wat was zo'n schuldbewijs?",
+            vraag: "In Kolossenzen 2:14 schrijft Paulus over een schuldbewijs dat tegen ons getuigde. Wat was zo'n schuldbewijs?",
             antwoorden: ["Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen", "Een lijst met alle wetten die in de stad golden", "Een vonnis dat de rechter uitsprak over iemand die iets had gestolen", "Een bord dat de schuldeiser aan de deur van de schuldenaar spijkerde"],
             correct: "Een briefje dat iemand zelf ondertekende, waarop stond hoeveel hij nog moest betalen",
             bijbelplaats: "Kolossenzen 2:14",
