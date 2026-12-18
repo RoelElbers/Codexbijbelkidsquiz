@@ -6307,8 +6307,8 @@ vragenData["Brieven van Johannes"] = {
         },
         {
             vraag: "Wat zegt Johannes dat zijn allergrootste blijdschap is?",
-            antwoorden: ["Horen dat zijn 'kinderen' in de waarheid leven", "Horen dat de gemeente groeit", "Horen dat iedereen hem bewondert", "Horen dat zijn brieven overal gelezen worden"],
-            correct: "Horen dat zijn 'kinderen' in de waarheid leven",
+            antwoorden: ["Horen dat zijn \"kinderen\" in de waarheid leven", "Horen dat de gemeente groeit", "Horen dat iedereen hem bewondert", "Horen dat zijn brieven overal gelezen worden"],
+            correct: "Horen dat zijn \"kinderen\" in de waarheid leven",
             bijbelplaats: "3 Johannes 4",
             uitleg: "Met zijn \"kinderen\" bedoelt Johannes niet zijn eigen kinderen, maar de gelovigen voor wie hij zorgde, zoals een vader voor zijn kinderen zorgt."
         },
@@ -6341,13 +6341,13 @@ vragenData["Brieven van Johannes"] = {
     ],
     advanced: [
         {
-            vraag: "Johannes legt uit waar onze liefde vandaan komt. Wat is volgens hem de reden dat wij kunnen liefhebben?",
+            vraag: "Johannes legt uit waar onze liefde vandaan komt. Wat is de reden dat wij kunnen liefhebben?",
             antwoorden: ["God heeft ons het eerst liefgehad", "God draagt het ons op", "God beloont ons ervoor", "God heeft ons nu eenmaal zo gemaakt"],
             correct: "God heeft ons het eerst liefgehad",
             bijbelplaats: "1 Johannes 4:19"
         },
         {
-            vraag: "Hoe mogen wij volgens Johannes genoemd worden, omdat God zo veel van ons houdt?",
+            vraag: "Johannes schrijft dat God zo veel van ons houdt dat wij een bijzondere naam krijgen. Hoe mogen wij genoemd worden?",
             antwoorden: ["Kinderen van God", "Dienaren van de koning", "Vrienden van de wereld", "Helden van het volk"],
             correct: "Kinderen van God",
             bijbelplaats: "1 Johannes 3:1"
@@ -6366,19 +6366,19 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 5:13"
         },
         {
-            vraag: "Johannes waarschuwt voor de antichrist, iemand die tégen Christus ingaat en de mensen wil misleiden. Hij noemt één ding waaraan je zo iemand kunt herkennen. Waaraan herken je hem volgens Johannes?",
+            vraag: "Johannes waarschuwt voor de antichrist, iemand die tégen Christus ingaat en de mensen wil misleiden. Hij noemt één ding waaraan je zo iemand kunt herkennen. Waaraan herken je hem?",
             antwoorden: ["Hij ontkent dat Jezus de Christus is", "Hij komt pas helemaal aan het einde van de tijd", "Hij is erg machtig en heeft een groot leger", "Hij noemt zichzelf koning over de hele wereld"],
             correct: "Hij ontkent dat Jezus de Christus is",
             bijbelplaats: "1 Johannes 2:18, 22"
         },
         {
             vraag: "Johannes sluit zijn eerste brief af met een korte, krachtige waarschuwing. Waarvoor moeten de gelovigen oppassen?",
-            antwoorden: ["Voor afgoden (nepgoden die mensen aanbidden)", "Voor wilde dieren", "Voor lange reizen", "Voor de soldaten van de Romeinse keizer"],
-            correct: "Voor afgoden (nepgoden die mensen aanbidden)",
+            antwoorden: ["Voor afgoden: nepgoden die mensen aanbidden", "Voor wilde dieren", "Voor lange reizen", "Voor de soldaten van de Romeinse keizer"],
+            correct: "Voor afgoden: nepgoden die mensen aanbidden",
             bijbelplaats: "1 Johannes 5:21"
         },
         {
-            vraag: "Johannes schrijft over iemand die zegt dat hij in het licht leeft, maar zijn broeder of zuster haat. Wat is er volgens Johannes met zo iemand aan de hand?",
+            vraag: "Johannes schrijft over iemand die zegt dat hij in het licht leeft, maar zijn broeder of zuster haat. Wat is er met zo iemand aan de hand?",
             antwoorden: ["Hij is nog steeds in het donker", "Hij bedriegt alleen zichzelf", "Hij moet nog groeien in het geloof", "Hij weet niet wat hij zegt"],
             correct: "Hij is nog steeds in het donker",
             bijbelplaats: "1 Johannes 2:9"
@@ -6390,8 +6390,8 @@ vragenData["Brieven van Johannes"] = {
             bijbelplaats: "1 Johannes 2:17"
         },
         {
-            vraag: "Waaraan kunnen wij volgens Johannes zeker weten dat God in ons blijft en wij in Hem?",
-            antwoorden: ["Hij heeft ons Zijn Geest gegeven", "Hij heeft ons Zijn Zoon gegeven", "Hij heeft ons een teken aan de hemel gegeven", "Hij heeft ons Zijn naam gegeven"],
+            vraag: "Johannes schrijft waaraan wij zeker kunnen weten dat God in ons blijft en wij in Hem. Waaraan is dat?",
+            antwoorden: ["Hij heeft ons Zijn Geest gegeven", "Hij heeft ons een bijzondere droom gestuurd", "Hij heeft ons een teken aan de hemel gegeven", "Hij heeft ons Zijn naam gegeven"],
             correct: "Hij heeft ons Zijn Geest gegeven",
             bijbelplaats: "1 Johannes 4:13"
         },
@@ -6403,7 +6403,7 @@ vragenData["Brieven van Johannes"] = {
             uitleg: "Johannes waarschuwt voor verlangens die een mens kunnen gaan beheersen en voor een houding waarin je jezelf centraal zet.\n\nTrots: jezelf beter of belangrijker vinden dan een ander.\n\nHoogmoed: jezelf boven God plaatsen; leven alsof jij uiteindelijk zelf bepaalt wat goed is en God niet nodig hebt."
         },
         {
-            vraag: "Waaraan hebben wij volgens Johannes geleerd wat liefde is?",
+            vraag: "Johannes schrijft waaraan wij geleerd hebben wat liefde is. Waaraan is dat?",
             antwoorden: ["Doordat Jezus Zijn leven voor ons gaf", "Doordat God de wereld heeft geschapen", "Doordat God ons Zijn geboden gaf", "Doordat God ons geduldig verdraagt"],
             correct: "Doordat Jezus Zijn leven voor ons gaf",
             bijbelplaats: "1 Johannes 3:16"
@@ -6412,7 +6412,8 @@ vragenData["Brieven van Johannes"] = {
             vraag: "Johannes schrijft dat ons eigen hart ons soms kan aanklagen, zodat we ons schuldig voelen. Wat schrijft hij tegen wie dat overkomt?",
             antwoorden: ["God is groter dan je hart en weet alles", "Dan heb je vast toch nog iets verkeerds gedaan", "Dan moet je nog een keer om vergeving vragen", "Dan luister je naar de verkeerde stem"],
             correct: "God is groter dan je hart en weet alles",
-            bijbelplaats: "1 Johannes 3:20"
+            bijbelplaats: "1 Johannes 3:20",
+            uitleg: "Iedereen voelt zich weleens schuldig, soms ook als het niet nodig is. Johannes stelt gerust: God kent je beter dan je eigen hart doet. Je mag erop vertrouwen dat Hij groter is dan je schuldgevoel."
         },
         {
             vraag: "Johannes schrijft dat de gelovigen \"een zalving\" hebben gekregen. Wat gebeurde er vroeger bij een zalving?",
