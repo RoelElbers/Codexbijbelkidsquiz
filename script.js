@@ -4700,17 +4700,18 @@ vragenData["1 & 2 Tessalonicenzen"] = {
 vragenData["Timoteüs & Titus"] = {
     beginner: [
         {
-            vraag: "Van wie had Timoteüs volgens Paulus zijn geloof meegekregen?",
+            vraag: "Van wie had Timoteüs zijn geloof meegekregen?",
             antwoorden: ["Van zijn grootmoeder en zijn moeder", "Van zijn vader en zijn grootvader", "Van de priesters in de tempel", "Van een verhalenverteller op de markt"],
             correct: "Van zijn grootmoeder en zijn moeder",
             bijbelplaats: "2 Timoteüs 1:5 · Handelingen 16:1",
-            uitleg: "Paulus noemt ze bij naam: grootmoeder Loïs en moeder Eunike. Volgens Handelingen was de moeder van Timoteüs een Joodse vrouw die in Jezus geloofde, en zijn vader een Griek. Zo kreeg Timoteüs het geloof thuis mee."
+            uitleg: "Paulus noemt ze bij naam: grootmoeder Loïs en moeder Eunike. Handelingen vertelt dat de moeder van Timoteüs een Joodse vrouw was die in Jezus geloofde, en zijn vader een Griek. Zo kreeg Timoteüs het geloof thuis mee."
         },
         {
             vraag: "Wat schrijft 2 Timoteüs over de Schrift?",
             antwoorden: ["Ze is door God geïnspireerd en nuttig om van te leren", "Ze is door wijze mensen bedacht en mooi om te lezen", "Ze is door engelen geschreven en moeilijk te snappen", "Ze is door koningen bewaard en alleen voor priesters"],
             correct: "Ze is door God geïnspireerd en nuttig om van te leren",
-            bijbelplaats: "2 Timoteüs 3:16"
+            bijbelplaats: "2 Timoteüs 3:16",
+            uitleg: "Het woord dat hier met \"geïnspireerd\" vertaald wordt, betekent letterlijk: door God ingeademd. Paulus bedoelt hier de heilige boeken die Timoteüs al van kinds af aan kende, wat wij nu het Oude Testament noemen."
         },
         {
             vraag: "Welke naam staat aan het begin van 1 en 2 Timoteüs en Titus als afzender?",
@@ -4725,13 +4726,14 @@ vragenData["Timoteüs & Titus"] = {
             bijbelplaats: "1 Timoteüs 1:1"
         },
         {
-            vraag: "Voor wie moeten de gelovigen volgens Paulus bidden?",
+            vraag: "Paulus schrijft voor wie de gelovigen moeten bidden. Voor wie is dat?",
             antwoorden: ["Voor alle mensen", "Alleen voor vrienden", "Alleen voor gelovigen", "Alleen voor de koning"],
             correct: "Voor alle mensen",
-            bijbelplaats: "1 Timoteüs 2:1-2"
+            bijbelplaats: "1 Timoteüs 2:1-2",
+            uitleg: "Paulus noemt er zelfs de koningen en machthebbers bij, ook al waren die lang niet altijd vriendelijk voor de christenen."
         },
         {
-            vraag: "Wat moeten de gelovigen volgens Paulus volop blijven doen?",
+            vraag: "Paulus schrijft wat de gelovigen volop moeten blijven doen. Wat is dat?",
             antwoorden: ["Zich erop toeleggen het goede te doen", "Veel kennis verzamelen", "Grote feesten organiseren", "De wet uit hun hoofd leren"],
             correct: "Zich erop toeleggen het goede te doen",
             bijbelplaats: "Titus 3:8"
@@ -4746,23 +4748,24 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "Paulus vraagt of Marcus naar hem toe gebracht kan worden. Waarom wil hij dat Marcus komt?",
             antwoorden: ["Omdat Marcus nuttig is voor het werk", "Omdat Marcus de weg goed kent", "Omdat Marcus ziek is en verzorging nodig heeft", "Omdat Marcus sterk is en zware dingen kan dragen"],
             correct: "Omdat Marcus nuttig is voor het werk",
-            bijbelplaats: "2 Timoteüs 4:11"
+            bijbelplaats: "2 Timoteüs 4:11 · Handelingen 15:37-39",
+            uitleg: "Jaren eerder wilde Paulus Marcus niet meer meenemen op reis, omdat die hem halverwege had verlaten. Ze kregen er zelfs ruzie over met Barnabas. Nu vraagt Paulus juist om Marcus. Ook na een flinke ruzie kun je elkaar dus weer terugvinden."
         },
         {
-            vraag: "Wat wil God volgens Paulus voor alle mensen?",
+            vraag: "Paulus schrijft wat God wil voor alle mensen. Wat is dat?",
             antwoorden: ["Dat ze gered worden", "Dat ze het zelf verdienen", "Dat alleen de besten gered worden", "Dat ze rijk worden"],
             correct: "Dat ze gered worden",
             bijbelplaats: "1 Timoteüs 2:4"
         },
         {
-            vraag: "Paulus zegt dat Titus de mensen moet leren hoe ze met iedereen moeten omgaan. Hoe moeten zij volgens hem zijn?",
+            vraag: "Paulus zegt dat Titus de mensen moet leren hoe ze met iedereen moeten omgaan. Hoe moeten zij zijn?",
             antwoorden: ["Vriendelijk en vredelievend", "Streng en hard", "Op je hoede, en zo min mogelijk zeggen", "Slim en gehaaid"],
             correct: "Vriendelijk en vredelievend",
             bijbelplaats: "Titus 3:2"
         },
         {
             vraag: "Timoteüs moet het goede bewaren dat hem is toevertrouwd. Wie of wat helpt hem daarbij?",
-            antwoorden: ["De Heilige Geest", "De keizer", "Timoteüs' eigen kracht", "De soldaten van Rome"],
+            antwoorden: ["De Heilige Geest", "De regels die hij heeft geleerd", "Timoteüs' eigen kracht", "Zijn vrienden in de gemeente"],
             correct: "De Heilige Geest",
             bijbelplaats: "2 Timoteüs 1:14"
         },
@@ -4789,7 +4792,8 @@ vragenData["Timoteüs & Titus"] = {
             vraag: "Paulus zegt dat Timoteüs ondanks zijn jonge leeftijd een voorbeeld moet zijn. Waarin moet hij dat voorbeeld geven?",
             antwoorden: ["In wat hij zegt, zijn levenswijze, liefde, geloof en zuiverheid", "Alleen in hoe goed hij kan spreken", "Alleen in hoeveel Bijbelteksten hij kent", "Vooral in hoe streng hij anderen terechtwijst"],
             correct: "In wat hij zegt, zijn levenswijze, liefde, geloof en zuiverheid",
-            bijbelplaats: "1 Timoteüs 4:12"
+            bijbelplaats: "1 Timoteüs 4:12 · Jeremia 1:6-7",
+            uitleg: "Paulus vertrouwt Timoteüs veel toe, ook al is hij jong. Je bent nooit te jong voor God. Toen God de profeet Jeremia riep, zei die: ik ben nog te jong. Maar God antwoordde: zeg dat niet. Ook jij hoeft niet te wachten tot je volwassen bent om anderen een goed voorbeeld te geven."
         }
     ],
     advanced: [
