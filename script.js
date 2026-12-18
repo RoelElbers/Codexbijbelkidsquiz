@@ -4994,8 +4994,8 @@ vragenData["Timoteüs & Titus"] = {
 };
 
 // =========================================================================
-// Kolossenzen & Filemon — vragenpool (53 vragen: beginner 16, advanced 20,
-// expert 17). Gebundeld boek: één quiz, één trofee (trofee_kolossenzen_filemon).
+// Kolossenzen & Filemon — vragenpool (52 vragen: beginner 16, advanced 20,
+// expert 16). Gebundeld boek: één quiz, één trofee (trofee_kolossenzen_filemon).
 // Formaat gelijk aan de andere boeken: vragenData["Kolossenzen & Filemon"] met
 // drie niveaus (beginner / advanced / expert). Per vraag: vraag, antwoorden[],
 // correct (exact gelijk aan één antwoord), bijbelplaats. Niveau-indeling zoals
@@ -5012,8 +5012,8 @@ vragenData["Kolossenzen & Filemon"] = {
         },
         {
             vraag: "Hoe kwam de brief van Paulus bij de gelovigen in Kolosse terecht?",
-            antwoorden: ["Medewerkers van Paulus namen hem mee op hun reis", "Een Romeinse soldaat bracht hem in opdracht van de keizer", "Hij werd met de post van de stad bezorgd", "Een postduif vloog ermee naar Kolosse"],
-            correct: "Medewerkers van Paulus namen hem mee op hun reis",
+            antwoorden: ["Vrienden van Paulus namen hem mee op hun reis", "Een Romeinse soldaat bracht hem in opdracht van de keizer", "Hij werd met de post van de stad bezorgd", "Een postduif vloog ermee naar Kolosse"],
+            correct: "Vrienden van Paulus namen hem mee op hun reis",
             bijbelplaats: "Kolossenzen 4:7-9",
             uitleg: "Het Romeinse Rijk had wel een postdienst, maar die was alleen voor de keizer en zijn bestuurders. Gewone mensen gaven hun brieven mee aan iemand die die kant op reisde. Paulus stuurde zijn medewerker Tychikus, en Onesimus reisde met hem mee. Zij konden de gelovigen ook vertellen hoe het met Paulus ging."
         },
@@ -5119,7 +5119,7 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Paulus noemt Jezus \"het beeld van de onzichtbare God\". Wat bedoelt hij?",
             antwoorden: ["In Jezus zie je hoe God is", "Jezus lijkt op een schilderij", "God is altijd onzichtbaar gebleven", "Jezus is door God gemaakt"],
             correct: "In Jezus zie je hoe God is",
-            bijbelplaats: "Kolossenzen 1:15 · Johannes 14:9",
+            bijbelplaats: "Kolossenzen 1:15 · Johannes 1:18; 14:9",
             uitleg: "Niemand heeft God ooit gezien. Maar Jezus zei zelf: wie Mij gezien heeft, heeft de Vader gezien. Wie wil weten hoe God is, kan kijken naar wat Jezus zei en deed."
         },
         {
@@ -5147,7 +5147,7 @@ vragenData["Kolossenzen & Filemon"] = {
             antwoorden: ["Paulus zal het zelf betalen", "De schuld hoeft van niemand betaald te worden", "Filemon moet het kwijtschelden", "Onesimus moet ervoor werken"],
             correct: "Paulus zal het zelf betalen",
             bijbelplaats: "Filemon 18-19",
-            uitleg: "Paulus schrijft dit met zijn eigen hand: \"Ik, Paulus, zal het betalen.\" Zo neemt hij de schuld van een ander op zich, zoals Jezus dat voor ons deed."
+            uitleg: "Paulus schrijft dit met zijn eigen hand: \"Ik, Paulus, zal het betalen.\" Zo neemt hij de schuld van een ander op zich. Dat doet denken aan wat Jezus voor ons deed."
         },
         {
             vraag: "Hoe noemt Paulus zichzelf meteen aan het begin van de brief aan Filemon?",
@@ -5249,40 +5249,37 @@ vragenData["Kolossenzen & Filemon"] = {
             bijbelplaats: "Kolossenzen 1:7; 2:1"
         },
         {
-            vraag: "Paulus schrijft een lofzang op Christus, waarin hij zegt dat alles door Hem geschapen is: in de hemel en op de aarde. En dan voegt hij er iets aan toe wat je makkelijk over het hoofd ziet. Wat rekent hij er ook bij?",
-            antwoorden: ["Ook de dingen die je niet kunt zien", "Alleen de aarde en de zee", "Alleen de mensen en de dieren", "Alleen wat mooi en goed is"],
-            correct: "Ook de dingen die je niet kunt zien",
-            bijbelplaats: "Kolossenzen 1:16"
-        },
-        {
             vraag: "Paulus schrijft dat Christus er \"eerder dan alles\" was. Wat bedoelt hij daarmee?",
             antwoorden: ["Christus bestond al voordat er iets gemaakt werd", "Christus kwam als eerste in Kolosse aan", "Christus was de eerste leerling van Johannes", "Christus sprak als eerste in de tempel"],
             correct: "Christus bestond al voordat er iets gemaakt werd",
             bijbelplaats: "Kolossenzen 1:17"
         },
         {
-            vraag: "Paulus vertelt dat God een geheim had, dat eeuwenlang verborgen bleef voor alle generaties. Nu is het eindelijk bekendgemaakt, en het bleek geen ingewikkelde formule te zijn. Wat is dat geheim?",
+            vraag: "In zijn brief aan de Kolossenzen vertelt Paulus dat God een geheim had, dat eeuwenlang verborgen bleef voor alle generaties. Nu is het eindelijk bekendgemaakt, en het bleek geen ingewikkelde formule te zijn. Wat is dat geheim?",
             antwoorden: ["Christus is in jullie, en dat is de hoop op Gods heerlijkheid", "De dag waarop Jezus terugkomt", "Waar de ark van het verbond verstopt is", "Een geheime formule waarmee je zelf allerlei wonderen kunt verrichten"],
             correct: "Christus is in jullie, en dat is de hoop op Gods heerlijkheid",
-            bijbelplaats: "Kolossenzen 1:27"
+            bijbelplaats: "Kolossenzen 1:27",
+            uitleg: "Paulus schrijft dit aan gelovigen die geen Jood waren. Dat juist ook in hen Christus woont, was het grote nieuws: Gods belofte is voor alle volken. In zijn brief aan de Efeziërs beschrijft hij hetzelfde geheim."
         },
         {
-            vraag: "Paulus waarschuwt de Kolossenzen voor mensen die hen met mooie praatjes willen misleiden. Hij schrijft dat de echte schatten verborgen liggen in Christus zelf. Welke schatten zijn dat volgens hem?",
+            vraag: "Paulus waarschuwt de Kolossenzen voor mensen die hen met mooie praatjes willen misleiden. Hij schrijft dat de echte schatten verborgen liggen in Christus zelf. Welke schatten zijn dat?",
             antwoorden: ["Alle wijsheid en kennis", "Alle goud van de tempel", "Alle boeken van de profeten", "Alle namen van de gelovigen"],
             correct: "Alle wijsheid en kennis",
             bijbelplaats: "Kolossenzen 2:2-4"
         },
         {
-            vraag: "Paulus waarschuwt de Kolossenzen dat niemand hen \"als buit meesleept\". Waarmee kan dat volgens hem gebeuren?",
+            vraag: "Paulus waarschuwt de Kolossenzen dat niemand hen \"als buit meesleept\". Waarmee kan dat gebeuren?",
             antwoorden: ["Met filosofie en holle misleiding die alleen op mensen berust", "Met mooie beloften over rijkdom en macht", "Met soldaten van de keizer", "Met verhalen over verre landen"],
             correct: "Met filosofie en holle misleiding die alleen op mensen berust",
-            bijbelplaats: "Kolossenzen 2:8"
+            bijbelplaats: "Kolossenzen 2:8",
+            uitleg: "Filosofie betekent \"liefde voor wijsheid\", en daar is niets mis mee. Paulus waarschuwt voor een leer die wijs lijkt, maar door mensen bedacht is en Christus aan de kant schuift."
         },
         {
-            vraag: "Paulus legt uit wat er bij de doop eigenlijk gebeurt: je wordt verbonden met iets wat Christus zelf heeft meegemaakt. Met welke twee gebeurtenissen uit Zijn leven vergelijkt Paulus de doop?",
-            antwoorden: ["Met Hem begraven worden, en met Hem opstaan", "Met Hem geboren worden en opgroeien", "Met Hem de woestijn in gaan", "Met Hem naar de hemel opstijgen"],
-            correct: "Met Hem begraven worden, en met Hem opstaan",
-            bijbelplaats: "Kolossenzen 2:12"
+            vraag: "Paulus schrijft aan de Kolossenzen dat je bij de doop met Christus begraven wordt, en ook met Hem opstaat. Waardoor sta je met Hem op?",
+            antwoorden: ["Door het geloof in God, die Jezus opwekte: je oude leven ligt achter je, en je begint een nieuw leven", "Door zelf heel goed je best te doen", "Door een geheime kennis die alleen ingewijden hebben", "Door de naam te noemen van wie jou gedoopt heeft"],
+            correct: "Door het geloof in God, die Jezus opwekte: je oude leven ligt achter je, en je begint een nieuw leven",
+            bijbelplaats: "Kolossenzen 2:12; 3:9-14",
+            uitleg: "In de doop sterft als het ware de oude mens, met zijn verkeerde neigingen. Wat opstaat is een nieuw mens, die leeft zoals God het bedoeld heeft. Even verder schrijft Paulus waar dat nieuwe leven om draait: de liefde."
         },
         {
             vraag: "In Kolossenzen 2:14 schrijft Paulus over een schuldbewijs dat tegen ons getuigde. Wat was zo'n schuldbewijs?",
@@ -5305,7 +5302,7 @@ vragenData["Kolossenzen & Filemon"] = {
         },
         {
             vraag: "Paulus noemt allerlei verschillen tussen mensen: Griek of Jood, slaaf of vrij. Hoe vat hij samen wat in Christus het belangrijkste is?",
-            antwoorden: ["Christus is alles, en in allen", "Christus kiest alleen de Grieken uit", "Christus telt alleen vrije mensen", "Christus maakt iedereen tot Jood"],
+            antwoorden: ["Christus is alles, en in allen", "Wie bij Christus wil horen, moet eerst Jood worden", "Elk volk heeft zijn eigen god en zijn eigen weg", "Wie rijk en belangrijk is, telt bij God het meest"],
             correct: "Christus is alles, en in allen",
             bijbelplaats: "Kolossenzen 3:11"
         },
@@ -5313,17 +5310,19 @@ vragenData["Kolossenzen & Filemon"] = {
             vraag: "Paulus zit gevangen terwijl hij deze brief schrijft. Aan het eind vraagt hij de Kolossenzen om voor hem te bidden. Waarvoor vraagt hij precies gebed?",
             antwoorden: ["Dat God een deur zou openen voor zijn boodschap", "Dat zijn bewakers vriendelijker zouden worden", "Dat hij gezond zou blijven", "Dat zijn brief veilig zou aankomen"],
             correct: "Dat God een deur zou openen voor zijn boodschap",
-            bijbelplaats: "Kolossenzen 4:3"
+            bijbelplaats: "Kolossenzen 4:3",
+            uitleg: "Je zou verwachten dat een gevangene bidt om vrij te komen. Paulus vraagt iets anders: een kans om over Christus te vertellen."
         },
         {
-            vraag: "Hoe moeten de gelovigen volgens Paulus in zijn brief aan de Kolossenzen spreken met andere mensen?",
+            vraag: "Paulus schrijft aan de Kolossenzen hoe de gelovigen met andere mensen moeten spreken. Hoe moet dat?",
             antwoorden: ["Met woorden vol genade, als het ware met zout gekruid", "Streng en hard, zodat mensen ontzag krijgen", "Zo weinig mogelijk, alleen als het echt moet", "Zo luid mogelijk, dan luisteren ze wel"],
             correct: "Met woorden vol genade, als het ware met zout gekruid",
-            bijbelplaats: "Kolossenzen 4:5-6"
+            bijbelplaats: "Kolossenzen 4:5-6",
+            uitleg: "Zout maakt eten lekker en zorgt dat het niet bederft. Zo horen je woorden te zijn: prettig om naar te luisteren, en zo dat ze een ander goeddoen."
         },
         {
             vraag: "Paulus richt de brief aan Filemon ook aan ene Archippus, en noemt hem een medestrijder. Diezelfde Archippus krijgt aan het eind van de brief aan de Kolossenzen een korte, dringende boodschap. Wat moet hij doen?",
-            antwoorden: ["De taak afmaken die hij van de Heer gekregen heeft", "De brief voorlezen in de synagoge", "Onesimus begeleiden op zijn terugreis", "Paulus opzoeken in de gevangenis in Rome"],
+            antwoorden: ["De taak afmaken die hij van de Heer gekregen heeft", "De brief voorlezen in de synagoge", "Onesimus begeleiden op zijn terugreis", "Paulus opzoeken in de gevangenis"],
             correct: "De taak afmaken die hij van de Heer gekregen heeft",
             bijbelplaats: "Filemon 2 · Kolossenzen 4:17"
         },
