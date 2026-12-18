@@ -1,57 +1,36 @@
-# Werkstand — zaterdag 5 december 2026
+# Werkstand 18 december 2026
 
 ## Waar we mee bezig zijn
-Taalcontrole van alle vragenpools, boek voor boek, in deze werkwijze:
-- Begin: git status, git log --oneline -10, controleer-consistentie.py,
-  dan maak-vragen-export.py. Roel sleept vragen-export.md in de chat
-  (niet plakken uit de terminal: lange uitvoer klapt in en valt weg).
-- Claude zet per niveau elke vraag woordelijk neer met alle opties, de
-  vondsten met Nu/Voorstel, Roel geeft V/X, Claude maakt één blok voor
-  Claude Code per niveau. Codes per vraag: boek + niveau + nummer
-  (HdB4, RmZ15, RmG12 enz.).
-- Grote goudpools (meer dan ~20 vragen) in twee delen.
+Controle december 2026 van de vragenpools. Per boek en per niveau (brons, zilver,
+goud) laat Claude in de chat alle vragen woordelijk zien, met alle vier de antwoorden,
+de uitleg en de bijbelplaats. Daarbij doet hij genummerde voorstellen (Nu/Voorstel).
+Roel beoordeelt met v/x of een variantnummer. Daarna voert Claude Code het blok uit
+en levert een rapport met de vaste koppen.
 
-## Klaar
-Matteüs, Marcus, Lucas, Johannes, Handelingen en Romeinen.
-Commits van vandaag:
-- 86b13da Handelingen brons
-- 39edb9f Handelingen zilver
-- 3f63d51 Handelingen goud deel 1
-- (hash zie git log) Handelingen goud deel 2
-- fab09e2 Romeinen brons
-- 2fbe7c1 Romeinen zilver; "volgens" in Matteüs brons 18 en
-  Johannes goud 20; RmB24 in de kisten
-- 6ab797b Romeinen goud (met RmG1-uitleg en RmG12-antwoord); RmZ15 in
-  de kisten
+## Wat klaar is
+- Alle 18 boeken van vragenData zijn nagelopen. Het laatste was Timoteüs & Titus goud
+  (commit 85e67a2), daarna volgde deze afronding (TiG16 uitleg als één alinea).
+- De voorstelnummering loopt door. Het laatst gebruikte nummer is 352.
+- Ontdekken heeft 106 termen, waarvan 25 verwijzingen (nieuw: het lemma Geloof).
 
-## Besloten vandaag
-- "Volgens Paulus", "volgens hem" en "volgens [schrijver]" in vraagzinnen
-  worden per boek in de taalcontrole weggewerkt (telling 5 dec: nog ~99
-  in de brieven, plus 15× "volgens Hebreeën"; "volgens God" bij Jakobus
-  goud). "Volgens die regel" e.d. mag blijven.
-- Een afleider mag ook niet kloppen voor iets wat Paulus in een andere
-  brief of een hoofdstuk verderop zegt (toegepast bij HdB17, RmB23,
-  RmZ2, RmZ9).
-- Bij wonderen doet God het wonder, ook in de vraagzin (HdB11, HdG2,
-  HdG8, HdZ27).
-- Ontdekken houdt "zeven helpers" (Proselieten, Evangelist).
-- HdZ24 "ook niet mag eten" en de Tessalonicenzen-vraag "Die zal ook
-  niet eten" blijven allebei zo.
-- Vragen die nu zelf hun boek noemen, mogen in de kisten (kist: false
-  weg bij RmB24 en RmZ15).
+## Besluiten die tijdens de controle gelden
+- Geen "volgens Paulus/Petrus/hem/de brief" in de vraagzinnen. Is het nodig, dan
+  noemen we de schrijver bij naam.
+- Overal dubbele aanhalingstekens rond woorden en zinnen. Hoofdletters voor goddelijke
+  voornaamwoorden, ook in citaten van Jezus.
+- Waar het niet letterlijk in de Bijbel staat, "de gelovigen" in plaats van "gemeente".
+- Weggevers tussen vragen controleren over alle boeken en niveaus heen, want in de kist
+  wordt alles door elkaar gehusseld.
+- Bij gevoelige onderwerpen zo dicht mogelijk bij de bijbeltekst blijven. Moeilijke
+  thema's niet wegpraten.
 
 ## Nog niet verwerkt
-- RmG7 (Febe) heeft nog kist: false; voorstel om dat te laten vervallen,
-  wacht op Roel.
-- In de volgende export nakijken of RmG14 "en die ging ver" heeft
-  (plaktekst was ingeklapt).
-- controleer-consistentie.py zag "…maar juist wat?" (RmG16) niet als
-  vraag die op een kaal vraagwoord eindigt, omdat er een komma voor
-  stond. Mogelijk het script aanscherpen; nog niet besproken.
-- Optioneel: uitvoer van controleer-consistentie.py in UTF-8 (nu
-  verschijnen accenten als �); nog niet besloten.
+- De pools Verborgen Schat (19 vragen) en De Metgezellen (14 vragen) zijn nog niet
+  nagelopen. Al opgevallen: Metgezellen 1 zegt dat Onesimus "was weggelopen", een
+  formulering die we elders hebben vermeden. Metgezellen 3 is bijna dezelfde vraag als
+  de Archippus-vraag in Kolossenzen & Filemon.
+- Hebreeën brons 10 (de afleider "grote knal") is geparkeerd voor een apart gesprek.
 
 ## Volgende stap
-Taalcontrole 1 & 2 Korintiërs: verse export maken en in de chat slepen,
-beginnen met brons. Let daarbij ook op de "volgens"-vraagzinnen.
-Claude Code had een update klaarstaan: eerst even opnieuw starten.
+Nieuw gesprek. Roel uploadt een verse vragen-export (python maak-vragen-export.py).
+Daarna loopt Claude Verborgen Schat na op dezelfde manier, en vervolgens De Metgezellen.
