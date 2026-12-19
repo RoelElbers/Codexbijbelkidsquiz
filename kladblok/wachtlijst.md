@@ -11,11 +11,6 @@ elk antwoord herhaald hoeft te worden.*
   432, opgebouwd met "altijd toestaan" (o.a. losse Python-, `Start-Process`- en
   `curl`-aanroepen die zonder vraag code draaien). Aparte klus, gesignaleerd bij
   de /doctor-check van 13 oktober 2026.
-- **De twee bronbestanden zijn gewaarschuwd, niet opgeschoond.**
-  `verborgen-schat-vragen-bijbelkidsquiz.md` (zes zinnen met "overlevering") en
-  `verborgen-schat-naslag-bijbelkidsquiz.md` (drie echte treffers). Ze dragen
-  sinds 04-09 een waarschuwing bovenaan; de teksten zelf staan er nog.
-  Zie `kladblok/bronnen-audit.md`.
 - **Woordenboekterm "Allerheiligste"** in `ontdekken-inhoud.js` r. 27: "Volgens
   de traditie was God daar zelf aanwezig". De laatste naamloze bronvermelding in
   dat bestand. Anders van aard dan de andere gevallen — hier gaat het om de
