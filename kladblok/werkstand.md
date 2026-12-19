@@ -24,8 +24,17 @@ export. Voorstelnummers lopen tot 466. Bij een nieuwe ronde verder vanaf 467.
 - De privacyverklaring is bijgewerkt (19 december) en klopt met wat de game bewaart.
   Bewust niet opgenomen: de extra velden van het contactformulier en de Mollie-knop
   als tweede uitgang.
+- Geen "volgens Paulus/Petrus/hem/de brief" in vraagzinnen. Is het nodig, dan de
+  schrijver bij naam noemen.
+- "de gelovigen" in plaats van "gemeente" waar het niet letterlijk in de Bijbel staat.
+- Weggevers tussen vragen controleren over alle boeken en niveaus heen, want in de kist
+  wordt alles door elkaar gehusseld.
+- Bij gevoelige onderwerpen dicht bij de bijbeltekst blijven. Moeilijke thema's niet
+  wegpraten.
 
 ## Nog niet verwerkt
+- Hebreeën brons 10: de afleider "Door een grote knal" is geparkeerd voor een apart
+  gesprek (script.js, rond regel 5427).
 - Zodra het album aangaat (PLAKBOEK_ACTIEF = true): de privacyverklaring één regel
   aanvullen (sterren en plaatjes worden dan op het apparaat bewaard), met een nieuwe
   datum "Laatst bijgewerkt".
