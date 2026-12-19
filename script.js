@@ -7599,7 +7599,10 @@ function updateAvatarWeergave() {
     const avatar = getGekozenAvatar();
 
     const img = document.getElementById("avatar-portret");
-    if (img) img.src = `images/Avatars/avatar-${avatar}.webp?v=${AVATAR_VERSIE}`;
+    if (img) {
+        img.src = `images/Avatars/avatar-${avatar}.webp?v=${AVATAR_VERSIE}`;
+        img.alt = avatarNamen[avatar] || "Avatar";
+    }
 
     const figuurnaam = document.getElementById("avatar-figuurnaam");
     if (figuurnaam) figuurnaam.innerHTML = avatarNamen[avatar];
@@ -10777,7 +10780,7 @@ function bouwZaal(zaalEl, zaal) {
             } else {
                 const status = afstelModus ? "verdiend" : getKistStatus(k.kist);
                 img.src = kistAfbeeldingen[k.kist][status];
-                img.alt = `${k.kist[0].toUpperCase()}${k.kist.slice(1)} schatkist`;
+                img.alt = { brons: "Bronzen schatkist", zilver: "Zilveren schatkist", goud: "Gouden schatkist" }[k.kist];
             }
             kistenHouder.appendChild(img);
         });
