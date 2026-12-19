@@ -1,36 +1,39 @@
-# Werkstand 18 december 2026
+# Werkstand — 19 december 2026
 
-## Waar we mee bezig zijn
-Controle december 2026 van de vragenpools. Per boek en per niveau (brons, zilver,
-goud) laat Claude in de chat alle vragen woordelijk zien, met alle vier de antwoorden,
-de uitleg en de bijbelplaats. Daarbij doet hij genummerde voorstellen (Nu/Voorstel).
-Roel beoordeelt met v/x of een variantnummer. Daarna voert Claude Code het blok uit
-en levert een rapport met de vaste koppen.
+## Waar we staan
+De controle van alle teksten (december 2026) is afgerond. Nagelopen en verwerkt:
+- alle vragen (986 in 18 boeken)
+- de Verborgen Schat (19) en de Metgezellen (nu 13, nog niet aan de UI gekoppeld)
+- Ontdekken: woordenboek, Wie is wie, Hoe ging dat en de artikelen
+- de kerkpagina's, de schermteksten (lang/nl.js), de kaarten
+- de pagina's voor volwassenen: voor-ouders, steunen, voor-redacties, contact,
+  auteursrecht, privacyverklaring, bedankt, bedankt-donatie
 
-## Wat klaar is
-- Alle 18 boeken van vragenData zijn nagelopen. Het laatste was Timoteüs & Titus goud
-  (commit 85e67a2), daarna volgde deze afronding (TiG16 uitleg als één alinea).
-- De voorstelnummering loopt door. Het laatst gebruikte nummer is 352.
-- Ontdekken heeft 106 termen, waarvan 25 verwijzingen (nieuw: het lemma Geloof).
+Stand: laatste commit 634758f. Cache-buster 599, pagina.css ?v=10, 1018 vragen in de
+export. Voorstelnummers lopen tot 466. Bij een nieuwe ronde verder vanaf 467.
 
-## Besluiten die tijdens de controle gelden
-- Geen "volgens Paulus/Petrus/hem/de brief" in de vraagzinnen. Is het nodig, dan
-  noemen we de schrijver bij naam.
-- Overal dubbele aanhalingstekens rond woorden en zinnen. Hoofdletters voor goddelijke
-  voornaamwoorden, ook in citaten van Jezus.
-- Waar het niet letterlijk in de Bijbel staat, "de gelovigen" in plaats van "gemeente".
-- Weggevers tussen vragen controleren over alle boeken en niveaus heen, want in de kist
-  wordt alles door elkaar gehusseld.
-- Bij gevoelige onderwerpen zo dicht mogelijk bij de bijbeltekst blijven. Moeilijke
-  thema's niet wegpraten.
+## Besloten in deze controle (blijft gelden)
+- Overal "adelaar", niet "arend".
+- "de Katholieke Kerk" met hoofdletters in lopende tekst over de Kerk als instelling.
+  Klein in navigatie, koppen en paginatitels. Poortknop: "Ik ben protestant of evangelisch".
+- Bijbelplaats "algemeen" wordt niet getoond. Bij de Verborgen Schat staat het label "Bron:".
+- Eindscherm: 8–9 goed → "Bijna gelukt!", 7 of minder → "Goed geprobeerd!".
+- Geen toezeggingen over wat er nog komt (animaties, muziek, nieuwe beloningen):
+  weggehaald van steunen.html, uit het steunscherm in het spel en uit bedankt.html.
+  Later eventueel een lijst van wat al ín de game staat.
+- De privacyverklaring is bijgewerkt (19 december) en klopt met wat de game bewaart.
+  Bewust niet opgenomen: de extra velden van het contactformulier en de Mollie-knop
+  als tweede uitgang.
 
 ## Nog niet verwerkt
-- De pools Verborgen Schat (19 vragen) en De Metgezellen (14 vragen) zijn nog niet
-  nagelopen. Al opgevallen: Metgezellen 1 zegt dat Onesimus "was weggelopen", een
-  formulering die we elders hebben vermeden. Metgezellen 3 is bijna dezelfde vraag als
-  de Archippus-vraag in Kolossenzen & Filemon.
-- Hebreeën brons 10 (de afleider "grote knal") is geparkeerd voor een apart gesprek.
+- Zodra het album aangaat (PLAKBOEK_ACTIEF = true): de privacyverklaring één regel
+  aanvullen (sterren en plaatjes worden dan op het apparaat bewaard), met een nieuwe
+  datum "Laatst bijgewerkt".
+- index.html, regel 666: verouderd commentaar ("worden de schildpunten gewist").
+  Onzichtbaar voor spelers en kan bij een volgende klus mee.
+- Idee: zes Verborgen Schat-artikelen hebben nog geen vraag (Apocalyps, Alfa en Omega,
+  Lam, Hoe eindigt, Boom des levens, Zeven gemeenten).
 
 ## Volgende stap
-Nieuw gesprek. Roel uploadt een verse vragen-export (python maak-vragen-export.py).
-Daarna loopt Claude Verborgen Schat na op dezelfde manier, en vervolgens De Metgezellen.
+Geen lopende klus. Een nieuwe werkdag begint in een nieuw gesprek vanuit dit bestand,
+plus git status en git log.
