@@ -7407,7 +7407,7 @@ const avatarInfo = {
     },
     ruth: {
         bijbelplaats: "Ruth 2",
-        tekst: "Ruth kwam als vreemdeling in een land waar ze niemand kende, samen met haar schoonmoeder Noömi. Ze hadden bijna niets. Dus ging Ruth het veld in om aren te rapen die de maaiers hadden laten liggen — dat mocht, want zo hoorde het volgens de wet. Ze werkte de hele dag, en de eigenaar van het veld merkte haar op."
+        tekst: "Ruth kwam als vreemdeling in een land waar ze niemand kende, samen met haar schoonmoeder Noömi. Ze hadden bijna niets. Dus ging Ruth het veld in om aren te rapen die de maaiers hadden laten liggen — dat mocht, want zo hoorde het volgens de Wet. Ze werkte de hele dag, en de eigenaar van het veld merkte haar op."
     },
     maria: {
         bijbelplaats: "Lucas 1",
@@ -8523,6 +8523,22 @@ function laadVraag() {
     if (oefenModus) toonOefenNav();
 }
 
+// De regel met de bijbelplaats onder een vraag of woordenboeklemma, overal in
+// dezelfde vorm. Eén plek voor de uitzonderingen:
+// - "algemeen" (of leeg): geen regel, want er is geen plaats om na te lezen;
+// - "algemeen · …": alleen het deel na "algemeen · ";
+// - Verborgen Schat (opties.bron): het label "Bron:" in plaats van "Lees het na
+//   in:", want daar staan ook bronnen buiten de Bijbel.
+// opties.klasse: extra class naast "bijbelplaats" (bijv. de terugblik).
+function bijbelplaatsHtml(plaats, opties = {}) {
+    let tekst = String(plaats || "").trim();
+    if (tekst === "" || tekst === "algemeen") return "";
+    if (tekst.startsWith("algemeen · ")) tekst = tekst.slice("algemeen · ".length);
+    const label = opties.bron ? "Bron:" : "Lees het na in:";
+    const klasse = opties.klasse ? "bijbelplaats " + opties.klasse : "bijbelplaats";
+    return '<div class="' + klasse + '">' + label + " " + tekst + "</div>";
+}
+
 function checkAntwoord(antwoord) {
     const resultaat = document.getElementById("resultaat");
     const huidig = vragen[huidigeVraag];
@@ -8589,7 +8605,7 @@ function checkAntwoord(antwoord) {
     // blijft in de data, maar verschijnt NIET in de quiz — die houden we snel.
     // De uitleg is wél te lezen op de Vragen & uitleg-pagina.
     let extra = "";
-    if (huidig.bijbelplaats) extra += `<div class="bijbelplaats">Lees het na in: ${huidig.bijbelplaats}</div>`;
+    extra += bijbelplaatsHtml(huidig.bijbelplaats, { bron: gekozenModus === "verborgen" });
     resultaat.innerHTML = melding + extra;
 
     if (gekozenModus === "verborgen") {
@@ -9355,7 +9371,7 @@ function rendeerOntdekInhoud(onderwerp) {
                     ? `<p class="naslag-item"><span class="naslag-term">${e.term}</span> — ${a}</p>`
                     : `<p class="naslag-item">${a}</p>`)
                 .join("");
-            if (e.bijbelplaats) r += `<div class="bijbelplaats">Lees het na in: ${e.bijbelplaats}</div>`;
+            r += bijbelplaatsHtml(e.bijbelplaats);
             return `<div class="naslag-lemma">${r}</div>`;
         }).join("");
     }
@@ -10243,10 +10259,8 @@ function openVuDetail(index) {
     if (!q) return;
 
     let html = `<h3 class="naslag-kop">${q.vraag}</h3>`;
-    html += `<p class="naslag-item"><span class="naslag-term">Juiste antwoord:</span> ${q.correct}</p>`;
-    if (q.bijbelplaats) {
-        html += `<div class="bijbelplaats">Lees het na in: ${q.bijbelplaats}</div>`;
-    }
+    html += `<p class="naslag-item"><span class="naslag-term">Het goede antwoord:</span> ${q.correct}</p>`;
+    html += bijbelplaatsHtml(q.bijbelplaats);
     if (q.uitleg) {
         // Splits de uitleg op LEGE regels (blanco regel = nieuwe alinea), zodat
         // langere teksten met nette witregels tussen de alinea's verschijnen.
@@ -11863,7 +11877,9 @@ function eindScherm() {
 
     const quizBox = document.querySelector("#quiz-scherm .quiz-box");
 
-    const titel = alleGoed ? "Quiz voltooid!" : "Bijna gelukt!";
+    const titel = alleGoed ? "Quiz voltooid!"
+        : score >= BIJNA_GRENS ? "Bijna gelukt!"
+        : "Goed geprobeerd!";
 
     // Terugblik met uitleg na de ronde (zie startTerugblik). null = niets te tonen.
     terugblik = maakTerugblik();
@@ -11877,7 +11893,7 @@ function eindScherm() {
 
     const scoreRegel = `Je had er ${score} van de ${vragen.length} goed.`;
 
-    const xpRegel = `Je hebt dit level ${score * 100} XP verdiend.`;
+    const xpRegel = `Je hebt in deze ronde ${score * 100} XP verdiend.`;
 
     // Slotbericht hangt af van de modus: een evangelie-trofee of een schatkist.
     // Het bijvoeglijk naamwoord komt uit een vaste lijst: kleur + "en" geeft
@@ -11886,11 +11902,11 @@ function eindScherm() {
     let slotRegel;
     if (gekozenModus === "kist") {
         slotRegel = alleGoed
-            ? `Je verdient de ${kleurNamen[trofeeKleur]} schatkist! 🏆`
+            ? `Je hebt de ${kleurNamen[trofeeKleur]} schatkist verdiend! 🏆`
             : `Probeer het opnieuw om de ${kleurNamen[trofeeKleur]} schatkist te verdienen!`;
     } else {
         slotRegel = alleGoed
-            ? `Je verdient de ${kleurNamen[trofeeKleur]} ${gekozenBoek}-trofee! 🏆`
+            ? `Je hebt de ${kleurNamen[trofeeKleur]} ${gekozenBoek}-trofee verdiend! 🏆`
             : `Probeer het opnieuw om de ${kleurNamen[trofeeKleur]} ${gekozenBoek}-trofee te halen!`;
     }
 
@@ -12007,7 +12023,7 @@ function startTerugblik() {
 // De bijbelplaats onder het goede antwoord, in dezelfde notatie als in de quiz
 // na het antwoorden. Zonder bijbelplaats vervalt de regel.
 function terugblikBijbelplaatsHtml(bijbelplaats) {
-    return bijbelplaats ? `<div class="bijbelplaats tb-bijbelplaats">Lees het na in: ${bijbelplaats}</div>` : "";
+    return bijbelplaatsHtml(bijbelplaats, { klasse: "tb-bijbelplaats" });
 }
 
 // De uitleg in alinea's, zoals op de Vragen & uitleg-pagina.
@@ -12151,6 +12167,11 @@ function sluitTerugblik() {
 // blijft. Is er geen terugblik, dan staat hij op het eindscherm.
 let nalezenHulp = null;
 
+// Grens tussen "bijna" en "verder" na een niet gehaalde ronde: vanaf zoveel goed
+// is het "bijna". Eén waarde voor de titel van het eindscherm en voor de
+// hulpzin uit NL.nalezenHulp, zodat die twee altijd bij elkaar passen.
+const BIJNA_GRENS = 8;
+
 // Legt boek, niveau en score vast in eindScherm(). null = niets tonen.
 function maakNalezenHulp() {
     if (oefenModus || gekozenModus !== "boek") return null;
@@ -12163,7 +12184,7 @@ function maakNalezenHulp() {
 function nalezenHulpHtml(zinClass, knopClass) {
     const t = (typeof NL !== "undefined" && NL.nalezenHulp) || null;
     if (!nalezenHulp || !t) return "";
-    const zin = (nalezenHulp.score >= 8 ? t.bijna : t.verder)
+    const zin = (nalezenHulp.score >= BIJNA_GRENS ? t.bijna : t.verder)
         .replace("{titel}", boekNiveauTitel(nalezenHulp.boek, nalezenHulp.niveau));
     return `<p class="${zinClass}">${zin}</p>
             <button class="${knopClass}" onclick="openNalezenVanuitEindscherm()">${t.knop}</button>`;
