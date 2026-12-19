@@ -233,6 +233,22 @@ input:focus, select:focus, textarea:focus {
     text-align: center;
 }
 
+/* Alleen de poort (kerken.html): de twee keuzeknoppen even hoog, ook als de
+   ene tekst op twee regels uitkomt. Een grid met rijen van 1fr maakt elke rij
+   zo hoog als de hoogste knop; de tekst staat in het midden. De andere
+   .keuze-blokken (Verder, de onderwerpen) houden de gewone opmaak. */
+.keuze.keuze-poort {
+    display: grid;
+    grid-auto-rows: 1fr;
+    justify-items: center;
+    align-items: stretch;      /* .keuze zet center; hier moeten de knoppen de rij vullen */
+}
+.keuze-poort .knop {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 /* Oriëntatieregel in de header van de kerken-pagina's: vertelt bij welke tak de
    pagina hoort en wijst naar de andere. Kleiner en gedempt zodat hij niet met de
    titel concurreert, maar ruim genoeg voor een meelezende volwassene. De link
