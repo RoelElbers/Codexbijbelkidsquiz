@@ -10532,7 +10532,7 @@ function bouwVitrine(vitrineEl, config) {
         // een optionele per-nis bodem maakt meerdere rijen mogelijk.
         const img = document.createElement("img");
         img.className = "sk-trofee";
-        img.alt = nis.naam;
+        img.alt = "Trofee van " + nis.naam;
         img.style.left = nis.x;
         img.style.height = nis.trofeeHoogte;
         if (nis.bodem) img.style.bottom = nis.bodem;
@@ -10810,7 +10810,7 @@ function bouwZaal(zaalEl, zaal) {
 
                     const img = document.createElement("img");
                     img.className = `zaal-nis-trofee ${stand}`;
-                    img.alt = vitrineNis.naam;
+                    img.alt = "Trofee van " + vitrineNis.naam;
                     img.style.left   = pos.x;
                     img.style.top    = pos.top;
                     img.style.height = pos.hoogte;
@@ -14514,7 +14514,7 @@ function maakKastTrofee(nis, zone) {
     const img = document.createElement("img");
     img.className = "kast-trofee " + (stand === "geen" ? "sk-schaduw" : stand);
     zetBronNaStart(img, `images/${nis.basis}-zilver.webp`);
-    img.alt = nis.naam;
+    img.alt = "Trofee van " + nis.naam;
     img.addEventListener("error", () => {
         const sil = document.createElement("div");
         sil.className = "kast-trofee kast-trofee-silhouet";
