@@ -8,9 +8,10 @@ De controle van alle teksten (december 2026) is afgerond. Nagelopen en verwerkt:
 - de kerkpagina's, de schermteksten (lang/nl.js), de kaarten
 - de pagina's voor volwassenen: voor-ouders, steunen, voor-redacties, contact,
   auteursrecht, privacyverklaring, bedankt, bedankt-donatie
+- de metadata (meta description, og-tags, manifest) en de alt-teksten
 
-Stand: laatste commit 634758f. Cache-buster 599, pagina.css ?v=10, 1018 vragen in de
-export. Voorstelnummers lopen tot 466. Bij een nieuwe ronde verder vanaf 467.
+Stand: laatste commit b7e7951. Cache-buster 601, pagina.css ?v=10, 1018 vragen in de
+export. Voorstelnummers lopen tot 472. Bij een nieuwe ronde verder vanaf 473.
 
 ## Besloten in deze controle (blijft gelden)
 - Overal "adelaar", niet "arend".
