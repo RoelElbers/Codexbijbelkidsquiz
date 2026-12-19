@@ -92,15 +92,6 @@ const NL = {
                 ]
             },
             {
-                kop: "Wat er nog komt",
-                items: [
-                    "De Bijbelkidsquiz is geen afgerond spel: er komen steeds nieuwe vragen en onderdelen bij.",
-                    "Meer muziek en geluid in het spel. In de Schatkamer is de eerste muziek al te horen.",
-                    "Korte animatiefilmpjes over de Bijbel, zodat het spel meer wordt dan tekst op een scherm.",
-                    "Een nieuwe manier om beloond te worden voor wat je hebt geleerd, naast de trofeeën en de schatkisten die er nu zijn."
-                ]
-            },
-            {
                 kop: "Hoe u kunt helpen",
                 items: [
                     "De Bijbelkidsquiz is er, en spelen kost niets. Dat blijft zo.",
