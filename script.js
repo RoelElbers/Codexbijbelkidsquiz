@@ -8278,7 +8278,7 @@ const verborgenSchatVragen = [
         vraag: "Het getal zeven komt overal voor in Openbaring (zeven gemeenten, zegels, bazuinen). Waar staat zeven symbolisch voor?",
         antwoorden: ["Geluk, zoals mensen dat nu van het getal zeven zeggen", "Het aantal apostelen", "Volheid of compleetheid", "De zeven dagen van de week"],
         correct: "Volheid of compleetheid",
-        bijbelplaats: "Genesis 2:2-3",
+        bijbelplaats: "Genesis 2:2-3 · Openbaring 1:4",
         reveal: "Zeven is het getal van compleetheid. Dat begint al op de eerste bladzijde van de Bijbel: in zes dagen maakt God de wereld, en op de zevende is alles af. Johannes gebruikt het getal daarna overal in Openbaring: zeven gemeenten, zeven zegels, zeven bazuinen, zeven schalen, zeven sterren. Het getal zeven komt er meer dan vijftig keer in voor. De zeven gemeenten waren echte gemeenten, die hij bij naam noemt. Maar veel uitleggers zien er ook een beeld in van het geheel: alle gemeenten, de hele wereld, van begin tot eind.",
         catecheseId: "waar-staat-het-getal-zeven-symbolisch-vo"
     },
@@ -8286,8 +8286,8 @@ const verborgenSchatVragen = [
         vraag: 'In Openbaring en in het boek Daniël komt de geheimzinnige uitdrukking "een tijd, tijden en een halve tijd" voor. Welke tijdsduur wordt daarmee bedoeld?',
         antwoorden: ["Zeven jaar", "Drieënhalf jaar", "Drie en een halve dag", "Duizend jaar"],
         correct: "Drieënhalf jaar",
-        bijbelplaats: "Openbaring 12:14 · Daniël 7:25",
-        reveal: "Een tijd is een jaar, tijden zijn twee jaar, en een halve tijd is een half jaar: samen drieënhalf jaar. Het bijzondere is dat Openbaring diezelfde periode ook op twee andere manieren opschrijft: 42 maanden en 1260 dagen. Drie keer hetzelfde, steeds anders geteld. En let op het getal: drieënhalf is precies de helft van zeven, het getal van compleetheid. De moeilijke tijd is dus echt zwaar, maar hij is half, niet heel. Wanneer die tijd precies valt, daarover denken christenen heel verschillend.",
+        bijbelplaats: "Openbaring 11:2-3; 12:14 · Daniël 7:25",
+        reveal: "Een tijd is een jaar, tijden zijn twee jaar, en een halve tijd is een half jaar: samen drieënhalf jaar. Het bijzondere is dat Openbaring diezelfde periode ook op twee andere manieren opschrijft: 42 maanden en 1260 dagen. Drie keer hetzelfde, steeds anders geteld. En let op het getal: drieënhalf is precies de helft van zeven, het getal van compleetheid. Veel uitleggers zien daarin een boodschap: de moeilijke tijd is echt zwaar, maar hij is half, niet heel. Hij duurt niet eeuwig. Wanneer die tijd precies valt, daarover denken christenen heel verschillend.",
         catecheseId: "wat-betekent-een-tijd-tijden-en-een-halv"
     },
     {
@@ -8302,8 +8302,8 @@ const verborgenSchatVragen = [
         vraag: "Aan het einde van Openbaring ziet Johannes een schitterende stad uit de hemel neerdalen, waar God voorgoed bij de mensen woont. Hoe heet die stad?",
         antwoorden: ["Het hemelse Babylon", "Het nieuwe Eden", "De gouden tempel", "Het nieuwe Jeruzalem"],
         correct: "Het nieuwe Jeruzalem",
-        bijbelplaats: "Openbaring 21:2",
-        reveal: "Even verderop meet een engel de stad op, en dan blijkt ze een kubus te zijn: even lang als breed als hoog. Die vorm bestond al eerder. In de tempel had één ruimte precies die maat: het allerheiligste, waar God woonde en waar maar één keer per jaar iemand binnen mocht. In het nieuwe Jeruzalem heeft de hele stad die vorm. Daarom is er ook geen tempel meer nodig: er is geen apart heilig kamertje meer, want alles is heilig en iedereen woont erin.",
+        bijbelplaats: "Openbaring 21:2, 16, 22 · 1 Koningen 6:20",
+        reveal: "Even verderop meet een engel de stad op, en dan blijkt ze een kubus te zijn: even lang als breed als hoog. Die vorm bestond al eerder. In de tempel had één ruimte precies die maat: het allerheiligste, waar God woonde en waar maar één keer per jaar iemand binnen mocht. In het nieuwe Jeruzalem heeft de hele stad die vorm. Johannes ziet er dan ook geen tempel meer, want God zelf en het Lam zijn de tempel. Er is geen aparte heilige kamer meer: God woont midden tussen de mensen.",
         catecheseId: "het-nieuwe-jeruzalem"
     },
     {
@@ -8331,7 +8331,7 @@ const verborgenSchatVragen = [
         vraag: "De brieven van Paulus staan in de Bijbel niet op volgorde van wanneer hij ze schreef. Waarop is hun volgorde ongeveer gebaseerd?",
         antwoorden: [
             "Op lengte: van de langste brief naar de kortste",
-            "Op de tijd waarin Paulus ze schreef",
+            "Op de afstand van de stad tot Jeruzalem",
             "Op de alfabetische volgorde van de namen",
             "Op hoe belangrijk de brieven zijn"
         ],
@@ -8349,15 +8349,15 @@ const verborgenSchatVragen = [
             "Jezus beval Petrus dat hij weg moest gaan"
         ],
         correct: "Jezus raakte het oor aan en genas de man die Hem kwam arresteren",
-        bijbelplaats: "Lucas 22:50-51 · Johannes 18:10",
-        reveal: "Dit is de laatste genezing van Jezus vóór het kruis — en de laatste mens die Hij geneest, is iemand die gekomen was om Hem op te pakken. Bijzonder is ook wie wat vertelt. Matteüs en Marcus schrijven alleen dat iemand toesloeg, zonder namen. Johannes is de enige die zegt dat het Petrus was en dat de dienaar Malchus heette. Hij schreef als laatste van de vier. Zou dat kunnen verklaren waarom hij wél namen durfde te noemen, terwijl Matteüs en Marcus die weglaten? En Lucas — die door Paulus \"de geliefde arts\" wordt genoemd (Kolossenzen 4:14) — is de enige die vertelt dat Jezus het oor aanraakte en genas. Hoe het verder met Malchus ging, staat nergens in de Bijbel. Wel valt op dat Johannes niet alleen zijn naam kent, maar even later ook een familielid van hem noemt (Johannes 18:26). Blijkbaar kende Johannes de mensen in het huis van de hogepriester goed. Hij vertelt ook over \"de andere leerling\" die daar bekend was en naar binnen mocht (Johannes 18:15-16), en daarmee wordt meestal Johannes zelf bedoeld."
+        bijbelplaats: "Matteüs 26:51 · Marcus 14:47 · Lucas 22:50-51 · Johannes 18:10 · Kolossenzen 4:14",
+        reveal: "Dit is de laatste genezing van Jezus vóór het kruis, en de man die Hij geneest, was gekomen om Hem op te pakken. Bijzonder is ook wie wat vertelt. Matteüs, Marcus en Lucas schrijven alleen dat iemand toesloeg, zonder namen. Johannes is de enige die zegt dat het Petrus was en dat de dienaar Malchus heette. En Lucas, die door Paulus \"de geliefde arts\" wordt genoemd, is de enige die vertelt dat Jezus het oor aanraakte en genas."
     },
     {
         vraag: "Het boek Hebreeën dankt zijn naam aan een oud woord. Wat betekent \"Hebreeën\"?",
         antwoorden: ["Een oude aanduiding voor het Joodse volk", "De inwoners van de stad Hebron", "Mensen die in tenten woonden", "De priesters die in de tempel dienden"],
         correct: "Een oude aanduiding voor het Joodse volk",
-        bijbelplaats: "Genesis 14:13 · 2 Korintiërs 11:22 · Filippenzen 3:5",
-        reveal: "Hebreeën is een oude naam voor het Joodse volk; je komt hem al tegen bij Abraham. De titel boven de brief is er later boven gezet, want de brief zelf noemt nergens aan wie hij gericht is. Wie de brief leest, begrijpt wel waarom die naam gekozen is: het gaat bladzijden lang over de tempel, de offers en het priesterschap."
+        bijbelplaats: "Genesis 14:13 · Filippenzen 3:5",
+        reveal: "Hebreeën is een oude naam voor het Joodse volk; je komt hem al tegen bij Abraham. In de tijd van het Nieuwe Testament was het nog een erenaam: in zijn brief aan de Filippenzen noemt Paulus zichzelf \"een Hebreeër uit de Hebreeën\". De titel boven de brief is er later boven gezet, want de brief zelf noemt nergens aan wie hij gericht is. Wie de brief leest, begrijpt wel waarom die naam gekozen is: het gaat bladzijden lang over de tempel, de offers en het priesterschap."
     },
     {
         vraag: "Veel mensen hebben gehoord dat \"het oog van de naald\" een klein poortje in Jeruzalem was, waar een kameel alleen doorheen kon als hij eerst zijn bagage aflegde. Wat blijkt er als je de oudste christelijke uitleggers erop naslaat?",
@@ -8382,18 +8382,18 @@ const verborgenSchatVragen = [
         reveal: "\"Kijk eens met wat grote letters ik u eigenhandig schrijf.\" Paulus dicteerde zijn brieven, maar het slot schreef hij vaak zelf, als een handtekening. Bij de Galaten valt dat extra op, want zijn eigen letters waren blijkbaar veel groter dan die van de geoefende schrijver. Waarom, staat er niet bij. Sommigen denken aan zijn ogen, anderen aan nadruk: zoals wij iets in hoofdletters zetten."
     },
     {
-        vraag: "In een bibliotheek in Manchester ligt een piepklein stukje papyrus, kleiner dan een bankpasje. Het is een van de oudste stukjes van het Nieuwe Testament die we hebben. Uit welk bijbelboek komt het?",
+        vraag: "In een bibliotheek in Manchester ligt een piepklein stukje papyrus, ongeveer zo groot als een bankpasje. Het is een van de oudste stukjes van het Nieuwe Testament die we hebben. Uit welk bijbelboek komt het?",
         antwoorden: ["Johannes", "Matteüs", "Handelingen", "Romeinen"],
         correct: "Johannes",
         bijbelplaats: "Johannes 18:31-33, 37-38 · papyrusfragment P52, John Rylands Library, Manchester",
-        reveal: "Op het snippertje staan een paar regels uit het verhoor van Jezus door Pilatus, aan beide kanten beschreven. Het wordt meestal in de tweede eeuw gedateerd; sommige onderzoekers denken dat het ook uit het begin van de derde eeuw kan zijn. Het is gevonden in Egypte, ver van Efeze, waar Johannes volgens de overlevering schreef. Dat laat zien dat zijn evangelie al vroeg werd overgeschreven en ver weg werd gelezen."
+        reveal: "Op het snippertje staan een paar regels uit het verhoor van Jezus door Pilatus, aan beide kanten beschreven. Het wordt meestal in de tweede eeuw gedateerd; sommige onderzoekers denken dat het ook uit het begin van de derde eeuw kan zijn. Het komt uit Egypte, ver van Efeze, waar Johannes volgens de overlevering schreef. Dat laat zien dat zijn evangelie al vroeg werd overgeschreven en ver weg werd gelezen."
     },
     {
         vraag: "Als je een bijbeltekst opzoekt, gebruik je een hoofdstuk en een vers. Sinds wanneer staan die nummers erin?",
         antwoorden: ["Pas honderden jaren na de apostelen", "De schrijvers zetten ze er zelf in", "Vanaf de eerste vertaling in het Latijn", "Sinds de boekdrukkunst in China"],
         correct: "Pas honderden jaren na de apostelen",
         bijbelplaats: "algemeen",
-        reveal: "De eerste christenen schreven doorlopende tekst, zonder nummers en meestal zonder spaties tussen de woorden: INDENBEGINNEWASHETWOORD. Voor ons is dat puzzelen, maar wie gewend was zo te lezen, zag de woorden vanzelf. Vaak werd er ook hardop gelezen, en dan hoor je waar een woord ophoudt. De hoofdstukken zoals wij ze kennen komen van Stephen Langton, rond het jaar 1200. De versnummers kwamen er pas in 1551 bij, van de Franse drukker Robert Estienne. Handig om iets terug te vinden, maar bedenk wel: een vers is geen zin die los bedoeld was."
+        reveal: "De eerste christenen schreven doorlopende tekst, zonder nummers en meestal zonder spaties tussen de woorden: INDENBEGINNEWASHETWOORD. Voor ons is dat puzzelen, maar wie gewend was zo te lezen, zag de woorden vanzelf. Vaak werd er ook hardop gelezen, en dan hoor je waar een woord ophoudt. De hoofdstukken zoals wij ze kennen komen van Stephen Langton, rond het jaar 1200. De versnummers in het Nieuwe Testament kwamen er pas in 1551 bij, van de Franse drukker Robert Estienne. Handig om iets terug te vinden, maar bedenk wel: een vers is geen zin die los bedoeld was."
     },
     {
         vraag: "In de tijd van de eerste christenen schreef vrijwel iedereen op boekrollen. Wat deden de christenen anders?",
@@ -8407,14 +8407,14 @@ const verborgenSchatVragen = [
         antwoorden: ["De Griekse letters van \"vis\" zijn de beginletters van een korte geloofszin", "Omdat de apostelen allemaal visser waren", "Omdat vis het enige eten was dat mocht", "Omdat een vis het teken van de tempel was"],
         correct: "De Griekse letters van \"vis\" zijn de beginletters van een korte geloofszin",
         bijbelplaats: "oude christelijke grafschriften en muurschilderingen",
-        reveal: "Het Griekse woord voor vis is ichthus. Neem je de vijf letters los, dan vormen ze de beginletters van vijf Griekse woorden: Jezus Christus, Gods Zoon, Redder. De hele belijdenis past dus in één tekeningetje van een vis. Je vindt het terug in de catacomben van Rome en op oude grafstenen, soms alleen die ene simpele kromme lijn."
+        reveal: "Het Griekse woord voor vis is ichthus. Neem je de vijf letters los, dan vormen ze de beginletters van vijf Griekse woorden: Jezus Christus, Gods Zoon, Redder. De hele belijdenis past dus in één tekeningetje van een vis. Je vindt het terug in de catacomben van Rome en op oude grafstenen, soms alleen als een simpel visje van twee gebogen lijnen."
     },
     {
         vraag: "In 1947 werden in een grot bij de Dode Zee kruiken met oeroude boekrollen gevonden. Eén rol bevat het hele boek Jesaja. Wat bleek daar bijzonder aan?",
         antwoorden: ["Hij was zo'n duizend jaar ouder dan de oudste volledige Hebreeuwse bijbels, en toch grotendeels gelijk", "Hij bevatte hoofdstukken van Jesaja die niemand ooit eerder had gelezen", "Hij was niet in het Hebreeuws geschreven, maar in het Latijn", "Hij bleek door de profeet Jesaja zelf geschreven te zijn"],
         correct: "Hij was zo'n duizend jaar ouder dan de oudste volledige Hebreeuwse bijbels, en toch grotendeels gelijk",
         bijbelplaats: "Dode Zeerollen, grote Jesajarol, Israël Museum, Jeruzalem",
-        reveal: "De rol is van perkament, ruim zeven meter lang, en bevat alle 66 hoofdstukken van Jesaja. Toen geleerden hem naast de Hebreeuwse Bijbel legden die we al kenden, bleek de tekst grotendeels gelijk. De meeste verschillen gingen over spelling; soms was een woord of een zinnetje anders. Duizend jaar lang hebben schrijvers de tekst dus heel zorgvuldig overgeschreven. Je kunt de rol nu zien in Jeruzalem, in een museumgebouw waarvan het dak de vorm heeft van het deksel van zo'n kruik.",
+        reveal: "De rol is van perkament, ruim zeven meter lang, en bevat alle 66 hoofdstukken van Jesaja. Toen geleerden hem naast de Hebreeuwse Bijbel legden die we al kenden, bleek de tekst grotendeels gelijk. De meeste verschillen gingen over spelling; soms was een woord of een zinnetje anders. Duizend jaar lang hebben schrijvers de tekst dus heel zorgvuldig overgeschreven. De rol wordt bewaard in Jeruzalem, in een museumgebouw waarvan het dak de vorm heeft van het deksel van zo'n kruik. Meestal ligt daar een kopie, want de echte rol is erg kwetsbaar.",
         catecheseId: "was-johannes-de-doper-een-essener"
     },
     {
