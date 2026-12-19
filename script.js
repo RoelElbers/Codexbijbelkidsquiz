@@ -8114,37 +8114,33 @@ function kiesNiveau(niveau) {
 // =========================================================================
 const metgezellenVragen = [
     {
-        vraag: "De brief aan Filemon gaat over een man die was weggelopen bij zijn meester. Hoe heette hij?",
+        vraag: "De brief aan Filemon gaat over een slaaf van Filemon, die bij Paulus tot geloof was gekomen. Hoe heette hij?",
         antwoorden: ["Onesimus", "Epafroditus", "Tychikus", "Demas"],
         correct: "Onesimus",
         bijbelplaats: "Filemon 10"
     },
     {
         vraag: "Welke trouwe medewerker zou de Kolossenzen al het nieuws over Paulus komen vertellen?",
-        antwoorden: ["Tychikus", "Onesimus", "Lucas", "Demas"],
+        antwoorden: ["Tychikus", "Epafras", "Lucas", "Demas"],
         correct: "Tychikus",
-        bijbelplaats: "Kolossenzen 4:7"
-    },
-    {
-        vraag: "Aan het einde vraagt Paulus aandacht voor één medewerker die zijn taak nog moet \"afmaken\". Hoe heet hij?",
-        antwoorden: ["Archippus", "Onesimus", "Tychikus", "Epafras"],
-        correct: "Archippus",
-        bijbelplaats: "Kolossenzen 4:17"
+        bijbelplaats: "Kolossenzen 4:7-9",
+        uitleg: "Tychikus bracht de brief naar Kolosse. Onesimus reisde met hem mee, en samen zouden ze vertellen hoe het met Paulus ging."
     },
     {
         vraag: "Paulus noemt een medewerker die \"samen met hem gevangenzit\". Wie was dat?",
         antwoorden: ["Aristarchus", "Lucas", "Tychikus", "Onesimus"],
         correct: "Aristarchus",
-        bijbelplaats: "Kolossenzen 4:10"
+        bijbelplaats: "Kolossenzen 4:10 · Handelingen 20:4; 27:2",
+        uitleg: "Aristarchus kwam uit Tessalonica en reisde vaak met Paulus mee. Hij zat ook op het schip naar Rome dat schipbreuk leed."
     },
     {
-        vraag: "In de brief aan Filemon noemt Paulus naast Filemon ook een vrouw en nog iemand uit het huis. Wie worden er gegroet?",
+        vraag: "Aan het begin van de brief aan Filemon worden naast Filemon nog twee mensen bij naam genoemd. Wie zijn dat?",
         antwoorden: ["Apfia en Archippus", "Maria en Jozef", "Lydia en Lucas", "Priscilla en Aquila"],
         correct: "Apfia en Archippus",
         bijbelplaats: "Filemon 2"
     },
     {
-        vraag: "In de derde brief prijst Johannes een man die gastvrij is voor rondreizende gelovigen. Hoe heet hij?",
+        vraag: "Johannes schreef zijn derde brief aan een man die gastvrij was voor rondreizende gelovigen. Hoe heette hij?",
         antwoorden: ["Gajus", "Petrus", "Lucas", "Marcus"],
         correct: "Gajus",
         bijbelplaats: "3 Johannes 1, 5-8"
@@ -8156,13 +8152,13 @@ const metgezellenVragen = [
         bijbelplaats: "3 Johannes 9"
     },
     {
-        vraag: "In de derde brief noemt Johannes nóg een goede man, over wie iedereen alleen maar goeds zegt. Hoe heet hij?",
+        vraag: "In zijn derde brief noemt Johannes nóg een goede man, over wie iedereen alleen maar goeds zegt. Hoe heet hij?",
         antwoorden: ["Demetrius", "Diotrefes", "Gajus", "Theofilus"],
         correct: "Demetrius",
         bijbelplaats: "3 Johannes 12"
     },
     {
-        vraag: "Wie waren volgens Paulus de oma en moeder die Timoteüs het geloof hadden meegegeven?",
+        vraag: "Timoteüs had het geloof thuis meegekregen van zijn oma en zijn moeder. Hoe heetten zij?",
         antwoorden: ["Loïs en Eunike", "Maria en Marta", "Sara en Rebekka", "Ruth en Naomi"],
         correct: "Loïs en Eunike",
         bijbelplaats: "2 Timoteüs 1:5"
@@ -8174,28 +8170,32 @@ const metgezellenVragen = [
         bijbelplaats: "2 Timoteüs 4:10"
     },
     {
-        vraag: "Paulus noemt twee mannen die met hun verkeerde uitleg anderen van het geloof afbrachten. Wie waren deze twee mannen?",
+        vraag: "Paulus noemt twee mannen die met hun verkeerde leer het geloof van anderen aan het wankelen brachten. Wie waren deze twee mannen?",
         antwoorden: ["Hymeneüs en Filetus", "Demas en Alexander", "Jakobus en Johannes", "Paulus en Barnabas"],
         correct: "Hymeneüs en Filetus",
-        bijbelplaats: "2 Timoteüs 2:17"
+        bijbelplaats: "2 Timoteüs 2:17-18",
+        uitleg: "Ze leerden dat de opstanding van de doden al voorbij was. Daardoor raakten sommige gelovigen in de war."
     },
     {
         vraag: "Paulus waarschuwt voor één man, een kopersmid, die hem veel kwaad deed. Hoe heette hij?",
         antwoorden: ["Alexander", "Demas", "Lucas", "Titus"],
         correct: "Alexander",
-        bijbelplaats: "2 Timoteüs 4:14"
+        bijbelplaats: "2 Timoteüs 4:14-15",
+        uitleg: "Paulus neemt geen wraak: hij laat het oordeel aan de Heer over. Wel waarschuwt hij Timoteüs om voor deze man op te passen."
     },
     {
-        vraag: "Paulus stuurt de brief aan de Filippenzen mee met een vriend die heel ziek was geweest. Hoe heette hij?",
-        antwoorden: ["Epafroditus", "Judas", "Tomas", "Lucas"],
+        vraag: "Wie bracht namens de gelovigen in Filippi een gift naar Paulus?",
+        antwoorden: ["Epafroditus", "Epafras", "Tychikus", "Lydia"],
         correct: "Epafroditus",
-        bijbelplaats: "Filippenzen 2:25-27"
+        bijbelplaats: "Filippenzen 4:18 · Kolossenzen 4:12",
+        uitleg: "Let goed op de namen. Epafras kwam uit Kolosse, Epafroditus werd door de gelovigen in Filippi gestuurd. Ze lijken op elkaar, maar het zijn twee verschillende mannen."
     },
     {
-        vraag: "Wie noemt Paulus aan het begin van zijn brief aan de Tessalonicenzen als medeafzenders, naast hemzelf?",
-        antwoorden: ["Silvanus en Timoteüs", "Petrus en Johannes", "Barnabas en Marcus", "Lucas en Titus"],
-        correct: "Silvanus en Timoteüs",
-        bijbelplaats: "1 Tessalonicenzen 1:1"
+        vraag: "Paulus noemt Silvanus als een van zijn medeafzenders. In het boek Handelingen heeft Silvanus een kortere naam. Welke naam is dat?",
+        antwoorden: ["Silas", "Simeon", "Saulus", "Sosthenes"],
+        correct: "Silas",
+        bijbelplaats: "1 Tessalonicenzen 1:1 · Handelingen 15:40; 16:25",
+        uitleg: "Silvanus en Silas zijn twee vormen van dezelfde naam. Silas reisde met Paulus mee en zat samen met hem in de gevangenis in Filippi."
     }
 ];
 
