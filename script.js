@@ -7809,7 +7809,7 @@ function laadProfielWeergave() {
 let kiezerBewerkModus = false;
 
 // Opent "Wie speelt er?": alle profielen als aanklikbare avatar+naam, plus de
-// knoppen "+ nieuw", "Bewerken" en "Terug". Bouwt de lijst live op uit het
+// knoppen "+ Nieuw", "Bewerken" en "Terug". Bouwt de lijst live op uit het
 // register. behoudModus = true laat de bewerk-modus staan (na een verwijdering);
 // standaard (vanuit het profiel of de link) openen we in de gewone kiesstand.
 function openSpelerKiezer(behoudModus) {
@@ -7868,7 +7868,7 @@ function openSpelerKiezer(behoudModus) {
     }
     const bewerkKnop = document.getElementById("speler-kiezer-bewerk");
     if (bewerkKnop) bewerkKnop.textContent = kiezerBewerkModus ? "Klaar" : "✎ Bewerken";
-    // "+ nieuw" is in bewerk-modus niet logisch; dan verbergen.
+    // "+ Nieuw" is in bewerk-modus niet logisch; dan verbergen.
     const nieuwKnop = document.getElementById("speler-kiezer-nieuw");
     if (nieuwKnop) nieuwKnop.style.display = kiezerBewerkModus ? "none" : "block";
 
@@ -7899,7 +7899,7 @@ function sluitSpelerKiezer() {
     toonLevelHud();
 }
 
-// "+ nieuw" in de spelerkiezer: sluit de kiezer en open het Nieuw-spel-scherm.
+// "+ Nieuw" in de spelerkiezer: sluit de kiezer en open het Nieuw-spel-scherm.
 function nieuwProfielVanuitKiezer() {
     const scherm = document.getElementById("speler-kiezer-scherm");
     if (scherm) scherm.style.display = "none";
