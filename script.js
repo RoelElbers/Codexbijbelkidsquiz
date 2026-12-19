@@ -1072,7 +1072,7 @@ const vragenData = {
             },
             {
                 vraag: "Bij de doop van Jezus daalde de Heilige Geest op Hem neer. Met welk dier wordt de Geest daarbij vergeleken?",
-                antwoorden: ["Een arend", "Een duif", "Een gans", "Een mus"],
+                antwoorden: ["Een adelaar", "Een duif", "Een gans", "Een mus"],
                 correct: "Een duif",
                 bijbelplaats: "Marcus 1:10 · Lucas 3:22"
             },
@@ -6893,11 +6893,11 @@ vragenData["Openbaring"] = {
             uitleg: "In zijn buik werd het daarna bitter. Ook de profeet Ezechiël moest ooit een boekrol opeten, en ook die smaakte zoet als honing. Gods woord is goed, maar het brengt soms ook een zware boodschap."
         },
         {
-            vraag: "Rondom Gods troon ziet Johannes vier levende wezens. Het eerste lijkt op een leeuw, het tweede op een jonge stier en het vierde op een vliegende arend. Waar lijkt het gezicht van het derde wezen op?",
+            vraag: "Rondom Gods troon ziet Johannes vier levende wezens. Het eerste lijkt op een leeuw, het tweede op een jonge stier en het vierde op een vliegende adelaar. Waar lijkt het gezicht van het derde wezen op?",
             antwoorden: ["Een mens", "Een paard", "Een slang", "Een vis"],
             correct: "Een mens",
             bijbelplaats: "Openbaring 4:7 · Ezechiël 1:10",
-            uitleg: "Ezechiël zag ook al zulke wezens. Later werden ze de tekens van de vier evangelisten: de mens voor Matteüs, de leeuw voor Marcus, de stier voor Lucas en de arend voor Johannes. Je ziet ze nog vaak in kerken."
+            uitleg: "Ezechiël zag ook al zulke wezens. Later werden ze de tekens van de vier evangelisten: de mens voor Matteüs, de leeuw voor Marcus, de stier voor Lucas en de adelaar voor Johannes. Je ziet ze nog vaak in kerken."
         },
         {
             vraag: "De stadsmuur rust op twaalf fundamenten, en op elk fundament staat een naam gegraveerd. Van wie waren deze namen?",
@@ -8291,11 +8291,11 @@ const verborgenSchatVragen = [
         catecheseId: "wat-betekent-een-tijd-tijden-en-een-halv"
     },
     {
-        vraag: "In Openbaring ziet Johannes vier levende wezens rond Gods troon: een leeuw, een jonge stier, een mens en een arend. Uit het visioen van welke profeet komt dit beeld oorspronkelijk?",
+        vraag: "In Openbaring ziet Johannes vier levende wezens rond Gods troon: een leeuw, een jonge stier, een mens en een adelaar. Uit het visioen van welke profeet komt dit beeld oorspronkelijk?",
         antwoorden: ["Jesaja", "Ezechiël", "Daniël", "Jeremia"],
         correct: "Ezechiël",
         bijbelplaats: "Ezechiël 1:10 · Openbaring 4:7",
-        reveal: "Ezechiël zag bij een rivier in Babylonië vier wezens met vier gezichten: een mens, een leeuw, een stier en een arend. Bijna zevenhonderd jaar later ziet Johannes ze terug rond Gods troon, maar anders: bij Ezechiël heeft elk wezen vier gezichten, bij Johannes heeft elk wezen er één. Christenen zijn die vier later gaan verbinden met de vier evangelisten, en zo kwamen ze in kerken terecht: op glas-in-loodramen, boven deuren en op oude boekbanden. De verdeling die in onze kerken het bekendst werd, kennen we vooral van de kerkvader Hiëronymus: de mens bij Matteüs, de leeuw bij Marcus, de stier bij Lucas en de arend bij Johannes. Kijk maar eens omhoog als je in een oude kerk staat.",
+        reveal: "Ezechiël zag bij een rivier in Babylonië vier wezens met vier gezichten: een mens, een leeuw, een stier en een adelaar. Bijna zevenhonderd jaar later ziet Johannes ze terug rond Gods troon, maar anders: bij Ezechiël heeft elk wezen vier gezichten, bij Johannes heeft elk wezen er één. Christenen zijn die vier later gaan verbinden met de vier evangelisten, en zo kwamen ze in kerken terecht: op glas-in-loodramen, boven deuren en op oude boekbanden. De verdeling die in onze kerken het bekendst werd, kennen we vooral van de kerkvader Hiëronymus: de mens bij Matteüs, de leeuw bij Marcus, de stier bij Lucas en de adelaar bij Johannes. Kijk maar eens omhoog als je in een oude kerk staat.",
         catecheseId: "waar-komen-de-vier-levende-wezens-vandaa"
     },
     {
