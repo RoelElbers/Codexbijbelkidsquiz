@@ -419,7 +419,7 @@ const ONTDEK_SCHAT = [
     { id: "de-brieven-van-paulus", naam: "De volgorde van de brieven van Paulus", verwijstNaar: "verborgen-patronen-paulus-brieven" },
 
     // Het poortje-verhaal bij Marcus 10:25-27.
-    { id: "het-oog-van-de-naald", naam: "Waarom \"het oog van de naald\" waarschijnlijk geen poortje was", type: "artikel",
+    { id: "het-oog-van-de-naald", naam: "Waarom \"het oog van de naald\" geen poortje was", type: "artikel",
       inhoud: [
           { item: "Je hoort het vaak: het oog van de naald zou een laag poortje in de muur van Jeruzalem zijn geweest, waar een kameel alleen doorheen kon als hij eerst alle bagage aflegde. Een mooi beeld — je moet je spullen loslaten om erdoor te komen." },
           { item: "Toch klopt er iets niet. Als je de oudste christelijke uitleggers erop naslaat, mensen als Origenes, Chrysostomus en Augustinus, dan bespreken die deze tekst uitgebreid, maar noemt geen van hen een poort. Het verhaal duikt pas veel later op: de oudste vermelding die we kennen is een korte aantekening uit de middeleeuwen, ruim duizend jaar na Jezus." },
