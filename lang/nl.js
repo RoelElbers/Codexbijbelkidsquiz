@@ -95,7 +95,7 @@ const NL = {
                 kop: "Hoe u kunt helpen",
                 items: [
                     "De Bijbelkidsquiz is er, en spelen kost niets. Dat blijft zo.",
-                    "Wie het spel waardeert en wil bijdragen aan wat er nog komt, is van harte welkom. U kiest zelf welk bedrag u geeft."
+                    "Wie het spel waardeert en wil bijdragen, is van harte welkom. U kiest zelf welk bedrag u geeft."
                 ],
                 link: {
                     label: "Lees hoe u kunt steunen",
