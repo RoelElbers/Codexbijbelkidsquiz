@@ -5472,6 +5472,9 @@ a.tekst-link { width: fit-content; text-align: center; }
         pointer-events: auto;
         transform: translateY(-50%);
     }
+    #game-container .kist-goud {
+        z-index: 36;   /* boven de pijl (35), onder scherm 2 (40) */
+    }
 }
 
 /* =========================================================================
