@@ -349,7 +349,7 @@
          van de vier is gewijzigd. Nooit per bestand ophogen, nooit terug in nummer.
          Lees het huidige nummer hier uit het bestand. De favicons hierboven staan
          hier los van (eigen ?v=). -->
-    <link rel="stylesheet" href="style.css?v=607">
+    <link rel="stylesheet" href="style.css?v=608">
 
     <!-- VIJFDE, LOSSE TELLER — de albumafbeeldingen, nu ?v=6.
          Acht verwijzingen dragen samen dit eigen nummer:
@@ -1275,6 +1275,12 @@
         </svg>
     </button>
 
+    <!-- Zoomhint: vertelt op een liggende telefoon één keer dat je met twee
+         vingers kunt inzoomen. initZoomHint() in script.js vult de tekst uit
+         lang/nl.js in en toont hem. Staat buiten #game-container, zodat hij
+         niet meeschaalt met de eigen zoom. -->
+    <div id="zoom-hint" class="zoom-hint" role="status"></div>
+
     <!-- Draai-hint: op een telefoon rechtop is de game te klein, dus vraagt dit
          bericht de telefoon te draaien. Alleen zichtbaar bij orientation:
          portrait en max-width 600px (zie style.css), en pas nadat
@@ -1300,9 +1306,9 @@
     <!-- ?v=N gelijk houden met style.css in de <head> — zie toelichting daar.
          ontdekken-inhoud.js levert de teksten van de Ontdekken-hub en moet vóór
          script.js staan, want ontdekRubrieken verwijst ernaar. -->
-    <script src="lang/nl.js?v=607"></script>
-    <script src="ontdekken-inhoud.js?v=607"></script>
-    <script src="script.js?v=607"></script>
+    <script src="lang/nl.js?v=608"></script>
+    <script src="ontdekken-inhoud.js?v=608"></script>
+    <script src="script.js?v=608"></script>
 
 </body>
 

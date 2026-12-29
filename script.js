@@ -14848,6 +14848,15 @@ function eenOverlayOpen() {
     });
 })();
 
+// Is het startscherm (scherm 1 of 2) vrij: geen venster of boekenplank open,
+// niet ingezoomd (eigen zoom of die van de browser) en geen afstelmodus?
+function startschermVrij() {
+    const venster = document.querySelector(".album-venster");
+    return !afstelModus && !eenOverlayOpen() &&
+        !(venster && venster.style.display && venster.style.display !== "none") &&
+        eigenZoom.z === 1 && !(window.visualViewport && window.visualViewport.scale > 1.01);
+}
+
 // Vegen met één vinger op het startscherm: naar links = scherm 2, naar rechts =
 // scherm 1. Zelfde opzet als het bladeren in het album. Doet niets als er een
 // venster open is of als er ingezoomd is (dan schuift die vinger het beeld), en
@@ -14860,17 +14869,10 @@ function eenOverlayOpen() {
     let start = null;
     let geveegd = false;
 
-    const magVegen = () => {
-        const venster = document.querySelector(".album-venster");
-        return !afstelModus && !eenOverlayOpen() &&
-            !(venster && venster.style.display && venster.style.display !== "none") &&
-            eigenZoom.z === 1 && !(window.visualViewport && window.visualViewport.scale > 1.01);
-    };
-
     document.addEventListener("touchstart", (e) => {
         start = null;                            // ook bij een tweede vinger: vervalt
         geveegd = false;
-        if (e.touches.length !== 1 || !magVegen()) return;
+        if (e.touches.length !== 1 || !startschermVrij()) return;
         // Ook de zwarte balken naast het beeld doen mee, maar het laadscherm en
         // de draai-hint niet.
         if (e.target !== document.body && e.target !== document.documentElement && !container.contains(e.target)) return;
@@ -14884,7 +14886,7 @@ function eenOverlayOpen() {
     document.addEventListener("touchend", (e) => {
         const van = start;
         start = null;
-        if (!van || e.touches.length > 0 || e.changedTouches.length !== 1 || !magVegen()) return;
+        if (!van || e.touches.length > 0 || e.changedTouches.length !== 1 || !startschermVrij()) return;
         const dx = e.changedTouches[0].clientX - van.x;
         const dy = e.changedTouches[0].clientY - van.y;
         if (Math.abs(dx) < Math.max(VEEG_MIN_PX, container.clientWidth * 0.08) ||
@@ -14902,6 +14904,88 @@ function eenOverlayOpen() {
         e.stopPropagation();
         e.preventDefault();
     }, true);
+})();
+
+// --- Zoomhint (telefoon liggend) ---------------------------------------------
+// Een strook boven de boeken die één keer per apparaat vertelt dat je met twee
+// vingers kunt inzoomen. Verschijnt pas als scherm 1 vrij is en verdwijnt na
+// ZOOM_HINT_MS, of meteen bij zoomen, een venster of scherm 2. Onthouden
+// (localStorage) zodra hij ZOOM_HINT_GEZIEN_MS te zien was of er gezoomd is.
+const ZOOM_HINT_SLEUTEL = "zoomHintGezien";
+const ZOOM_HINT_WACHT_MS = 600;
+const ZOOM_HINT_MS = 6000;
+const ZOOM_HINT_GEZIEN_MS = 2000;
+
+(function initZoomHint() {
+    const hint = document.getElementById("zoom-hint");
+    const tekst = (typeof NL !== "undefined" && NL.zoomHint) || "";
+    if (!hint || !tekst || afstelModus) return;
+    try {
+        if (localStorage.getItem(ZOOM_HINT_SLEUTEL) === "1") return;
+    } catch (e) { /* geen opslag: de hint verschijnt eens per bezoek */ }
+
+    const telefoon = window.matchMedia("(orientation: landscape) and (max-height: 500px) and (pointer: coarse)");
+    let gezien = false, zichtbaar = false;
+    let wachtTimer = null, gezienTimer = null, wegTimer = null;
+
+    const isGezoomd = () => eigenZoom.z > 1 || !!(window.visualViewport && window.visualViewport.scale > 1.01);
+    const magTonen = () => telefoon.matches && huidigNtScherm === 1 && !document.hidden &&
+        !document.getElementById("laadscherm") && startschermVrij();
+
+    function onthoud() {
+        gezien = true;
+        try { localStorage.setItem(ZOOM_HINT_SLEUTEL, "1"); } catch (e) { /* alleen dit bezoek */ }
+    }
+    function verberg() {
+        zichtbaar = false;
+        clearTimeout(gezienTimer);
+        clearTimeout(wegTimer);
+        hint.classList.remove("zichtbaar");
+        if (gezien) stop();
+    }
+    function toon() {
+        wachtTimer = null;
+        if (gezien || zichtbaar || !magTonen()) return;
+        zichtbaar = true;
+        hint.textContent = tekst;
+        hint.classList.add("zichtbaar");
+        gezienTimer = setTimeout(onthoud, ZOOM_HINT_GEZIEN_MS);
+        wegTimer = setTimeout(verberg, ZOOM_HINT_MS);
+    }
+    function werkBij() {
+        if (telefoon.matches && isGezoomd()) onthoud();
+        const mag = !gezien && magTonen();
+        if (zichtbaar) {
+            if (!magTonen()) verberg();
+        } else if (gezien) {
+            stop();
+        } else if (!mag) {
+            clearTimeout(wachtTimer);
+            wachtTimer = null;
+        } else if (!wachtTimer) {
+            wachtTimer = setTimeout(toon, ZOOM_HINT_WACHT_MS);
+        }
+    }
+
+    // Vensters, scherm 2 en de boekenplank wisselen via style of class; de eigen
+    // zoom zet een class op <html>; het laadscherm verdwijnt uit <body>.
+    const kijker = new MutationObserver(werkBij);
+    function stop() {
+        clearTimeout(wachtTimer);
+        kijker.disconnect();
+        telefoon.removeEventListener("change", werkBij);
+        document.removeEventListener("visibilitychange", werkBij);
+        if (window.visualViewport) window.visualViewport.removeEventListener("resize", werkBij);
+    }
+    const attributen = { attributes: true, attributeFilter: ["style", "class"] };
+    document.querySelectorAll(".quiz-overlay, .schatkamer-overlay, .avatar-detail-overlay, .album-venster, #boekenplank, #nt-scherm-2")
+        .forEach((el) => kijker.observe(el, attributen));
+    kijker.observe(document.documentElement, attributen);
+    kijker.observe(document.body, { childList: true });
+    telefoon.addEventListener("change", werkBij);
+    document.addEventListener("visibilitychange", werkBij);
+    if (window.visualViewport) window.visualViewport.addEventListener("resize", werkBij);
+    werkBij();
 })();
 
 // Testversie-lint: klein pill-label linksonder op het startscherm. Wordt in

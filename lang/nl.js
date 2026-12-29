@@ -60,6 +60,10 @@ const NL = {
         knop: "Toch rechtop spelen"
     },
 
+    // Zoomhint: strook op het startscherm van een liggende telefoon, één keer
+    // per apparaat (zie #zoom-hint in index.html en initZoomHint() in script.js).
+    zoomHint: "Te klein? Zoom in met twee vingers.",
+
     plakboek: {
         setVol: "Alle drie de sterren! Je hebt een nieuw plaatje verdiend voor je Bijbelkidsalbum.",
         // Opschrift onder de lantaarn.

@@ -5711,6 +5711,44 @@ html.eigen-zoom-in .zoom-heel-knop {
     display: flex;
 }
 
+/* =========================================================================
+   ZOOMHINT (initZoomHint in script.js). Strook midden op de trap, met de
+   onderkant op 63% van de hoogte van het spel: net boven de boeken, tussen het
+   menu en de prijzenkast. Houdt geen tikken, vegen of knijpen tegen.
+========================================================================= */
+.zoom-hint {
+    position: fixed;
+    left: 50%;
+    top: calc(50vh + var(--game-breedte) * 9 / 16 * 0.13);
+    z-index: 900;                          /* onder de vensters (999) */
+    transform: translate(-50%, -100%);
+    padding: 6px 16px;
+    border: 1.5px solid #d8a93f;
+    border-radius: 999px;
+    background: linear-gradient(180deg, #14264f 0%, #0d1a38 100%);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.5);
+    color: #f3ecd8;
+    font-size: 16px;
+    line-height: 1.25;
+    white-space: nowrap;
+    pointer-events: none;
+    user-select: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0s linear 0.4s;
+}
+.zoom-hint.zichtbaar {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.4s ease, visibility 0s;
+}
+@media (prefers-reduced-motion: reduce) {
+    .zoom-hint,
+    .zoom-hint.zichtbaar {
+        transition: none;
+    }
+}
+
 /* Telefoon rechtop: schermtitels kleiner. Op 4rem (64px) was één lang woord
    ("Woordenboek", "waarschijnlijk") breder dan de tekstkolom en werd het aan
    de rand afgekapt. 2.5rem laat het langste woord ook op 360px passen;
