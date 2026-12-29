@@ -5641,6 +5641,50 @@ a.tekst-link { width: fit-content; text-align: center; }
     }
 }
 
+/* =========================================================================
+   EIGEN ZOOM IN SCHERMVULLEND (koppelEigenZoom in script.js). html.eigen-zoom
+   staat er alleen als er gezoomd kan worden: schermvullend, op het startscherm
+   of in de Schatkamer, zonder ander venster. Dan neemt het script de gebaren
+   over. De * is nodig: vakken met overflow: hidden erven touch-action niet.
+   Zodra er een venster opengaat, is de klasse weg en scrolt alles gewoon.
+========================================================================= */
+html.eigen-zoom,
+html.eigen-zoom * {
+    touch-action: none;
+}
+.eigen-zoom-beweegt {
+    will-change: transform;
+}
+html.eigen-zoom-in .fullscreen-button {
+    visibility: hidden;
+}
+/* Rechtsonder, niet op de plek van de schermvullend-knop: bij een dubbele tik
+   zou de tweede tik anders schermvullend uitzetten. */
+.zoom-heel-knop {
+    display: none;
+    position: fixed;
+    right: calc(12px + env(safe-area-inset-right, 0px));
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    z-index: 1100;
+    width: 56px;
+    height: 56px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid var(--knop-goud);
+    background: linear-gradient(180deg, var(--knop-blauw-licht), var(--knop-blauw-donker));
+    color: var(--knop-nootje);
+    animation: none;
+}
+.zoom-heel-knop:hover {
+    transform: none;
+}
+html.eigen-zoom-in .zoom-heel-knop {
+    display: flex;
+}
+
 /* Telefoon rechtop: schermtitels kleiner. Op 4rem (64px) was één lang woord
    ("Woordenboek", "waarschijnlijk") breder dan de tekstkolom en werd het aan
    de rand afgekapt. 2.5rem laat het langste woord ook op 360px passen;

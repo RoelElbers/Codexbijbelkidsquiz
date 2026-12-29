@@ -349,7 +349,7 @@
          van de vier is gewijzigd. Nooit per bestand ophogen, nooit terug in nummer.
          Lees het huidige nummer hier uit het bestand. De favicons hierboven staan
          hier los van (eigen ?v=). -->
-    <link rel="stylesheet" href="style.css?v=603">
+    <link rel="stylesheet" href="style.css?v=604">
 
     <!-- VIJFDE, LOSSE TELLER — de albumafbeeldingen, nu ?v=6.
          Acht verwijzingen dragen samen dit eigen nummer:
@@ -1262,6 +1262,16 @@
 
     </div>
 
+    <!-- Eigen zoom in schermvullend (koppelEigenZoom in script.js): deze knop
+         brengt het hele beeld terug. Alleen zichtbaar zolang er ingezoomd is.
+         Staat bewust buiten #game-container, want dat wordt zelf geschaald. -->
+    <button type="button" id="zoom-heel-knop" class="zoom-heel-knop" aria-label="Hele beeld tonen" title="Hele beeld tonen">
+        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5"/>
+            <path d="M7.5 10.5h6M15.5 15.5L21 21"/>
+        </svg>
+    </button>
+
     <!-- Draai-hint: op een telefoon rechtop is de game te klein, dus vraagt dit
          bericht de telefoon te draaien. Alleen zichtbaar bij orientation:
          portrait en max-width 600px (zie style.css), en pas nadat
@@ -1287,9 +1297,9 @@
     <!-- ?v=N gelijk houden met style.css in de <head> — zie toelichting daar.
          ontdekken-inhoud.js levert de teksten van de Ontdekken-hub en moet vóór
          script.js staan, want ontdekRubrieken verwijst ernaar. -->
-    <script src="lang/nl.js?v=603"></script>
-    <script src="ontdekken-inhoud.js?v=603"></script>
-    <script src="script.js?v=603"></script>
+    <script src="lang/nl.js?v=604"></script>
+    <script src="ontdekken-inhoud.js?v=604"></script>
+    <script src="script.js?v=604"></script>
 
 </body>
 

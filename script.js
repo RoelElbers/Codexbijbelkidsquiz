@@ -324,6 +324,211 @@ if (!document.fullscreenEnabled) {
     fullscreenBtn.style.display = "none";
 }
 
+// --- Eigen zoom in schermvullend ---------------------------------------------
+// In de gewone browser werkt zoomen met twee vingers vanzelf; in schermvullend
+// zet Chrome dat uit. Daar nemen wij het over, alleen bij aanraking en alleen
+// op het startscherm (scherm 1 en 2) en in de Schatkamer (zaal en vitrines).
+// Zelfde aanpak als koppelKaartZoom().
+//
+// LET OP: alle overlays en de schermvullend-knop zijn position: fixed en staan
+// binnen #game-container. Met een transform daarop verspringen ze. Op 1x is de
+// transform daarom helemaal weg (geen scale(1)), en alles wat een ander scherm
+// opent of sluit, roept eerst zoomHeelBeeld() aan.
+const EIGEN_ZOOM_MAX = 4;
+// Factor, en de plek van de linkerbovenhoek van het beeld op het scherm (px).
+const eigenZoom = { z: 1, x: 0, y: 0, doel: null };
+let eigenZoomGebaar = null;
+const eigenZoomWijzers = new Map();     // pointerId -> { x, y }
+
+// Het scherm dat nu gezoomd mag worden, of null. doel krijgt de transform,
+// beeld is het geschilderde vlak waarvan de rand de grens is.
+function eigenZoomScherm() {
+    if (!document.fullscreenElement || afstelModus) return null;
+    const open = (el) => !!el && !!el.style.display && el.style.display !== "none";
+    const zaal = document.getElementById("zaal-scherm");
+    const vitrine = document.getElementById("schatkamer-scherm");
+    const plank = document.getElementById("boekenplank");
+    const anders = [...document.querySelectorAll(".quiz-overlay, .schatkamer-overlay, .avatar-detail-overlay, .album-venster")]
+        .some((el) => el !== zaal && el !== vitrine && open(el));
+    if (anders || (plank && plank.classList.contains("zichtbaar"))) return null;
+    if (open(vitrine)) return { naam: "vitrine", doel: vitrine, beeld: vitrine.querySelector(".schatkamer-vitrine") };
+    if (open(zaal)) return { naam: "zaal", doel: zaal, beeld: zaal.querySelector(".sk-zaal") };
+    const start = document.getElementById("game-container");
+    return { naam: "start" + huidigNtScherm, doel: start, beeld: start };
+}
+
+// Meteen terug naar het hele beeld, zonder animatie. Breekt ook een lopend
+// gebaar af; een vinger die nog op het scherm staat, doet dan niets meer.
+function zoomHeelBeeld() {
+    if (eigenZoom.doel) {
+        eigenZoom.doel.style.transform = "";
+        eigenZoom.doel.style.transformOrigin = "";
+        eigenZoom.doel.classList.remove("eigen-zoom-beweegt");
+    }
+    eigenZoom.z = 1;
+    eigenZoom.doel = null;
+    eigenZoomGebaar = null;
+    eigenZoomWijzers.clear();
+    document.documentElement.classList.remove("eigen-zoom-in");
+}
+
+(function koppelEigenZoom() {
+    let gesleept = false;
+    let schermNaam = "";
+
+    // De plaats van doel en beeld op 1x, vers gemeten zonder transform.
+    function meet(scherm) {
+        const oud = scherm.doel.style.transform;
+        scherm.doel.style.transform = "none";
+        const d = scherm.doel.getBoundingClientRect(), b = scherm.beeld.getBoundingClientRect();
+        scherm.doel.style.transform = oud;
+        return { dx: d.left, dy: d.top, x: b.left, y: b.top, breedte: b.width, hoogte: b.height };
+    }
+
+    // Vult het beeld het scherm, dan blijft er geen rand open; anders staat
+    // het in het midden.
+    function klem(plek, maat, ruimte) {
+        if (maat <= ruimte) return (ruimte - maat) / 2;
+        return Math.min(0, Math.max(ruimte - maat, plek));
+    }
+
+    function zet(scherm, basis, z, x, y) {
+        z = Math.min(EIGEN_ZOOM_MAX, Math.max(1, z));
+        const stijl = scherm.doel.style;
+        const ingezoomd = z > 1.001;
+        eigenZoom.z = ingezoomd ? z : 1;
+        if (ingezoomd) {
+            const wortel = document.documentElement;
+            eigenZoom.x = klem(x, basis.breedte * z, wortel.clientWidth);
+            eigenZoom.y = klem(y, basis.hoogte * z, wortel.clientHeight);
+            eigenZoom.doel = scherm.doel;
+            const tx = eigenZoom.x - basis.dx - (basis.x - basis.dx) * z;
+            const ty = eigenZoom.y - basis.dy - (basis.y - basis.dy) * z;
+            stijl.transformOrigin = "0 0";
+            stijl.transform = "translate(" + tx + "px, " + ty + "px) scale(" + z + ")";
+        } else {
+            eigenZoom.x = basis.x;
+            eigenZoom.y = basis.y;
+            eigenZoom.doel = null;
+            stijl.transform = "";
+            stijl.transformOrigin = "";
+        }
+        // Tijdens het gebaar schuift Chrome een kant-en-klare laag; daarna weg,
+        // zodat het beeld weer scherp wordt getekend.
+        scherm.doel.classList.toggle("eigen-zoom-beweegt", ingezoomd && !!eigenZoomGebaar);
+        document.documentElement.classList.toggle("eigen-zoom-in", ingezoomd);
+    }
+
+    function startGebaar() {
+        const p = [...eigenZoomWijzers.values()];
+        const scherm = p.length ? eigenZoomScherm() : null;
+        // Niet tijdens de in- en uitzoom van de Schatkamer zelf.
+        if (!scherm || !scherm.beeld || scherm.beeld.classList.contains("zoomt") ||
+            scherm.doel.matches(".zoom-entree, .zoom-exit")) {
+            eigenZoomGebaar = null;
+            return;
+        }
+        const basis = meet(scherm);
+        if (eigenZoom.z === 1) { eigenZoom.x = basis.x; eigenZoom.y = basis.y; }
+        if (p.length === 1) {
+            eigenZoomGebaar = { soort: "schuif", scherm, basis, sx: p[0].x, sy: p[0].y, x0: eigenZoom.x, y0: eigenZoom.y };
+        } else {
+            eigenZoomGebaar = {
+                soort: "knijp", scherm, basis, z0: eigenZoom.z,
+                d0: Math.max(1, Math.hypot(p[1].x - p[0].x, p[1].y - p[0].y)),
+                // Het punt van het beeld (op 1x) onder het midden van de vingers.
+                cx: ((p[0].x + p[1].x) / 2 - eigenZoom.x) / eigenZoom.z,
+                cy: ((p[0].y + p[1].y) / 2 - eigenZoom.y) / eigenZoom.z
+            };
+        }
+    }
+
+    document.addEventListener("pointerdown", (e) => {
+        // isPrimary: oude wijzers die nooit een pointerup of pointercancel
+        // kregen, mogen een nieuw gebaar niet verstoren.
+        if (e.isPrimary) {
+            eigenZoomWijzers.clear();
+            eigenZoomGebaar = null;
+            gesleept = false;
+        }
+        if (e.pointerType !== "touch" || !eigenZoomScherm()) return;
+        if (e.target.closest && e.target.closest("#zoom-heel-knop, #draai-hint")) return;
+        eigenZoomWijzers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        if (eigenZoomWijzers.size > 1) gesleept = true;     // twee vingers: nooit een tik
+        startGebaar();
+    }, true);
+
+    document.addEventListener("pointermove", (e) => {
+        if (!eigenZoomWijzers.has(e.pointerId)) return;
+        eigenZoomWijzers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+        const g = eigenZoomGebaar;
+        if (!g) return;
+        if (g.soort === "schuif") {
+            if (eigenZoom.z === 1) return;
+            if (!gesleept) {
+                // Drempel: een klein trillen bij een tik telt niet als slepen.
+                if (Math.hypot(e.clientX - g.sx, e.clientY - g.sy) < 10) return;
+                gesleept = true;
+                g.sx = e.clientX;       // vanaf hier meeschuiven, zonder sprong
+                g.sy = e.clientY;
+            }
+            zet(g.scherm, g.basis, eigenZoom.z, g.x0 + e.clientX - g.sx, g.y0 + e.clientY - g.sy);
+        } else {
+            const p = [...eigenZoomWijzers.values()];
+            const d = Math.hypot(p[1].x - p[0].x, p[1].y - p[0].y);
+            const z = Math.min(EIGEN_ZOOM_MAX, Math.max(1, g.z0 * d / g.d0));
+            zet(g.scherm, g.basis, z, (p[0].x + p[1].x) / 2 - g.cx * z, (p[0].y + p[1].y) / 2 - g.cy * z);
+        }
+    }, true);
+
+    function laatLos(e) {
+        if (!eigenZoomWijzers.delete(e.pointerId)) return;
+        // Blijft er één vinger over na het knijpen, dan schuift die verder.
+        startGebaar();
+        if (eigenZoomWijzers.size > 0) return;
+        if (eigenZoom.z < 1.05) zoomHeelBeeld();        // bijna uitgeknepen is uitgeknepen
+        else if (eigenZoom.doel) eigenZoom.doel.classList.remove("eigen-zoom-beweegt");
+    }
+    document.addEventListener("pointerup", laatLos, true);
+    document.addEventListener("pointercancel", laatLos, true);
+
+    // Na slepen of knijpen geen klik. detail 0 is het toetsenbord of een
+    // schermlezer en telt altijd als een echte klik.
+    document.addEventListener("click", (e) => {
+        if (!gesleept || e.detail === 0) return;
+        gesleept = false;
+        e.stopPropagation();
+        e.preventDefault();
+    }, true);
+
+    document.getElementById("zoom-heel-knop").addEventListener("click", zoomHeelBeeld);
+
+    // Vangnet: wisselt het scherm of gaat schermvullend aan of uit, dan altijd
+    // het hele beeld. Hier gaat ook html.eigen-zoom aan en uit (touch-action in
+    // style.css), zodat quiz en vensters gewoon blijven scrollen.
+    function werkBij() {
+        const scherm = eigenZoomScherm();
+        const naam = scherm ? scherm.naam : "";
+        if (naam !== schermNaam) zoomHeelBeeld();
+        schermNaam = naam;
+        document.documentElement.classList.toggle("eigen-zoom", !!scherm);
+    }
+    const kijker = new MutationObserver(werkBij);
+    document.querySelectorAll(".quiz-overlay, .schatkamer-overlay, .avatar-detail-overlay, .album-venster, #boekenplank, #nt-scherm-2")
+        .forEach((el) => kijker.observe(el, { attributes: true, attributeFilter: ["style", "class"] }));
+    document.addEventListener("fullscreenchange", werkBij);
+
+    // Draaien: het hele beeld. Een andere venstergrootte (kan midden in een
+    // knijpbeweging komen): zelfde stand, met de grenzen van het nieuwe vlak.
+    window.matchMedia("(orientation: portrait)").addEventListener("change", zoomHeelBeeld);
+    window.addEventListener("resize", () => {
+        const scherm = eigenZoom.z > 1 ? eigenZoomScherm() : null;
+        if (!scherm) return;
+        zet(scherm, meet(scherm), eigenZoom.z, eigenZoom.x, eigenZoom.y);
+        if (eigenZoomGebaar) startGebaar();
+    });
+})();
+
 // --- Draai-hint (telefoon rechtop) ---------------------------------------------
 // Of het bericht zichtbaar is, regelt de CSS (orientation: portrait en
 // max-width 600px). Hier alleen: de teksten uit NL.draaiHint invullen en dan
@@ -7631,6 +7836,7 @@ function updateAvatarWeergave() {
 // venster als enige knop in het spel geluidloos.
 // ---------------------------------------------------------------------------
 function openAvatarDetail() {
+    zoomHeelBeeld();
     const avatar = getGekozenAvatar();
     const info = avatarInfo[avatar];
     const overlay = document.getElementById("avatar-detail");
@@ -7728,6 +7934,7 @@ function markeerAvatarKeuze(avatar) {
 // "Start" worden de schildpunten gewist — zo verliest een per ongeluk
 // geopend nieuw spel geen voortgang.
 function nieuwSpel() {
+    zoomHeelBeeld();
     const scherm = document.getElementById("nieuw-spel-scherm");
     if (!scherm) return;
 
@@ -7816,6 +8023,7 @@ let kiezerBewerkModus = false;
 // register. behoudModus = true laat de bewerk-modus staan (na een verwijdering);
 // standaard (vanuit het profiel of de link) openen we in de gewone kiesstand.
 function openSpelerKiezer(behoudModus) {
+    zoomHeelBeeld();
     const scherm = document.getElementById("speler-kiezer-scherm");
     const lijst = document.getElementById("speler-kiezer-lijst");
     if (!scherm || !lijst) return;
@@ -8014,6 +8222,7 @@ function toonLevelHud() {
 // op basis van de trofee-waarde. Een latere Oefenmodus roept dit aan met
 // { vergrendel: false } zodat alle niveaus open staan.
 function openBoek(boekNaam, { vergrendel = true, oefen = false } = {}) {
+    zoomHeelBeeld();
     oefenModus = oefen;
     gekozenBoek = boekNaam;
     niveauVergrendelingActief = vergrendel;
@@ -8222,6 +8431,7 @@ function alleVragenVoorNiveau(niveau) {
 // Start een schatkist-uitdaging: 10 willekeurige vragen uit de gecombineerde
 // pool van alle evangeliën op dit niveau. Bij 10/10 verdient de speler de kist.
 function openSchatkist(niveau) {
+    zoomHeelBeeld();
     oefenModus = false;
     gekozenModus = "kist";
     gekozenBoek = null;
@@ -8445,6 +8655,7 @@ function husselArray(bron) {
 // Start de Verborgen Schat-quiz. Zelfde startstramien als openSchatkist, maar
 // met de eigen modus "verborgen" en de testvraag (antwoorden gehusseld).
 function openVerborgenSchat() {
+    zoomHeelBeeld();
     // Toegangspoort: alleen spelen als de pool open is. Bewust NIET op de
     // class in de DOM controleren — als dat element ontbreekt, zou zo'n
     // controle stilzwijgend doorlaten.
@@ -8981,6 +9192,7 @@ let huidigScherm = null;
 
 // Toont een scherm en onthoudt waar we vandaan kwamen.
 function gaNaarScherm(id) {
+    zoomHeelBeeld();
     if (huidigScherm) {
         const oud = document.getElementById(huidigScherm);
         if (oud) oud.style.display = "none";
@@ -11593,6 +11805,7 @@ function initAfstel(zaalEl) {
 
 // Hoofd-ingang van de schatkamer: opent de overzichtszaal (NT-vleugel).
 function openSchatkamer() {
+    zoomHeelBeeld();
     const zaal = schatkamerZalen.nt;
     const zaalEl = document.querySelector("#zaal-scherm .sk-zaal");
     bouwZaal(zaalEl, zaal);
@@ -11618,6 +11831,7 @@ function sluitZaal() {
 }
 // Alleen het beeld weg, de muziek loopt door (doorgang naar de albumzaal).
 function verbergZaal() {
+    zoomHeelBeeld();
     document.getElementById("zaal-scherm").style.display = "none";
 }
 
@@ -11626,6 +11840,7 @@ function verbergZaal() {
 // er met een korte tegenbeweging overheen. De zoom is een illusie — de zaal
 // blijft eronder gewoon openstaan voor het uitzoomen straks.
 function zoomNaarZone(zone) {
+    zoomHeelBeeld();
     const zaalEl = document.querySelector("#zaal-scherm .sk-zaal");
     if (zaalEl) {
         const cx = parseFloat(zone.klik.left) + parseFloat(zone.klik.width) / 2;
@@ -11645,6 +11860,7 @@ function zoomNaarZone(zone) {
 // een korte inzoom-binnenkomst. "over-zaal" maakt de overlay-achtergrond
 // transparant zodat de zaal eronder zichtbaar blijft tijdens de overgang.
 function openVitrineScherm(config) {
+    zoomHeelBeeld();
     const scherm = document.getElementById("schatkamer-scherm");
     const vitrineEl = scherm ? scherm.querySelector(".schatkamer-vitrine") : null;
     bouwVitrine(vitrineEl, config);
@@ -11656,6 +11872,7 @@ function openVitrineScherm(config) {
 // Terug-knop in een vitrine: korte uitzoom, daarna komt de zaal eronder weer
 // tevoorschijn (die stond nog open).
 function sluitSchatkamer() {
+    zoomHeelBeeld();
     const scherm = document.getElementById("schatkamer-scherm");
     scherm.classList.add("zoom-exit");
     setTimeout(() => {
@@ -11665,6 +11882,7 @@ function sluitSchatkamer() {
 }
 
 function openInstellingen() {
+    zoomHeelBeeld();
     werkGeluidKnopBij();
     werkMuziekKnopBij();
     document.getElementById("instellingen-scherm").style.display = "flex";
@@ -13521,6 +13739,7 @@ function initAlbumLantaarnAfstel() {
 }
 
 function openAlbum() {
+    zoomHeelBeeld();
     if (!plakboekAan) return;
     const scherm = document.getElementById("album-scherm");
     const houder = document.getElementById("album-sterren");
@@ -13959,6 +14178,7 @@ let huidigNtScherm = 1;
 const NT_RAND_PX = 80;
 
 function gaNaarScherm2() {
+    zoomHeelBeeld();
     if (huidigNtScherm === 2) return;
     huidigNtScherm = 2;
     const scherm2 = document.getElementById("nt-scherm-2");
@@ -13974,6 +14194,7 @@ function gaNaarScherm2() {
 }
 
 function gaNaarScherm1() {
+    zoomHeelBeeld();
     if (huidigNtScherm === 1) return;
     huidigNtScherm = 1;
     const scherm2 = document.getElementById("nt-scherm-2");
@@ -14068,6 +14289,7 @@ const boekenplanken = {
 };
 
 function openBoekenplank(config) {
+    zoomHeelBeeld();
     const overlay = document.getElementById("boekenplank");
     if (!overlay) return;
 
