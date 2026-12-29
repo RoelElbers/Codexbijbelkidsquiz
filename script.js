@@ -14848,6 +14848,62 @@ function eenOverlayOpen() {
     });
 })();
 
+// Vegen met één vinger op het startscherm: naar links = scherm 2, naar rechts =
+// scherm 1. Zelfde opzet als het bladeren in het album. Doet niets als er een
+// venster open is of als er ingezoomd is (dan schuift die vinger het beeld), en
+// niet vanaf de rand van het scherm: daar zit het teruggebaar van de telefoon.
+(function koppelSchermVegen() {
+    const container = document.getElementById("game-container");
+    if (!container) return;
+    const VEEG_RAND_PX = 20;
+    const VEEG_MIN_PX = 40;
+    let start = null;
+    let geveegd = false;
+
+    const magVegen = () => {
+        const venster = document.querySelector(".album-venster");
+        return !afstelModus && !eenOverlayOpen() &&
+            !(venster && venster.style.display && venster.style.display !== "none") &&
+            eigenZoom.z === 1 && !(window.visualViewport && window.visualViewport.scale > 1.01);
+    };
+
+    document.addEventListener("touchstart", (e) => {
+        start = null;                            // ook bij een tweede vinger: vervalt
+        geveegd = false;
+        if (e.touches.length !== 1 || !magVegen()) return;
+        // Ook de zwarte balken naast het beeld doen mee, maar het laadscherm en
+        // de draai-hint niet.
+        if (e.target !== document.body && e.target !== document.documentElement && !container.contains(e.target)) return;
+        const { clientX: x, clientY: y } = e.touches[0];
+        if (x < VEEG_RAND_PX || x > document.documentElement.clientWidth - VEEG_RAND_PX) return;
+        start = { x, y };
+    }, { capture: true, passive: true });
+
+    document.addEventListener("touchcancel", () => { start = null; }, { capture: true, passive: true });
+
+    document.addEventListener("touchend", (e) => {
+        const van = start;
+        start = null;
+        if (!van || e.touches.length > 0 || e.changedTouches.length !== 1 || !magVegen()) return;
+        const dx = e.changedTouches[0].clientX - van.x;
+        const dy = e.changedTouches[0].clientY - van.y;
+        if (Math.abs(dx) < Math.max(VEEG_MIN_PX, container.clientWidth * 0.08) ||
+            Math.abs(dx) < Math.abs(dy) * 1.5) return;
+        geveegd = true;
+        if (dx < 0) gaNaarScherm2();
+        else gaNaarScherm1();
+    }, { capture: true, passive: true });
+
+    // Na een veeg geen klik: er mag geen boek, menu of kist opengaan. detail 0
+    // is het toetsenbord of een schermlezer en telt altijd als een echte klik.
+    document.addEventListener("click", (e) => {
+        if (!geveegd || e.detail === 0) return;
+        geveegd = false;
+        e.stopPropagation();
+        e.preventDefault();
+    }, true);
+})();
+
 // Testversie-lint: klein pill-label linksonder op het startscherm. Wordt in
 // #game-container gehangen zodat het meeschaalt; de dekkende quiz-overlays
 // (z-index 999) en scherm 2 (z-index 40) bedekken het vanzelf, dus het is

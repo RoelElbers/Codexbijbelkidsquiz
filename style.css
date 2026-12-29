@@ -5462,15 +5462,38 @@ a.tekst-link { width: fit-content; text-align: center; }
     opacity: 0.85;
 }
 
+/* Vegen tussen scherm 1 en 2 (koppelSchermVegen in script.js): zonder deze
+   regel ziet Chrome een veeg naar rechts als "vorige pagina" en verlaat de
+   speler het spel. any-pointer: ook laptops met een aanraakscherm. */
+@media (any-pointer: coarse) {
+    html,
+    body {
+        overscroll-behavior-x: none;
+    }
+}
+
 /* Touch-vangnet: op apparaten zonder hover blijven de pijlen zacht zichtbaar en
    klikbaar, zodat een tablet-speler altijd verder kan. Op desktop (hover)
    verandert er niets — daar blijft de pijl verborgen tot de muis bij de rand komt. */
 @media (hover: none), (pointer: coarse) {
+    /* Smalle, hoge strook op de rand: naast het menu, dat op 3,5% begint en
+       op scherm 2 boven de pijl ligt. */
     #game-container .nt-pijl-rechts,
     #game-container .nt-pijl-links {
-        opacity: 0.35;
+        width: 3.5%;
+        height: 46%;
+        padding: 0;
+        opacity: 0.85;
         pointer-events: auto;
         transform: translateY(-50%);
+    }
+    #game-container .nt-pijl-links { left: 0; }
+    #game-container .nt-pijl-rechts { right: 0; }
+    #game-container .nt-pijl svg {
+        flex: none;
+        width: 100%;
+        height: auto;
+        max-width: 34px;
     }
     #game-container .kist-goud {
         z-index: 36;   /* boven de pijl (35), onder scherm 2 (40) */
