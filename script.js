@@ -14208,20 +14208,22 @@ const ntScherm2 = {
     // Per boek: eigen x PER LAAG (plateauX/boekX/bordX/naamX), zodat je het boek
     // los van het plateau kunt centreren — handig bij de schuin gerenderde covers.
     // De boekhoogte is gedeeld (zie boven); per laag wel een eigen bodem.
+    // De drie bodems (plateau/bord/naam) zijn bewust voor alle vier gelijk en
+    // naamX = bordX, zodat de namen ook op een telefoon op één lijn staan.
     // Afstelbaar via ?afstel=aan.
     boeken: [
         { naam: "Handelingen",        groep: "Handelingen",        boek: "images/handelingenboek.webp",
-          plateauX: "20.94%", boekX: "16.77%", bordX: "20.47%", naamX: "20.4%",
-          boekBodem: "10%", plateauBodem: "-0.58%", bordBodem: "2.3%", naamBodem: "5.52%" },
+          plateauX: "20.94%", boekX: "16.77%", bordX: "20.47%", naamX: "20.47%",
+          boekBodem: "10%", plateauBodem: "-0.58%", bordBodem: "2.3%", naamBodem: "5.15%" },
         { naam: "Brieven van Paulus", groep: "Brieven van Paulus", boek: "images/brievenvanpaulusboek.webp",
-          plateauX: "35.85%", boekX: "31.51%", bordX: "35.85%", naamX: "35.95%",
-          boekBodem: "10%", plateauBodem: "-0.57%", bordBodem: "2.29%", naamBodem: "5.54%" },
+          plateauX: "35.85%", boekX: "31.51%", bordX: "35.85%", naamX: "35.85%",
+          boekBodem: "10%", plateauBodem: "-0.58%", bordBodem: "2.3%", naamBodem: "5.15%" },
         { naam: "Algemene brieven",   groep: "Algemene brieven",   boek: "images/algemenebrievenboek.webp",
-          plateauX: "50.64%", boekX: "46.1%", bordX: "50.9%", naamX: "50.85%",
-          boekBodem: "10%", plateauBodem: "-0.66%", bordBodem: "2.3%", naamBodem: "5.33%" },
+          plateauX: "50.64%", boekX: "46.1%", bordX: "50.9%", naamX: "50.9%",
+          boekBodem: "10%", plateauBodem: "-0.58%", bordBodem: "2.3%", naamBodem: "5.15%" },
         { naam: "Openbaring",         groep: "Openbaring",         boek: "images/apocalypseboek.webp",
-          plateauX: "65.75%", boekX: "60.92%", bordX: "66.06%", naamX: "65.95%",
-          boekBodem: "10%", plateauBodem: "-0.4%", bordBodem: "2.57%", naamBodem: "5.79%" }
+          plateauX: "65.75%", boekX: "60.92%", bordX: "66.06%", naamX: "66.06%",
+          boekBodem: "10%", plateauBodem: "-0.58%", bordBodem: "2.3%", naamBodem: "5.15%" }
     ]
 };
 
