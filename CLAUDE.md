@@ -152,7 +152,8 @@ teller: een onnodige ophoging laat elke bezoeker ze opnieuw downloaden.
 **Per plaat, niet per groep.** Een plaat die niet verandert, houdt zijn eigen
 nummer. Bij `?v=3` (19 nov 2026) zijn alleen `startschermzonderwolken.webp`
 en `voorgrond_transparante_lucht.webp` vervangen;
-`voorgrond_scherm2_transparante_lucht.webp` bleef op `?v=2`. Dezelfde plaat
+`voorgrond_scherm2_transparante_lucht.webp` bleef toen op `?v=2` en ging op
+29 dec 2026 naar `?v=3`, toen ook daar het nootje eruit ging. Dezelfde plaat
 draagt wél overal precies dezelfde URL, anders laadt de browser hem dubbel.
 
 **Vijf plekken:**
@@ -170,11 +171,17 @@ vindt ze alle vijf (plus de toelichtingen in commentaar). De toelichting staat
 ook boven in `index.html` (DERDE, LOSSE TELLER).
 
 **Het muzieknootje-embleem is eruit gehaald.** Het geschilderde embleem
-rechtsboven is met `tools/embleem_weg.py` uit `startschermzonderwolken.webp`
-en `voorgrond_transparante_lucht.webp` gehaald. Wordt de startplaat ooit
-opnieuw geëxporteerd uit een oud bronbestand, dan komt het nootje terug: draai
-dat script dan opnieuw op de nieuwe plaat (één keer, op de plaat mét embleem)
-en hoog de platenteller op.
+rechtsboven is uit alle drie de platen gehaald, met twee scripts:
+
+- `tools/embleem_weg.py`: `startschermzonderwolken.webp` en
+  `voorgrond_transparante_lucht.webp`
+- `tools/embleem_weg_scherm2.py`: `voorgrond_scherm2_transparante_lucht.webp`
+
+Wordt een plaat ooit opnieuw geëxporteerd uit een oud bronbestand, dan komt
+het nootje terug: draai dan alleen het script van die plaat (één keer, op de
+plaat mét embleem) en hoog de platenteller van die plaat op. Draai
+`embleem_weg.py` niet als maar één van zijn twee platen nieuw is: het bewerkt
+ze allebei, ook de plaat die al schoon is.
 
 ## Vervangingen in `script.js`
 

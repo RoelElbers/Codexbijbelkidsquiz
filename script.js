@@ -15266,7 +15266,7 @@ function bouwWolkenLaag(config, prefix) {
 
     const voor = document.createElement("img");
     voor.className = "voorgrond";          // hergebruikt de bestaande voorgrond-stijl (z-index 3)
-    zetBronNaStart(voor, "images/voorgrond_scherm2_transparante_lucht.webp?v=2");  // avondplaat, boeken weg-geïnpaint, lucht transparant (?v= = platen-teller)
+    zetBronNaStart(voor, "images/voorgrond_scherm2_transparante_lucht.webp?v=3");  // avondplaat, boeken weg-geïnpaint, lucht transparant, muzieknootje weg (tools/embleem_weg_scherm2.py) (?v= = platen-teller)
     voor.alt = "";
 
     hemel.appendChild(bg);

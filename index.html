@@ -349,7 +349,7 @@
          van de vier is gewijzigd. Nooit per bestand ophogen, nooit terug in nummer.
          Lees het huidige nummer hier uit het bestand. De favicons hierboven staan
          hier los van (eigen ?v=). -->
-    <link rel="stylesheet" href="style.css?v=605">
+    <link rel="stylesheet" href="style.css?v=606">
 
     <!-- VIJFDE, LOSSE TELLER — de albumafbeeldingen, nu ?v=6.
          Acht verwijzingen dragen samen dit eigen nummer:
@@ -399,17 +399,20 @@
              index.html: 181    startschermzonderwolken.webp               (laadscherm, wachtOpBestanden)
              index.html: 143    voorgrond_transparante_lucht.webp
              script.js : 14109  startschermzonderwolken.webp               (scherm 2)
-             script.js : 14116  voorgrond_scherm2_transparante_lucht.webp  (scherm 2, nog ?v=2)
+             script.js : 14116  voorgrond_scherm2_transparante_lucht.webp  (scherm 2)
          (Regelnummers schuiven; zoek desnoods op "?v=" in die drie bestanden.)
          Dezelfde plaat draagt overal precies dezelfde URL, anders laadt de
          browser hem dubbel. Bij ?v=3 (19 nov 2026) zijn alleen
          startschermzonderwolken.webp en voorgrond_transparante_lucht.webp
-         vervangen; voorgrond_scherm2 is niet veranderd en bleef op ?v=2.
+         vervangen; voorgrond_scherm2 volgde op 29 dec 2026 (van ?v=2 naar
+         ?v=3), toen ook daar het nootje eruit ging.
 
-         Het muzieknootje-embleem rechtsboven is uit die twee platen gehaald
-         met tools/embleem_weg.py. Worden ze ooit opnieuw geëxporteerd uit een
-         oud bronbestand, dan komt het nootje terug: draai het script dan
-         opnieuw (en hoog deze teller op).
+         Het muzieknootje-embleem rechtsboven is uit alle drie de platen
+         gehaald: met tools/embleem_weg.py uit de twee van scherm 1, en met
+         tools/embleem_weg_scherm2.py uit voorgrond_scherm2. Wordt een plaat
+         ooit opnieuw geëxporteerd uit een oud bronbestand, dan komt het nootje
+         terug: draai het script van die plaat dan opnieuw (en hoog deze
+         teller op).
 
          Hoog dit nummer ALLEEN op wanneer een van die platen echt is vervangen —
          de banier overgeschilderd, de scène opnieuw gerenderd. Nooit meeliften
@@ -1297,9 +1300,9 @@
     <!-- ?v=N gelijk houden met style.css in de <head> — zie toelichting daar.
          ontdekken-inhoud.js levert de teksten van de Ontdekken-hub en moet vóór
          script.js staan, want ontdekRubrieken verwijst ernaar. -->
-    <script src="lang/nl.js?v=605"></script>
-    <script src="ontdekken-inhoud.js?v=605"></script>
-    <script src="script.js?v=605"></script>
+    <script src="lang/nl.js?v=606"></script>
+    <script src="ontdekken-inhoud.js?v=606"></script>
+    <script src="script.js?v=606"></script>
 
 </body>
 
